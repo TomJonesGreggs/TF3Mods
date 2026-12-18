@@ -24,12 +24,12 @@
   h1 small{display:block;font:500 1rem/1.4 Barlow,sans-serif;opacity:.85;margin-top:6px;letter-spacing:0}
   .btn{display:inline-block;background:#fff;color:var(--band-dark);text-decoration:none;font-weight:600;padding:10px 16px;border-radius:6px;white-space:nowrap}
   .btn:hover{background:#eef5f0}
-  .tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:24px 0 8px}
+  .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0 8px}
   .tile{background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:12px 14px;cursor:pointer;text-align:left;font:inherit;color:inherit}
   .tile:hover{border-color:var(--grey)}
   .tile b{display:block;font:700 1.9rem/1 "Barlow Condensed",sans-serif}
   .tile span{color:var(--muted);font-size:.9rem}
-  .tile.t-testing b{color:var(--amber)} .tile.t-progress b{color:var(--blue)} .tile.t-planned b{color:var(--band)}
+  .tile.t-testing b{color:var(--amber)} .tile.t-ready b{color:var(--green)} .tile.t-progress b{color:var(--blue)} .tile.t-planned b{color:var(--band)}
   .tile.t-known b{color:var(--red)} .tile.t-fixed b{color:var(--green)}
   nav.tabs{display:flex;gap:4px;border-bottom:2px solid var(--rule);margin-top:20px}
   nav.tabs button{font:600 1.05rem "Barlow Condensed",sans-serif;letter-spacing:.02em;text-transform:uppercase;background:none;border:0;padding:10px 14px;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap}
@@ -67,7 +67,7 @@
   details{margin-top:24px} summary{cursor:pointer;color:var(--muted);font-weight:600}
   footer{color:var(--muted);font-size:.85rem;padding:32px 0 48px}
   @media (max-width:760px){
-    .tiles{grid-template-columns:repeat(2,1fr)} .tiles .tile:last-child{grid-column:span 2}
+    .tiles{grid-template-columns:repeat(2,1fr)}
     ul.items details>summary{grid-template-columns:44px 1fr 14px} ul.items summary .pill{grid-column:2;justify-self:start;grid-row:2} ul.items summary .chev{grid-column:3;grid-row:1} .more{padding-left:70px}
     h1{font-size:1.7rem} nav.tabs button{padding:8px 9px;font-size:.95rem}
   }
@@ -102,6 +102,7 @@
 
 <script>
 const STATUS = {
+  ready:{label:"Fixed, in the next update", color:"var(--green)"},
   testing:{label:"Fixed, in testing", color:"var(--amber)"},
   progress:{label:"In progress", color:"var(--blue)"},
   planned:{label:"Planned", color:"var(--band)"},
@@ -128,7 +129,7 @@ function list(items){
   return '<ul class="items">' + items.map(i => `<li id="item-${i.id}"><details${openId === i.id ? " open" : ""}><summary><span class="id">#${i.id}</span>
     <div><div class="title">${esc(i.title)}</div><div class="mods">${i.mods.map(m => `<span class="chip">${esc(m)}</span>`).join("")}</div></div>
     <span class="pill ${i.type}">${i.type}</span><span class="chev" aria-hidden="true">&#9654;</span></summary>
-    <div class="more">${i.summary ? `<p>${esc(i.summary)}</p>` : ""}<div class="meta"><span><b>Status:</b> ${i.status === "known" ? "Known issue" : STATUS[i.status].label}</span>${i.opened ? `<span><b>Reported:</b> ${fmtShort(i.opened)}</span>` : ""}${i.closed ? `<span><b>${i.status === "notplanned" ? "Closed" : "Fixed"}:</b> ${fmtShort(i.closed)}</span>` : ""}<span><a href="#item-${i.id}" onclick="share(event,${i.id})">Link to this item</a></span></div></div></details></li>`).join("") + '</ul>';
+    <div class="more">${i.summary ? `<p>${esc(i.summary)}</p>` : ""}<div class="meta"><span><b>Status:</b> ${i.status === "known" ? "Known issue" : STATUS[i.status].label}</span>${i.opened ? `<span><b>Reported:</b> ${fmtShort(i.opened)}</span>` : ""}${i.closed ? `<span><b>${i.status === "notplanned" ? "Closed" : "Released"}:</b> ${fmtShort(i.closed)}</span>` : ""}<span><a href="#item-${i.id}" onclick="share(event,${i.id})">Link to this item</a></span></div></div></details></li>`).join("") + '</ul>';
 }
 function section(key, items, note){
   const s = STATUS[key];
@@ -143,8 +144,9 @@ function render(){
     const dated = fixed.filter(i => i.closed), undated = fixed.filter(i => !i.closed);
     const groups = {};
     dated.forEach(i => (groups[i.closed] = groups[i.closed] || []).push(i));
-    html += section("testing", by("testing").sort((a,b)=>b.id-a.id), "Fixed and waiting for the next update to the mod.");
-    html += `<h2><span class="dot" style="background:var(--green)"></span>Fixed<span class="count">${fixed.length}</span></h2>`;
+    html += section("ready", by("ready").sort((a,b)=>b.id-a.id), "Fixed and tested; these come with the next update to the mod.");
+    html += section("testing", by("testing").sort((a,b)=>b.id-a.id), "Fixed in development and being tested in game.");
+    html += `<h2><span class="dot" style="background:var(--green)"></span>Released<span class="count">${fixed.length}</span></h2>`;
     if(!fixed.length) html += list([]);
     Object.keys(groups).sort().reverse().forEach(d => { html += `<div class="group-date">${fmtDate(d)}</div>` + list(groups[d]); });
     if(undated.length) html += `<div class="group-date">Earlier fixes</div>` + list(undated);
@@ -163,9 +165,9 @@ function tiles(){
   const n = k => data.items.filter(i => i.status === k).length;
   const cutoff = new Date(Date.now() - 30*864e5).toISOString().slice(0,10);
   const recent = data.items.filter(i => i.status === "fixed" && i.closed && i.closed >= cutoff).length;
-  const t = [["testing","In testing",n("testing"),"changelog"],["progress","In progress",n("progress"),"upcoming"],
+  const t = [["ready","In the next update",n("ready"),"changelog"],["testing","In testing",n("testing"),"changelog"],["progress","In progress",n("progress"),"upcoming"],
              ["planned","Planned",n("planned"),"upcoming"],["known","Known issues",n("known"),"known"],
-             ["fixed","Fixed in the last 30 days",recent,"changelog"]];
+             ["fixed","Released in the last 30 days",recent,"changelog"]];
   $("#tiles").innerHTML = t.map(([k,l,c,go]) => `<button class="tile t-${k}" data-go="${go}"><b>${c}</b><span>${l}</span></button>`).join("");
   document.querySelectorAll(".tile").forEach(b => b.onclick = () => setTab(b.dataset.go));
 }
@@ -188,7 +190,7 @@ fetch("roadmap.json", {cache:"no-store"}).then(r => r.json()).then(d => {
   const start = location.hash.slice(1), m = start.match(/^item-(\d+)$/);
   if(m){
     const it = d.items.find(i => i.id === +m[1]);
-    if(it){ openId = it.id; tab = ["fixed","testing"].includes(it.status) ? "changelog" : it.status === "known" ? "known" : "upcoming"; }
+    if(it){ openId = it.id; tab = ["fixed","testing","ready"].includes(it.status) ? "changelog" : it.status === "known" ? "known" : "upcoming"; }
     setTab(tab); history.replaceState(null, "", "#item-" + m[1]);
     const el = document.getElementById("item-" + m[1]); if(el) el.scrollIntoView({block:"center"});
   } else setTab(["changelog","upcoming","known"].includes(start) ? start : "changelog");
