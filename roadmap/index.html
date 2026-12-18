@@ -47,6 +47,7 @@
   ul.items{list-style:none;margin:0;padding:0;background:var(--paper);border:1px solid var(--rule);border-radius:8px}
   ul.items li{border-top:1px solid var(--rule)}
   ul.items li:first-child{border-top:0}
+  ul.items li.hit{animation:hit 2.5s ease-out} @keyframes hit{0%,40%{background:#fff3c4}100%{background:transparent}}
   ul.items details>summary{display:grid;grid-template-columns:64px 1fr auto 18px;gap:12px;padding:11px 14px;align-items:baseline;cursor:pointer;list-style:none}
   ul.items details>summary::-webkit-details-marker{display:none}
   ul.items details>summary:hover{background:#faf7ef}
@@ -138,7 +139,8 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let openId = null;
 const fmtShort = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", {day:"numeric", month:"short", year:"numeric"});
-function share(e, id){ e.preventDefault(); history.replaceState(null, "", "#item-" + id); if(navigator.clipboard) navigator.clipboard.writeText(location.href).catch(()=>{}); e.target.textContent = "Link copied"; }
+const itemUrl = id => location.origin + location.pathname + "?item=" + id;
+function share(e, id){ e.preventDefault(); const u = itemUrl(id); history.replaceState(null, "", "?item=" + id); if(navigator.clipboard) navigator.clipboard.writeText(u).catch(()=>{}); e.target.textContent = "Link copied"; }
 const fmtDate = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", {weekday:"short", day:"numeric", month:"long", year:"numeric"});
 
 function filtered(){
@@ -151,7 +153,7 @@ function list(items){
   return '<ul class="items">' + items.map(i => `<li id="item-${i.id}"><details${openId === i.id ? " open" : ""}><summary><span class="id">#${i.id}</span>
     <div><div class="title">${esc(i.title)}</div><div class="mods">${i.mods.map(m => `<span class="chip">${esc(m)}</span>`).join("")}</div></div>
     <span class="pill ${i.type}">${i.type}</span><span class="chev" aria-hidden="true">&#9654;</span></summary>
-    <div class="more">${i.summary ? `<p>${esc(i.summary)}</p>` : ""}<div class="meta"><span><b>Status:</b> ${i.status === "known" ? "Known issue" : STATUS[i.status].label}</span>${i.opened ? `<span><b>Reported:</b> ${fmtShort(i.opened)}</span>` : ""}${i.closed ? `<span><b>${i.status === "notplanned" ? "Closed" : "Released"}:</b> ${fmtShort(i.closed)}</span>` : ""}<span><a href="#item-${i.id}" onclick="share(event,${i.id})">Link to this item</a></span></div></div></details></li>`).join("") + '</ul>';
+    <div class="more">${i.summary ? `<p>${esc(i.summary)}</p>` : ""}<div class="meta"><span><b>Status:</b> ${i.status === "known" ? "Known issue" : STATUS[i.status].label}</span>${i.opened ? `<span><b>Reported:</b> ${fmtShort(i.opened)}</span>` : ""}${i.closed ? `<span><b>${i.status === "notplanned" ? "Closed" : "Released"}:</b> ${fmtShort(i.closed)}</span>` : ""}<span><a href="?item=${i.id}" onclick="share(event,${i.id})">Copy link to this item</a></span></div></div></details></li>`).join("") + '</ul>';
 }
 function section(key, items, note){
   const s = STATUS[key];
@@ -163,13 +165,25 @@ function goItem(e, id){
   q = ""; mod = ""; type = ""; theme = ""; $("#q").value = ""; $("#mod").value = ""; $("#theme").value = "";
   document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-pressed", x.dataset.type === ""));
   openId = id; setTab(["fixed","testing","ready"].includes(it.status) ? "changelog" : it.status === "known" ? "known" : "upcoming");
-  history.replaceState(null, "", "#item-" + id);
-  const el = document.getElementById("item-" + id); if(el) el.scrollIntoView({block:"center"});
+  history.replaceState(null, "", "?item=" + id);
+  requestAnimationFrame(() => setTimeout(() => {
+    const el = document.getElementById("item-" + id); if(!el) return;
+    el.scrollIntoView({block:"center"}); el.classList.add("hit"); setTimeout(() => el.classList.remove("hit"), 2500);
+  }, 60));
 }
+function route(){
+  const qs = new URLSearchParams(location.search), h = location.hash.slice(1);
+  const m = (qs.get("item") || "").match(/^#?(\d+)$/) || h.match(/^item-(\d+)$/) || h.match(/^(\d+)$/);
+  if(m && data.items.some(i => i.id === +m[1])) return goItem(null, +m[1]);
+  const t = qs.get("tab") || h;
+  setTab(["overview","changelog","upcoming","known"].includes(t) ? t : "overview");
+}
+window.addEventListener("hashchange", route);
+window.addEventListener("popstate", route);
 function showTheme(id){ theme = id; $("#theme").value = id; setTab("upcoming"); }
 function overview(){
   const order = {progress:0, testing:1, ready:2, planned:0, considering:1};
-  const li = i => `<li><i style="background:${DOT[i.status]}"></i><a href="#item-${i.id}" onclick="goItem(event,${i.id})">${esc(i.title)}</a></li>`;
+  const li = i => `<li><i style="background:${DOT[i.status]}"></i><a href="?item=${i.id}" onclick="goItem(event,${i.id})">${esc(i.title)}</a></li>`;
   const lane = (h, items) => `<div class="lane"><h4>${h}</h4>${items.length ? "<ul>" + items.map(li).join("") + "</ul>" : '<div class="none">Nothing yet</div>'}</div>`;
   let html = '<p class="intro">The main areas of work across the mods. Each bar shows how far that area has come; click an item for details.</p><div class="themes">';
   data.themes.forEach(t => {
@@ -229,7 +243,7 @@ function tiles(){
 }
 function setTab(t){
   tab = t; document.querySelectorAll("nav.tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === t));
-  history.replaceState(null, "", "#" + t); render();
+  history.replaceState(null, "", location.pathname + "#" + t); render();
 }
 document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => setTab(b.dataset.tab));
 $("#q").oninput = e => { q = e.target.value; render(); };
@@ -245,13 +259,7 @@ fetch("roadmap.json", {cache:"no-store"}).then(r => r.json()).then(d => {
   (d.themes || []).forEach(t => $("#theme").insertAdjacentHTML("beforeend", `<option value="${esc(t.id)}">${esc(t.name)}</option>`));
   [...new Set(d.items.flatMap(i => i.mods))].sort().forEach(m => $("#mod").insertAdjacentHTML("beforeend", `<option>${esc(m)}</option>`));
   tiles();
-  const start = location.hash.slice(1), m = start.match(/^item-(\d+)$/);
-  if(m){
-    const it = d.items.find(i => i.id === +m[1]);
-    if(it){ openId = it.id; tab = ["fixed","testing","ready"].includes(it.status) ? "changelog" : it.status === "known" ? "known" : "upcoming"; }
-    setTab(tab); history.replaceState(null, "", "#item-" + m[1]);
-    const el = document.getElementById("item-" + m[1]); if(el) el.scrollIntoView({block:"center"});
-  } else setTab(["overview","changelog","upcoming","known"].includes(start) ? start : "overview");
+  route();
 }).catch(() => { $("#view").innerHTML = '<div class="empty">The roadmap could not be loaded. Please try again later.</div>'; });
 </script>
 </body>
