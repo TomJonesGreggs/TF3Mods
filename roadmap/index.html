@@ -45,8 +45,18 @@
   h2 .dot{width:10px;height:10px;border-radius:50%;display:inline-block}
   .group-date{font:600 .95rem Barlow,sans-serif;color:var(--muted);margin:18px 0 6px;text-transform:uppercase;letter-spacing:.04em}
   ul.items{list-style:none;margin:0;padding:0;background:var(--paper);border:1px solid var(--rule);border-radius:8px}
-  ul.items li{display:grid;grid-template-columns:64px 1fr auto;gap:12px;padding:11px 14px;border-top:1px solid var(--rule);align-items:baseline}
+  ul.items li{border-top:1px solid var(--rule)}
   ul.items li:first-child{border-top:0}
+  ul.items details>summary{display:grid;grid-template-columns:64px 1fr auto 18px;gap:12px;padding:11px 14px;align-items:baseline;cursor:pointer;list-style:none}
+  ul.items details>summary::-webkit-details-marker{display:none}
+  ul.items details>summary:hover{background:#faf7ef}
+  ul.items details>summary:focus-visible{outline:2px solid var(--band);outline-offset:-2px}
+  .chev{color:var(--grey);font-size:.8rem;transition:transform .15s;align-self:center}
+  details[open] .chev{transform:rotate(90deg)}
+  .more{padding:0 14px 14px 90px;color:#33403b}
+  .more p{margin:0 0 8px}
+  .meta{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.85rem;color:var(--muted)}
+  .meta b{font-weight:600;color:var(--ink)}
   .id{color:var(--grey);font:600 .9rem "Barlow Condensed",sans-serif}
   .title{font-weight:500}
   .mods{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
@@ -58,7 +68,7 @@
   footer{color:var(--muted);font-size:.85rem;padding:32px 0 48px}
   @media (max-width:760px){
     .tiles{grid-template-columns:repeat(2,1fr)} .tiles .tile:last-child{grid-column:span 2}
-    ul.items li{grid-template-columns:48px 1fr} ul.items li .pill{grid-column:2;justify-self:start}
+    ul.items details>summary{grid-template-columns:44px 1fr 14px} ul.items summary .pill{grid-column:2;justify-self:start;grid-row:2} ul.items summary .chev{grid-column:3;grid-row:1} .more{padding-left:70px}
     h1{font-size:1.7rem} nav.tabs button{padding:8px 9px;font-size:.95rem}
   }
 </style>
@@ -103,6 +113,9 @@ const STATUS = {
 let data = {items:[]}, tab = "changelog", q = "", mod = "", type = "";
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let openId = null;
+const fmtShort = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", {day:"numeric", month:"short", year:"numeric"});
+function share(e, id){ e.preventDefault(); history.replaceState(null, "", "#item-" + id); if(navigator.clipboard) navigator.clipboard.writeText(location.href).catch(()=>{}); e.target.textContent = "Link copied"; }
 const fmtDate = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", {weekday:"short", day:"numeric", month:"long", year:"numeric"});
 
 function filtered(){
@@ -112,9 +125,10 @@ function filtered(){
 }
 function list(items){
   if(!items.length) return '<div class="empty">Nothing here for this filter.</div>';
-  return '<ul class="items">' + items.map(i => `<li><span class="id">#${i.id}</span>
+  return '<ul class="items">' + items.map(i => `<li id="item-${i.id}"><details${openId === i.id ? " open" : ""}><summary><span class="id">#${i.id}</span>
     <div><div class="title">${esc(i.title)}</div><div class="mods">${i.mods.map(m => `<span class="chip">${esc(m)}</span>`).join("")}</div></div>
-    <span class="pill ${i.type}">${i.type}</span></li>`).join("") + '</ul>';
+    <span class="pill ${i.type}">${i.type}</span><span class="chev" aria-hidden="true">&#9654;</span></summary>
+    <div class="more">${i.summary ? `<p>${esc(i.summary)}</p>` : ""}<div class="meta"><span><b>Status:</b> ${i.status === "known" ? "Known issue" : STATUS[i.status].label}</span>${i.opened ? `<span><b>Reported:</b> ${fmtShort(i.opened)}</span>` : ""}${i.closed ? `<span><b>${i.status === "notplanned" ? "Closed" : "Fixed"}:</b> ${fmtShort(i.closed)}</span>` : ""}<span><a href="#item-${i.id}" onclick="share(event,${i.id})">Link to this item</a></span></div></div></details></li>`).join("") + '</ul>';
 }
 function section(key, items, note){
   const s = STATUS[key];
@@ -171,8 +185,13 @@ fetch("roadmap.json", {cache:"no-store"}).then(r => r.json()).then(d => {
   $("#report").href = d.form;
   [...new Set(d.items.flatMap(i => i.mods))].sort().forEach(m => $("#mod").insertAdjacentHTML("beforeend", `<option>${esc(m)}</option>`));
   tiles();
-  const start = location.hash.slice(1);
-  setTab(["changelog","upcoming","known"].includes(start) ? start : "changelog");
+  const start = location.hash.slice(1), m = start.match(/^item-(\d+)$/);
+  if(m){
+    const it = d.items.find(i => i.id === +m[1]);
+    if(it){ openId = it.id; tab = ["fixed","testing"].includes(it.status) ? "changelog" : it.status === "known" ? "known" : "upcoming"; }
+    setTab(tab); history.replaceState(null, "", "#item-" + m[1]);
+    const el = document.getElementById("item-" + m[1]); if(el) el.scrollIntoView({block:"center"});
+  } else setTab(["changelog","upcoming","known"].includes(start) ? start : "changelog");
 }).catch(() => { $("#view").innerHTML = '<div class="empty">The roadmap could not be loaded. Please try again later.</div>'; });
 </script>
 </body>
