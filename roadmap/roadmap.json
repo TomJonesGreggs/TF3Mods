@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T16:29Z",
+"updated": "2026-12-18T17:11Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -450,6 +450,32 @@
 "closed": "2026-12-11"
 },
 {
+"id": 52,
+"title": "True 3- and 4-aspect colour-light signals",
+"mods": [
+"British Economy",
+"British Signal Boxes",
+"British Signals"
+],
+"summary": "Colour-light signals that show real double yellow, single yellow and green aspects, with junction feathers, instead of only red or green.",
+"type": "Feature",
+"status": "planned",
+"opened": "2026-12-04",
+"closed": null
+},
+{
+"id": 53,
+"title": "Underground and light rail/tram stations",
+"mods": [
+"British Railway Stations"
+],
+"summary": "Underground, light rail and tram station pieces for the British stations series.",
+"type": "Feature",
+"status": "planned",
+"opened": "2026-12-04",
+"closed": null
+},
+{
 "id": 54,
 "title": "Trains at terminus stations stop clipped into the buffers",
 "mods": [
@@ -843,6 +869,18 @@
 "closed": null
 },
 {
+"id": 101,
+"title": "Dynamic train routing: overtaking and route choice",
+"mods": [
+"Dynamic Train Pathfinding"
+],
+"summary": "Trains take another road when theirs is blocked, and faster trains overtake slower ones where a loop or spare platform lets them. In closed beta as Dynamic Train Pathfinding.",
+"type": "Feature",
+"status": "testing",
+"opened": "2026-12-06",
+"closed": null
+},
+{
 "id": 103,
 "title": "Headcodes: fast stopping trains were given express (class 1) codes",
 "mods": [
@@ -1033,6 +1071,35 @@
 "status": "fixed",
 "opened": "2026-12-11",
 "closed": "2026-12-13"
+},
+{
+"id": 120,
+"title": "Working hump yards: wagons sorted into new trains",
+"mods": [
+"British Economy",
+"British Railway Yards",
+"Dynamic Train Pathfinding",
+"Yard shunting"
+],
+"summary": "Freight arrives at a reception road, is pushed over the hump and sorted wagon by wagon into roads for each destination, then leaves as new trains. A 1960s-style compact yard is being tested end to end with real trains carrying their cargo.",
+"type": "Feature",
+"status": "progress",
+"opened": "2026-12-11",
+"closed": null
+},
+{
+"id": 123,
+"title": "Southern Railway and GWR stations and buildings",
+"mods": [
+"British Railway Stations",
+"British Stations Expanded",
+"British Stations Expanded Again"
+],
+"summary": "Southern and Great Western style station buildings, in the new British Stations Expanded Again pack. Built and being tested before release.",
+"type": "Feature",
+"status": "testing",
+"opened": "2026-12-11",
+"closed": null
 },
 {
 "id": 125,
@@ -1241,6 +1308,165 @@
 "type": "Feature",
 "status": "planned",
 "opened": "2026-12-13",
+"closed": null
+},
+{
+"id": 165,
+"title": "Automatic speed boards could stand in another track at junctions",
+"mods": [
+"British Lineside"
+],
+"summary": "The board placed by a laid speed restriction could land in the middle of the other track at a junction. It now stands clear of every track. Fix in testing.",
+"type": "Bug",
+"status": "testing",
+"opened": "2026-12-17",
+"closed": null
+},
+{
+"id": 166,
+"title": "Christmas Market specials with hired stock weren't paid",
+"mods": [
+"British Economy"
+],
+"summary": "With hired stock, a special could show as met but its share was never paid. Hired specials are now paid from the fares they took. Fix in testing.",
+"type": "Bug",
+"status": "testing",
+"opened": "2026-12-17",
+"closed": null
+},
+{
+"id": 167,
+"title": "Water troughs not registering or paying",
+"mods": [
+"British Economy"
+],
+"summary": "Water troughs weren't being recorded on routes, so they did nothing. They now register and pay, and their window shows the right station range. Fix in testing.",
+"type": "Bug",
+"status": "testing",
+"opened": "2026-12-17",
+"closed": null
+},
+{
+"id": 168,
+"title": "Semaphore and other signal lamps dark at night",
+"mods": [
+"British Signals"
+],
+"summary": "Semaphore lamps, LED heads, position lights and theatre indicators showed no light at night. They now stay lit. Fix in testing.",
+"type": "Bug",
+"status": "testing",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 169,
+"title": "Flickering on Network SouthEast and Metro canopy bands",
+"mods": [
+"British Railway Stations",
+"Modern British Stations"
+],
+"summary": "The coloured band along the edge of Network SouthEast and Tyne and Wear Metro canopies flickered (z-fighting). Fix in testing.",
+"type": "Bug",
+"status": "testing",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 170,
+"title": "Train types per line",
+"mods": [
+"Dynamic Train Pathfinding"
+],
+"summary": "Give each line a train type (express, regional, freight and so on) so the dispatcher knows what has priority, without needing headcodes. Lines with no type set get a sensible guess from their trains.",
+"type": "Feature",
+"status": "progress",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 261,
+"title": "Locomotives called off a shed to couple to waiting trains",
+"mods": [
+"Dynamic Train Pathfinding",
+"Yard shunting"
+],
+"summary": "Locos belong to a shed instead of a line. When a train of wagons or coaches is ready, a loco is called off the shed, runs light, couples on and takes it away; at the far end it uncouples and goes back to shed. Managed from a new Train Plan window. In closed testing.",
+"type": "Feature",
+"status": "progress",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 262,
+"title": "Running round and releasing the loco at a terminus",
+"mods": [
+"Yard shunting"
+],
+"summary": "A loco that brings its train into a terminus can run round it over a crossover and take it back out, or be released while another loco takes the train. In closed testing.",
+"type": "Feature",
+"status": "progress",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 263,
+"title": "Working turntables",
+"mods": [
+"Yard shunting"
+],
+"summary": "Turntables that really turn locomotives: steam locos are turned when they need to be before taking their next train, tender and all. In closed testing.",
+"type": "Feature",
+"status": "progress",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 264,
+"title": "Station pilots: shunting coaches and wagons at stations and industries",
+"mods": [
+"Yard shunting"
+],
+"summary": "A pilot loco at a station draws empty coaches off to the carriage sidings and brings them back before the next departure. At an industry it moves loaded wagons to the departure road and calls a train loco when there are enough. In closed testing.",
+"type": "Feature",
+"status": "progress",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 265,
+"title": "Calling-on signals for shunting moves",
+"mods": [
+"British Signals",
+"Dynamic Train Pathfinding"
+],
+"summary": "When a loco is called onto a train standing in an occupied platform or siding, the signal shows a calling-on aspect (a small semaphore arm or position lights) while the main signal stays at red. In testing.",
+"type": "Feature",
+"status": "testing",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 266,
+"title": "Yard Master window for marshalling yards",
+"mods": [
+"Yard shunting"
+],
+"summary": "A window to run a yard: what's arriving, what's on each road, which trains are ready to leave, and a 'needs you' list. Built in the British Economy office style.",
+"type": "Feature",
+"status": "progress",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 267,
+"title": "Splitting and joining trains",
+"mods": [
+"Yard shunting"
+],
+"summary": "Trains that divide or join on the way: two units coupled together that split for different branches, or a train that drops a portion. Planned after pilots.",
+"type": "Feature",
+"status": "planned",
+"opened": "2026-12-18",
 "closed": null
 }
 ]
