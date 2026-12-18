@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T19:57Z",
+"updated": "2026-12-18T19:58Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -1702,6 +1702,19 @@
 "type": "Feature",
 "status": "planned",
 "theme": "signalling",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 318,
+"title": "Town demands that follow British history, with a supplies loop",
+"mods": [
+"British Economy"
+],
+"summary": "What towns ask for will follow British history by era, building on the household coal (switching to heating oil from the late 1950s) and mail already in British Economy, and tie into one supplies loop: keep your towns supplied by rail and they reward you. Being scoped now.",
+"type": "Feature",
+"status": "considering",
+"theme": "economy",
 "opened": "2026-12-18",
 "closed": null
 }
