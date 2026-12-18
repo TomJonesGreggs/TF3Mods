@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T19:58Z",
+"updated": "2026-12-18T19:59Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -1715,6 +1715,20 @@
 "type": "Feature",
 "status": "considering",
 "theme": "economy",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 319,
+"title": "British Ports: easier placing for warehouses and coal staiths",
+"mods": [
+"British Economy",
+"British Ports"
+],
+"summary": "The port pieces are being reworked so they're easier to use: warehouses that place cleanly on the quay, and coal staiths that line up with each other and the quay without fiddly adjustment.",
+"type": "Feature",
+"status": "planned",
+"theme": "world",
 "opened": "2026-12-18",
 "closed": null
 }
