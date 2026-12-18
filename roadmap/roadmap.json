@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T19:12Z",
+"updated": "2026-12-18T19:56Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -1666,6 +1666,19 @@
 "closed": null
 },
 {
+"id": 298,
+"title": "Live network map in your web browser",
+"mods": [
+"Live Network Map"
+],
+"summary": "A live map of your network outside the game, in a line-map style with trains shown by headcode, alongside the signal box panel (#316). It needs the Lua Bridge mod from GitHub.",
+"type": "Feature",
+"status": "planned",
+"theme": "signalling",
+"opened": "2026-12-18",
+"closed": null
+},
+{
 "id": 299,
 "title": "Newcastle Central station",
 "mods": [
@@ -1675,6 +1688,20 @@
 "type": "Feature",
 "status": "considering",
 "theme": "stations",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 316,
+"title": "Live signal box panel in your web browser",
+"mods": [
+"Dynamic Train Pathfinding",
+"Live Network Map"
+],
+"summary": "A live Network Rail-style signal box panel of your network, in a web browser beside the game: occupied track, routes set, signal aspects and train headcodes. It needs the Lua Bridge mod, which will be shared on GitHub rather than mod.io.",
+"type": "Feature",
+"status": "planned",
+"theme": "signalling",
 "opened": "2026-12-18",
 "closed": null
 }
@@ -1688,7 +1715,7 @@
 {
 "id": "signalling",
 "name": "Signalling and routing",
-"blurb": "British signals that work with the trains: dynamic routing and overtaking, train types per line, multi-aspect signals, signal boxes and level crossings."
+"blurb": "British signals that work with the trains: dynamic routing and overtaking, train types per line, multi-aspect signals, signal boxes, level crossings, and a live signal box panel in your browser."
 },
 {
 "id": "stations",
