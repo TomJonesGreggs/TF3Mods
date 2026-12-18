@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T20:54Z",
+"updated": "2026-12-18T21:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -454,7 +454,7 @@
 ],
 "summary": "Requested: GWR-style stations, an elevated station entrance and a road over the top of stations.",
 "type": "Feature",
-"status": "planned",
+"status": "testing",
 "theme": "stations",
 "opened": "2026-12-03",
 "closed": null
@@ -491,11 +491,12 @@
 "mods": [
 "British Economy",
 "British Signal Boxes",
-"British Signals"
+"British Signals",
+"Dynamic Train Pathfinding"
 ],
 "summary": "Colour-light signals that show real double yellow, single yellow and green aspects, with junction feathers, instead of only red or green.",
 "type": "Feature",
-"status": "planned",
+"status": "fixed",
 "theme": "signalling",
 "opened": "2026-12-04",
 "closed": null
@@ -965,11 +966,13 @@
 "id": 105,
 "title": "Error in the log at game start (British station mods)",
 "mods": [
-"British Stations Expanded"
+"British Railway Stations",
+"British Stations Expanded",
+"Curved Platforms"
 ],
-"summary": "A red error entry appears in the log at game start with the three British station mods. Waiting for more detail to track it down.",
+"summary": "A red error entry appeared in the log at game start with the three British station mods. Fixed in the current versions.",
 "type": "Bug",
-"status": "considering",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
 "closed": null
@@ -1073,7 +1076,7 @@
 ],
 "summary": "Two-way canals with more capacity. Canal work is on hold for now.",
 "type": "Feature",
-"status": "considering",
+"status": "planned",
 "theme": "world",
 "opened": "2026-12-08",
 "closed": null
@@ -1084,9 +1087,9 @@
 "mods": [
 "British Lineside"
 ],
-"summary": "Whistle boards don't make trains sound their horn. Being investigated.",
+"summary": "Whistle boards don't make trains sound their horn. A fix is being tested.",
 "type": "Bug",
-"status": "progress",
+"status": "testing",
 "theme": "lineside",
 "opened": "2026-12-08",
 "closed": null
@@ -1137,7 +1140,7 @@
 ],
 "summary": "More footbridge variants: stairs on both sides, and early footbridges facing the other way. Being looked at.",
 "type": "Feature",
-"status": "considering",
+"status": "planned",
 "theme": "stations",
 "opened": "2026-12-10",
 "closed": null
