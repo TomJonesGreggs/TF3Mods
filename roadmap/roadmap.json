@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T06:49Z",
+"updated": "2026-12-19T07:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -1343,7 +1343,7 @@
 ],
 "summary": "A fares policy for the late game: each January choose to follow costs, hold fares or go above costs.",
 "type": "Feature",
-"status": "planned",
+"status": "considering",
 "theme": "economy",
 "opened": "2026-12-11",
 "closed": null
