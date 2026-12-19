@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T12:29Z",
+"updated": "2026-12-19T12:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -1756,8 +1756,19 @@
 ],
 "summary": "When a slow and a fast train stand at the same station on different platforms, the slow one can be sent off first and the fast one ends up stuck behind it. Dynamic Train Pathfinding should let the faster train go first.",
 "type": "Bug",
-"status": "progress",
+"status": "testing",
 "theme": "signalling",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 343,
+"title": "Weathering: soot and grime on buildings and walls",
+"mods": [],
+"summary": "An idea to let buildings, retaining walls and other structures show their age with soot and grime, set per model, so a steam-era railway can look worked-in.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
 "opened": "2026-12-19",
 "closed": null
 }
