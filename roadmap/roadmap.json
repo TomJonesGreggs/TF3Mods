@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T22:49Z",
+"updated": "2026-12-19T23:52Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -937,6 +937,20 @@
 "closed": null
 },
 {
+"id": 96,
+"title": "Modern platform LED lamps poke through glass canopies",
+"mods": [
+"British Stations Expanded",
+"Modern British Stations"
+],
+"summary": "The Modern Platform LED lamps stand under the glass Modern Platform Canopies and poke through the glazing. A fix is waiting to be checked in game.",
+"type": "Bug",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-06",
+"closed": null
+},
+{
 "id": 101,
 "title": "Dynamic train routing: overtaking and route choice",
 "mods": [
@@ -1496,6 +1510,19 @@
 "closed": null
 },
 {
+"id": 199,
+"title": "Supplies: a new quarry appears every January",
+"mods": [
+"British Economy"
+],
+"summary": "The supplies feature can add a fresh quarry every January because the one added the year before isn't counted, or may never have been built. A fix is waiting to be checked in game.",
+"type": "Bug",
+"status": "testing",
+"theme": "economy",
+"opened": null,
+"closed": null
+},
+{
 "id": 261,
 "title": "Locomotives called off a shed to couple to waiting trains",
 "mods": [
@@ -1736,6 +1763,141 @@
 "closed": null
 },
 {
+"id": 324,
+"title": "Hump yard: hump signals, gradient posts and cabin steps rework",
+"mods": [
+"British Railway Yards"
+],
+"summary": "The hump signals aren't up to the standard of the British signals, the gradient posts sit in the wrong places, and the hump cabin's steps are below ground. All three are being reworked. In testing.",
+"type": "Bug",
+"status": "testing",
+"theme": "shunting",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 325,
+"title": "Yard wagons don't hold signals, so trains can be sent onto them",
+"mods": [
+"Dynamic Train Pathfinding",
+"Yard shunting"
+],
+"summary": "Wagons waiting in the yard's reception and departure roads don't count as trains for signalling, so another train can be given a clear signal onto the same road. The hump and sorting roads are already closed off; a fix for the reception and departure roads is in testing.",
+"type": "Bug",
+"status": "testing",
+"theme": "shunting",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 326,
+"title": "Yard engines go to the nearest depot and can't reach departure roads",
+"mods": [
+"Yard shunting"
+],
+"summary": "After bringing a train into the reception roads, the engine went to the nearest depot, which might have no way to the departure roads, so made-up trains never left. The fix sends it to a depot that can reach them. In testing.",
+"type": "Bug",
+"status": "testing",
+"theme": "shunting",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 327,
+"title": "Avoiding line round the hump for engines and through trains",
+"mods": [
+"British Railway Yards",
+"Yard shunting"
+],
+"summary": "Without a way round, arriving trains and light engines could run over the hump during sorting. An avoiding line round the hump worked on a test layout; next it becomes part of the yard pieces so every through yard gets one.",
+"type": "Feature",
+"status": "planned",
+"theme": "shunting",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 328,
+"title": "Yard station: name the reception and departure roads",
+"mods": [
+"Yard shunting"
+],
+"summary": "When setting up yard lines, the yard station's roads only show as numbers, so you can't tell reception from departure. The idea is to show them as separate Reception and Departure stations within the one yard while goods still transfer between them. In testing.",
+"type": "Feature",
+"status": "testing",
+"theme": "shunting",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 329,
+"title": "Towns don't accept newspapers",
+"mods": [
+"British Economy"
+],
+"summary": "After being asked to build a newspaper press, no town starts accepting newspapers, so the papers just sit in the warehouse. A fix is waiting to be checked in game.",
+"type": "Bug",
+"status": "testing",
+"theme": "economy",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 330,
+"title": "UK motorway crash barriers",
+"mods": [],
+"summary": "Player suggestion: crash barriers like those on UK motorways. Not yet looked at.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 331,
+"title": "Motorway pack with signs you can reword",
+"mods": [],
+"summary": "Player suggestion: a motorway pack with UK-style signs whose wording can be changed, plus crash barriers. Not yet looked at.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 332,
+"title": "Adjustable length for special economy stations and loaders",
+"mods": [],
+"summary": "Player suggestion: be able to change the length of the special economy stations and the other special stations such as the coal and mineral loaders. Not yet looked at.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 334,
+"title": "Some trains on a line terminate early or skip a stop",
+"mods": [],
+"summary": "Player suggestion: let, say, one in three trains on a line terminate early at a chosen stop to boost frequency on the core section, or skip a quiet stop, possibly for buses and trams too. Not yet looked at.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 335,
+"title": "Bonus income for trains with a restaurant or buffet car",
+"mods": [],
+"summary": "Player suggestion: a bonus payment for trains that include a restaurant or buffet car, much like the payment for a refreshment building at a station, and perhaps sleeper trains that work like charter trains. Not yet looked at.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-19",
+"closed": null
+},
+{
 "id": 341,
 "title": "Farms and other base-game industries show mixed or floating British Industries models",
 "mods": [
@@ -1773,6 +1935,17 @@
 "closed": null
 },
 {
+"id": 344,
+"title": "Let players comment on roadmap items",
+"mods": [],
+"summary": "Idea: a Comment link on each roadmap item so players can send feedback on it through a short form, with no account needed. Waiting on a decision.",
+"type": "Feature",
+"status": "progress",
+"theme": "economy",
+"opened": "2026-12-19",
+"closed": null
+},
+{
 "id": 346,
 "title": "Trains snap to a lower speed limit instead of braking down to it",
 "mods": [],
@@ -1780,6 +1953,204 @@
 "type": "Bug",
 "status": "testing",
 "theme": "economy",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 347,
+"title": "Trains eased at yellow signals stay slow after loading a save",
+"mods": [],
+"summary": "Trains that had been slowed for a yellow signal when the game was saved could keep that lower speed for good after loading, and switching the easing setting on then slowed them further. A fix that puts them back to normal speed on load is in testing.",
+"type": "Bug",
+"status": "testing",
+"theme": "economy",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 348,
+"title": "Use the game's own station buildings with British platforms",
+"mods": [
+"British Railway Stations"
+],
+"summary": "Idea: let the base game's station buildings be used with the British station modules, adding steps so their platform-side doors open onto the British platforms, which sit at a different height. At the idea stage.",
+"type": "Feature",
+"status": "planned",
+"theme": "stations",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 350,
+"title": "Yard wagons left stuck on the track after loading a save",
+"mods": [
+"Yard shunting"
+],
+"summary": "Wagons caught going over the hump or being drawn out when a game was saved could be left standing on the running lines after loading, and trains ran through them. The fix clears any such left-over wagons on load, while sorted wagons on the sorting roads stay. In testing.",
+"type": "Bug",
+"status": "testing",
+"theme": "shunting",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 355,
+"title": "Hump yards players can build on their own maps",
+"mods": [
+"Yard shunting"
+],
+"summary": "Making hump yards easier to understand and build: how mixed goods get into the reception roads, how sorted goods leave from the departure roads, and a clear set of layout rules with a checker that confirms all the required routes exist. In design.",
+"type": "Feature",
+"status": "planned",
+"theme": "shunting",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 357,
+"title": "Yard Master: a Check yard button for layout rules",
+"mods": [
+"Yard shunting"
+],
+"summary": "A Check yard button on the Yard Master's Yard tab checks a hump yard against ten layout rules, such as every reception road being reachable from the main line, sorting roads long enough for outgoing trains and signals into the reception and departure roads. Each rule shows a tick or a cross in plain words, with a Show button that moves the camera to it. In testing.",
+"type": "Feature",
+"status": "testing",
+"theme": "shunting",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 369,
+"title": "Terminal stations: place your own buffer stops",
+"mods": [
+"British Railway Stations",
+"British Stations Expanded Again"
+],
+"summary": "Idea: terminal stations could come without built-in buffer stops, so players can choose and place their own at each road end, such as timber beam, hydraulic, sliding friction or modern types by era. Still being scoped.",
+"type": "Feature",
+"status": "planned",
+"theme": "stations",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 371,
+"title": "Running-in boards clip platform number signs and roof columns",
+"mods": [
+"British Railway Stations",
+"British Stations Expanded Again"
+],
+"summary": "Running-in boards are spaced along the platform without checking what else stands there, so platform number signs and trainshed roof columns poke through them. The planned fix moves each board to the nearest clear spot, or leaves one out, in every station pack that places them.",
+"type": "Bug",
+"status": "known",
+"theme": "stations",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 374,
+"title": "Station Name in Stones won't place and doesn't spell the name",
+"mods": [
+"British Railway Stations"
+],
+"summary": "The Station Name in Stones piece, a grass bank for the best-kept station prize, can't be placed at the station, and its stones don't spell out the station's name. Both are being looked into.",
+"type": "Bug",
+"status": "considering",
+"theme": "stations",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 376,
+"title": "No terminus fence at a bay end closed by a plain platform piece",
+"mods": [
+"British Economy",
+"British Railway Stations"
+],
+"summary": "When a plain platform piece was laid across the end of a bay road as the concourse, no fence was put across the track end. Any platform piece standing across a track end now gets the terminus fence, in all the British station packs. In testing.",
+"type": "Bug",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 377,
+"title": "Footbridge removed when a non-track module splits the station",
+"mods": [
+"British Economy",
+"British Railway Stations"
+],
+"summary": "Footbridges were deleted when a gap, grass strip or other module without track lay between their two platforms. The fix lets a footbridge span any station slot between them as long as it lands on a platform at each end, in all the British station packs. In testing.",
+"type": "Bug",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 378,
+"title": "GWR station building: open entrances and add-on wings",
+"mods": [
+"British Railway Stations"
+],
+"summary": "The GWR stone station building's doorways are dark voids, so it doesn't read as a way through to the trains. Planned: a lit booking hall behind the doors with a way through to the platform, and matching wing pieces that attach to either end to lengthen the frontage.",
+"type": "Feature",
+"status": "planned",
+"theme": "stations",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 379,
+"title": "Company board should repaint the whole station",
+"mods": [
+"British Railway Stations",
+"British Stations Expanded Again"
+],
+"summary": "Placing a railway company board only repaints the grand terminus pieces and adds a small sign; footbridges, lamps, benches and other platform furniture keep their own colours. The aim is for the company choice to repaint every piece of the station by era, with no visible sign, while existing stations keep their current colours. Being planned.",
+"type": "Feature",
+"status": "planned",
+"theme": "stations",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 380,
+"title": "Overhead-line version of the cranked platform-end signal post",
+"mods": [
+"British Signals"
+],
+"summary": "The straight signal posts have a version with a mesh safe-working platform for electrified lines, but the cranked platform-end post did not. This adds it for both the BR filament and modern LED signals, 2, 3 and 4 aspects, with or without a junction indicator, without changing existing signals. In testing.",
+"type": "Feature",
+"status": "testing",
+"theme": "signalling",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 381,
+"title": "Cantilever signal arm too short to reach the second line",
+"mods": [
+"British Signals"
+],
+"summary": "On a cantilever, the arm stopped short of the far track, so the signal head hung off the end instead of over the line it controls. The arm now reaches to the centre of the far line for both track spacings, and existing signals rebuild to the new length. In testing.",
+"type": "Bug",
+"status": "testing",
+"theme": "signalling",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 384,
+"title": "Signal posts float above the ballast with the base off to one side",
+"mods": [
+"British Signals"
+],
+"summary": "Signal posts could stand in mid-air just above the ballast, with the concrete base and location case set apart by the side of the line. The fix stands every post on its own base at ground level with the case beside it, for every mounting and both signal styles. In testing.",
+"type": "Bug",
+"status": "testing",
+"theme": "signalling",
 "opened": "2026-12-19",
 "closed": null
 }
