@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T11:49Z",
+"updated": "2026-12-19T12:29Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -1490,7 +1490,7 @@
 ],
 "summary": "Give each line a train type (express, regional, freight and so on) so the dispatcher knows what has priority, without needing headcodes. Lines with no type set get a sensible guess from their trains.",
 "type": "Feature",
-"status": "progress",
+"status": "testing",
 "theme": "signalling",
 "opened": "2026-12-18",
 "closed": null
@@ -1733,6 +1733,32 @@
 "status": "planned",
 "theme": "world",
 "opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 341,
+"title": "Farms and other base-game industries show mixed or floating British Industries models",
+"mods": [
+"British Industries"
+],
+"summary": "Older versions of British Industries: Primary re-dress the game's own farms, coal mines, steel mills, quarries and breweries, and parts of the game's buildings are left behind or out of place, farms worst of all. The fix makes the pack placeable buildings only and leaves the game's industries untouched; it is being tested for the next update.",
+"type": "Bug",
+"status": "considering",
+"theme": "world",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 342,
+"title": "Slow train leaves a station first and holds up a fast train that was waiting at another platform",
+"mods": [
+"Dynamic Train Pathfinding"
+],
+"summary": "When a slow and a fast train stand at the same station on different platforms, the slow one can be sent off first and the fast one ends up stuck behind it. Dynamic Train Pathfinding should let the faster train go first.",
+"type": "Bug",
+"status": "progress",
+"theme": "signalling",
+"opened": "2026-12-19",
 "closed": null
 }
 ],
