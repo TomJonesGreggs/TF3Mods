@@ -58,6 +58,7 @@
   .more p{margin:0 0 8px}
   .meta{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.85rem;color:var(--muted)}
   .meta b{font-weight:600;color:var(--ink)}
+  .more p.hint{margin:8px 0 0;font-size:.82rem;color:var(--muted)} .more p.hint b{font-weight:600;color:var(--ink)}
   .id{color:var(--grey);font:600 .9rem "Barlow Condensed",sans-serif}
   .title{font-weight:500}
   .mods{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
@@ -141,6 +142,8 @@ let openId = null;
 const fmtShort = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", {day:"numeric", month:"short", year:"numeric"});
 const itemUrl = id => location.origin + location.pathname + "?item=" + id;
 function share(e, id){ e.preventDefault(); const u = itemUrl(id); history.replaceState(null, "", "?item=" + id); if(navigator.clipboard) navigator.clipboard.writeText(u).catch(()=>{}); e.target.textContent = "Link copied"; }
+const hasEntry = () => /^\d+$/.test(String(data.form_entry || ""));
+const commentUrl = i => hasEntry() ? data.form + "?usp=pp_url&entry." + data.form_entry + "=" + encodeURIComponent("Roadmap #" + i.id + ": " + i.title) : data.form;
 const fmtDate = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", {weekday:"short", day:"numeric", month:"long", year:"numeric"});
 
 function filtered(){
@@ -153,7 +156,7 @@ function list(items){
   return '<ul class="items">' + items.map(i => `<li id="item-${i.id}"><details${openId === i.id ? " open" : ""}><summary><span class="id">#${i.id}</span>
     <div><div class="title">${esc(i.title)}</div><div class="mods">${i.mods.map(m => `<span class="chip">${esc(m)}</span>`).join("")}</div></div>
     <span class="pill ${i.type}">${i.type}</span><span class="chev" aria-hidden="true">&#9654;</span></summary>
-    <div class="more">${i.summary ? `<p>${esc(i.summary)}</p>` : ""}<div class="meta"><span><b>Status:</b> ${i.status === "known" ? "Known issue" : STATUS[i.status].label}</span>${i.opened ? `<span><b>Reported:</b> ${fmtShort(i.opened)}</span>` : ""}${i.closed ? `<span><b>${i.status === "notplanned" ? "Closed" : "Released"}:</b> ${fmtShort(i.closed)}</span>` : ""}<span><a href="?item=${i.id}" onclick="share(event,${i.id})">Copy link to this item</a></span></div></div></details></li>`).join("") + '</ul>';
+    <div class="more">${i.summary ? `<p>${esc(i.summary)}</p>` : ""}<div class="meta"><span><b>Status:</b> ${i.status === "known" ? "Known issue" : STATUS[i.status].label}</span>${i.opened ? `<span><b>Reported:</b> ${fmtShort(i.opened)}</span>` : ""}${i.closed ? `<span><b>${i.status === "notplanned" ? "Closed" : "Released"}:</b> ${fmtShort(i.closed)}</span>` : ""}<span><a href="?item=${i.id}" onclick="share(event,${i.id})">Copy link to this item</a></span>${data.form ? `<span><a href="${esc(commentUrl(i))}" target="_blank" rel="noopener">Comment or add details</a></span>` : ""}</div>${data.form && !hasEntry() ? `<p class="hint">Opens the report form. Start the short title with <b>Roadmap #${i.id}</b> so your comment reaches this item.</p>` : ""}</div></details></li>`).join("") + '</ul>';
 }
 function section(key, items, note){
   const s = STATUS[key];
