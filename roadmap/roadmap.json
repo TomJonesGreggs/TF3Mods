@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T12:49Z",
+"updated": "2026-12-19T13:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -1768,6 +1768,17 @@
 "summary": "An idea to let buildings, retaining walls and other structures show their age with soot and grime, set per model, so a steam-era railway can look worked-in.",
 "type": "Feature",
 "status": "planned",
+"theme": "economy",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 346,
+"title": "Trains snap to a lower speed limit instead of braking down to it",
+"mods": [],
+"summary": "When Dynamic Train Pathfinding applies a speed limit (for example a restriction or a lower-speed route), the train's speed drops instantly instead of braking smoothly. We're looking at it.",
+"type": "Bug",
+"status": "progress",
 "theme": "economy",
 "opened": "2026-12-19",
 "closed": null
