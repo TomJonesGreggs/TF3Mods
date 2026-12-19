@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T13:49Z",
+"updated": "2026-12-19T14:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -1778,7 +1778,7 @@
 "mods": [],
 "summary": "When Dynamic Train Pathfinding applies a speed limit (for example a restriction or a lower-speed route), the train's speed drops instantly instead of braking smoothly. We're looking at it.",
 "type": "Bug",
-"status": "progress",
+"status": "testing",
 "theme": "economy",
 "opened": "2026-12-19",
 "closed": null
