@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T15:49Z",
+"updated": "2026-12-20T16:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -2839,7 +2839,7 @@
 ],
 "summary": "Company liveries for British stations are built and waiting to be tested, as an optional pack of their own (British Station Liveries) so players who do not use them load nothing extra; the companies' running-in and platform number boards are in that pack too. A Company piece placed in a station repaints the whole station in that railway's colours by era, with its own name boards and building signs",
 "type": "Feature",
-"status": "testing",
+"status": "progress",
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null,
@@ -3042,7 +3042,7 @@
 "British Railway Stations",
 "Modern British Stations"
 ],
-"summary": "Built, waiting for testing: a new \"Combined Platforms\" tab for platforms that take both passengers and goods, with North Eastern and Modern versions in straight, curved and half-width shapes, and new Modern goods platforms.",
+"summary": "Fixed, waiting for testing: the Combined Platforms tab now sits between the Platforms and Goods tabs, and its tab and pieces are marked with an M. It holds platforms that take both passengers and goods, with North Eastern and Modern versions in straight, curved and half-width shapes, and new Modern goods platforms.",
 "type": "Feature",
 "status": "testing",
 "theme": "stations",
