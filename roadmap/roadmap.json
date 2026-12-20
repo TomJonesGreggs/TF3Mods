@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T01:49Z",
+"updated": "2026-12-20T02:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -2561,7 +2561,7 @@
 ],
 "summary": "Fixed, being tested: the Name in Stones now spells the station's name in whitewashed stones. There is a larger free-placed bank and a smaller one that sits on the platform.",
 "type": "Bug",
-"status": "testing",
+"status": "progress",
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null
@@ -2575,7 +2575,7 @@
 ],
 "summary": "When a plain platform piece was laid across the end of a bay road as the concourse, no fence was put across the track end. Any platform piece standing across a track end now gets the terminus fence, in all the British station packs. In testing.",
 "type": "Bug",
-"status": "testing",
+"status": "progress",
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null
@@ -2713,6 +2713,72 @@
 "status": "testing",
 "theme": "stations",
 "opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 398,
+"title": "Loading gauges",
+"mods": [],
+"summary": "Player suggestion: loading gauges. Not yet looked at.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-20",
+"closed": null
+},
+{
+"id": 399,
+"title": "Game crashes when placing a road cargo bay at a cargo station",
+"mods": [],
+"summary": "Reported by a player: the game crashes as soon as you hover over a slot on the universal cargo station to place one of the mod's road cargo bays. Not yet looked at.",
+"type": "Bug",
+"status": "known",
+"theme": "economy",
+"opened": "2026-12-20",
+"closed": null
+},
+{
+"id": 400,
+"title": "Island platforms at embankment stations",
+"mods": [],
+"summary": "Player suggestion: at embankment stations, let the station building sit under the platforms with the underpass, so tracks can run on the outside with island platforms. Today the building can only go at the edge or end of the station. Not yet looked at.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-20",
+"closed": null
+},
+{
+"id": 401,
+"title": "Longer or customisable specialist stations",
+"mods": [],
+"summary": "Player suggestion: either let ordinary goods stations be set up for faster loading, or let the specialist stations be made longer or customised. Not yet looked at.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-20",
+"closed": null
+},
+{
+"id": 402,
+"title": "Specialist stations with more than one platform",
+"mods": [],
+"summary": "Player suggestion: let specialist stations, such as the wagon tippler, have several platforms as well as being extendable, so they can handle longer trains. Not yet looked at.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-20",
+"closed": null
+},
+{
+"id": 403,
+"title": "British-style storage buildings, such as coal bunkers",
+"mods": [],
+"summary": "Player suggestion: British-style warehouses and other storage buildings, such as a coal bunker or a coal stage like the one at Didcot Railway Centre. Not yet looked at.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-20",
 "closed": null
 }
 ],
