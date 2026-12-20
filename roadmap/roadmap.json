@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T08:49Z",
+"updated": "2026-12-20T09:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -2762,7 +2762,7 @@
 "British Station Gardens and Furniture",
 "Modern British Stations"
 ],
-"summary": "Fixed, in testing: the stones spell the station's name (or, away from any station, the nearest town's), on a larger free-placed bank and a smaller one on the platform. The bank now has a proper grass texture in the tone of the ground around it, with sloped grass ends.",
+"summary": "Fixed, in testing: the stones spell the station's name (or, away from any station, the nearest town's) when you place them, on a larger free-placed bank and a smaller one on the platform, in a proper grass bank. The name is laid once and does not change: after renaming a station, remove the stones and place them again.",
 "type": "Bug",
 "status": "testing",
 "theme": "stations",
@@ -2822,7 +2822,7 @@
 "British Railway Stations",
 "British Stations Expanded Again"
 ],
-"summary": "A Company piece for British stations is built and waiting to be tested: placed in a station, it repaints the footbridges, lamps, benches, canopies, awnings and other platform pieces in that railway company's colours by era, with company-style name and platform number boards, and taking it out returns the station to its usual colours. Station buildings, their signs, the stair and booking halls, ent",
+"summary": "Company liveries for British stations are built and waiting to be tested, as an optional pack of their own (British Station Liveries) so players who do not use them load nothing extra. A Company piece placed in a station repaints the whole station in that railway's colours by era, with its own name boards and building signs. Great Western, Southern, LMS, North Eastern, Great Northern and Caledonia",
 "type": "Feature",
 "status": "testing",
 "theme": "stations",
@@ -3012,9 +3012,9 @@
 "British Economy",
 "British Railway Stations"
 ],
-"summary": "Players found The Coaching Inn slowing big games. A fix is in testing: the inn's checks are now tiny, and Station Name in Stones' daily check is much lighter. A new Era updates setting (Off by default) decides whether inns still change with the years; with it Off, each inn keeps the look it was built with.",
+"summary": "Players found The Coaching Inn slowing big games. A fix is in testing: a new Era updates setting (Off by default) decides whether inns change with the years; with it Off, each inn keeps the look it was built with and the inn's script does nothing. With it On, inns change only at the turn of a year, a few a day. Station Name in Stones no longer checks anything daily: it spells the name once, when p",
 "type": "Feature",
-"status": "progress",
+"status": "testing",
 "theme": "stations",
 "opened": "2026-12-20",
 "closed": null,
