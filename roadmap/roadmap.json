@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T00:51Z",
+"updated": "2026-12-20T01:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -2616,7 +2616,7 @@
 ],
 "summary": "Placing a railway company board only repaints the grand terminus pieces and adds a small sign; footbridges, lamps, benches and other platform furniture keep their own colours. The aim is for the company choice to repaint every piece of the station by era, with no visible sign, while existing stations keep their current colours. Being planned.",
 "type": "Feature",
-"status": "planned",
+"status": "progress",
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null
@@ -2708,9 +2708,9 @@
 "mods": [
 "British Railway Stations"
 ],
-"summary": "The Southern concrete lamp post with the station's name sign is plain and out of proportion. It is going to be remodelled, with a proper lantern and the sign at the right size.",
+"summary": "The Southern concrete lamp post with the station's name sign has been remodelled: a tapered post with a proper swan neck, a six-sided hanging lantern, and the target sign at the right size (a British Railways totem from 1948). It is waiting for an in-game check before release.",
 "type": "Bug",
-"status": "known",
+"status": "testing",
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null
