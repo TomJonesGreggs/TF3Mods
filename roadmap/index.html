@@ -63,6 +63,7 @@
   .title{font-weight:500}
   .mods{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
   .chip{font-size:.75rem;background:#eceae2;color:#3d4542;padding:1px 7px;border-radius:10px;white-space:nowrap}
+  .chip.rel{background:#2c5d8f;color:#fff}
   .pill{font:600 .72rem Barlow,sans-serif;text-transform:uppercase;letter-spacing:.05em;padding:2px 8px;border-radius:4px;white-space:nowrap}
   .pill.Bug{background:#f6e3df;color:var(--red)} .pill.Feature{background:#e1ecf6;color:var(--blue)}
   .empty{padding:18px;color:var(--muted);background:var(--paper);border:1px dashed var(--rule);border-radius:8px}
@@ -112,6 +113,7 @@
     <input id="q" type="search" placeholder="Search titles…" aria-label="Search titles">
     <select id="theme" aria-label="Filter by theme"><option value="">All themes</option></select>
     <select id="mod" aria-label="Filter by mod"><option value="">All mods</option></select>
+    <select id="rel" aria-label="Filter by release"><option value="">Any release</option></select>
     <div class="seg" role="group" aria-label="Type">
       <button data-type="" aria-pressed="true">All</button><button data-type="Bug" aria-pressed="false">Bugs</button><button data-type="Feature" aria-pressed="false">Features</button>
     </div>
@@ -132,7 +134,8 @@ const STATUS = {
   fixed:{label:"Fixed", color:"var(--green)"},
   notplanned:{label:"Not planned", color:"var(--grey)"}
 };
-let data = {items:[], themes:[]}, tab = "overview", q = "", mod = "", type = "", theme = "";
+let data = {items:[], themes:[]}, tab = "overview", q = "", mod = "", type = "", theme = "", rel = "";
+const relName = id => ((data.releases || []).find(r => r.id === id) || {}).name || "";
 const BAR = [["fixed","Released","#2f7d4f"],["ready","In the next update","#7fbf95"],["testing","In testing","#c98a12"],
   ["progress","In progress","#2c5d8f"],["planned","Planned","#9aa9a1"],["considering","Under consideration","#d6d2c6"],["known","Known issue","#a33a2c"]];
 const DOT = Object.fromEntries(BAR.map(b => [b[0], b[2]]));
@@ -148,15 +151,15 @@ const fmtDate = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", {wee
 
 function filtered(){
   const needle = q.trim().toLowerCase();
-  return data.items.filter(i => (!mod || i.mods.includes(mod)) && (!theme || i.theme === theme) && (!type || i.type === type) &&
+  return data.items.filter(i => (!mod || i.mods.includes(mod)) && (!theme || i.theme === theme) && (!type || i.type === type) && (!rel || i.release === rel) &&
     (!needle || i.title.toLowerCase().includes(needle) || String(i.id) === needle.replace("#","")));
 }
 function list(items){
   if(!items.length) return '<div class="empty">Nothing here for this filter.</div>';
   return '<ul class="items">' + items.map(i => `<li id="item-${i.id}"><details${openId === i.id ? " open" : ""}><summary><span class="id">#${i.id}</span>
-    <div><div class="title">${esc(i.title)}</div><div class="mods">${i.mods.map(m => `<span class="chip">${esc(m)}</span>`).join("")}</div></div>
+    <div><div class="title">${esc(i.title)}</div><div class="mods">${i.release ? `<span class="chip rel">${esc(relName(i.release))}</span>` : ""}${i.mods.map(m => `<span class="chip">${esc(m)}</span>`).join("")}</div></div>
     <span class="pill ${i.type}">${i.type}</span><span class="chev" aria-hidden="true">&#9654;</span></summary>
-    <div class="more">${i.summary ? `<p>${esc(i.summary)}</p>` : ""}<div class="meta"><span><b>Status:</b> ${i.status === "known" ? "Known issue" : STATUS[i.status].label}</span>${i.opened ? `<span><b>Reported:</b> ${fmtShort(i.opened)}</span>` : ""}${i.closed ? `<span><b>${i.status === "notplanned" ? "Closed" : "Released"}:</b> ${fmtShort(i.closed)}</span>` : ""}<span><a href="?item=${i.id}" onclick="share(event,${i.id})">Copy link to this item</a></span>${data.form ? `<span><a href="${esc(commentUrl(i))}" target="_blank" rel="noopener">Comment or add details</a></span>` : ""}</div>${data.form && !hasEntry() ? `<p class="hint">Opens the report form. Start the short title with <b>Roadmap #${i.id}</b> so your comment reaches this item.</p>` : ""}</div></details></li>`).join("") + '</ul>';
+    <div class="more">${i.summary ? `<p>${esc(i.summary)}</p>` : ""}<div class="meta"><span><b>Status:</b> ${i.status === "known" ? "Known issue" : STATUS[i.status].label}</span>${i.release ? `<span><b>Planned for:</b> ${esc(relName(i.release))}</span>` : ""}${i.opened ? `<span><b>Reported:</b> ${fmtShort(i.opened)}</span>` : ""}${i.closed ? `<span><b>${i.status === "notplanned" ? "Closed" : "Released"}:</b> ${fmtShort(i.closed)}</span>` : ""}<span><a href="?item=${i.id}" onclick="share(event,${i.id})">Copy link to this item</a></span>${data.form ? `<span><a href="${esc(commentUrl(i))}" target="_blank" rel="noopener">Comment or add details</a></span>` : ""}</div>${data.form && !hasEntry() ? `<p class="hint">Opens the report form. Start the short title with <b>Roadmap #${i.id}</b> so your comment reaches this item.</p>` : ""}</div></details></li>`).join("") + '</ul>';
 }
 function section(key, items, note){
   const s = STATUS[key];
@@ -165,7 +168,7 @@ function section(key, items, note){
 function goItem(e, id){
   if(e) e.preventDefault();
   const it = data.items.find(i => i.id === id); if(!it) return;
-  q = ""; mod = ""; type = ""; theme = ""; $("#q").value = ""; $("#mod").value = ""; $("#theme").value = "";
+  q = ""; mod = ""; type = ""; theme = ""; rel = ""; $("#q").value = ""; $("#mod").value = ""; $("#theme").value = ""; $("#rel").value = "";
   document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-pressed", x.dataset.type === ""));
   openId = id; setTab(["fixed","testing","ready"].includes(it.status) ? "changelog" : it.status === "known" ? "known" : "upcoming");
   history.replaceState(null, "", "?item=" + id);
@@ -253,6 +256,7 @@ document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => setT
 $("#q").oninput = e => { q = e.target.value; render(); };
 $("#mod").onchange = e => { mod = e.target.value; render(); };
 $("#theme").onchange = e => { theme = e.target.value; render(); };
+$("#rel").onchange = e => { rel = e.target.value; render(); };
 document.querySelectorAll(".seg button").forEach(b => b.onclick = () => {
   type = b.dataset.type; document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-pressed", x === b)); render();
 });
@@ -260,6 +264,7 @@ fetch("roadmap.json", {cache:"no-store"}).then(r => r.json()).then(d => {
   data = d;
   $("#updated").textContent = "updated " + new Date(d.updated).toLocaleString("en-GB", {day:"numeric", month:"long", hour:"2-digit", minute:"2-digit", timeZone:"Europe/London"});
   $("#report").href = d.form;
+  (d.releases || []).forEach(r => $("#rel").insertAdjacentHTML("beforeend", `<option value="${esc(r.id)}">${esc(r.name)}</option>`));
   (d.themes || []).forEach(t => $("#theme").insertAdjacentHTML("beforeend", `<option value="${esc(t.id)}">${esc(t.name)}</option>`));
   [...new Set(d.items.flatMap(i => i.mods))].sort().forEach(m => $("#mod").insertAdjacentHTML("beforeend", `<option>${esc(m)}</option>`));
   tiles();

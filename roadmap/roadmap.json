@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T07:49Z",
+"updated": "2026-12-20T08:08Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -15,7 +15,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-02",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 2,
@@ -28,7 +29,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-02",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 3,
@@ -42,7 +44,8 @@
 "status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-02",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 4,
@@ -55,7 +58,8 @@
 "status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-02",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 5,
@@ -71,7 +75,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-02",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 6,
@@ -84,7 +89,8 @@
 "status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-02",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 7,
@@ -98,7 +104,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-02",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 8,
@@ -111,7 +118,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-02",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 9,
@@ -124,7 +132,8 @@
 "status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-02",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 10,
@@ -137,7 +146,8 @@
 "status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-02",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 11,
@@ -151,7 +161,8 @@
 "status": "testing",
 "theme": "lineside",
 "opened": "2026-12-02",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 12,
@@ -164,7 +175,8 @@
 "status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-02",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 13,
@@ -177,7 +189,8 @@
 "status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-02",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 15,
@@ -191,7 +204,8 @@
 "status": "testing",
 "theme": "economy",
 "opened": "2026-12-02",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 16,
@@ -204,7 +218,8 @@
 "status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-02",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 17,
@@ -217,7 +232,8 @@
 "status": "planned",
 "theme": "lineside",
 "opened": "2026-12-02",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 21,
@@ -230,7 +246,8 @@
 "status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-02",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 22,
@@ -243,7 +260,8 @@
 "status": "fixed",
 "theme": "economy",
 "opened": "2026-12-02",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 23,
@@ -256,7 +274,8 @@
 "status": "fixed",
 "theme": "economy",
 "opened": "2026-12-02",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 24,
@@ -269,7 +288,8 @@
 "status": "testing",
 "theme": "economy",
 "opened": "2026-12-02",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 25,
@@ -283,7 +303,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-02",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 26,
@@ -296,7 +317,8 @@
 "status": "fixed",
 "theme": "world",
 "opened": "2026-12-02",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 27,
@@ -309,7 +331,8 @@
 "status": "considering",
 "theme": "world",
 "opened": "2026-12-02",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 29,
@@ -322,7 +345,8 @@
 "status": "known",
 "theme": "lineside",
 "opened": "2026-12-02",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 32,
@@ -335,7 +359,8 @@
 "status": "progress",
 "theme": "lineside",
 "opened": "2026-12-02",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 40,
@@ -348,7 +373,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-02",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 41,
@@ -362,7 +388,8 @@
 "status": "progress",
 "theme": "lineside",
 "opened": "2026-12-02",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 42,
@@ -377,7 +404,8 @@
 "status": "testing",
 "theme": "stations",
 "opened": "2026-12-03",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 43,
@@ -390,7 +418,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-03",
-"closed": "2026-12-20"
+"closed": "2026-12-20",
+"release": null
 },
 {
 "id": 44,
@@ -403,7 +432,8 @@
 "status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-03",
-"closed": "2026-12-20"
+"closed": "2026-12-20",
+"release": null
 },
 {
 "id": 45,
@@ -417,7 +447,8 @@
 "status": "planned",
 "theme": "stations",
 "opened": "2026-12-03",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 46,
@@ -430,7 +461,8 @@
 "status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-03",
-"closed": "2026-12-20"
+"closed": "2026-12-20",
+"release": null
 },
 {
 "id": 47,
@@ -443,7 +475,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-03",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 48,
@@ -457,7 +490,8 @@
 "status": "testing",
 "theme": "stations",
 "opened": "2026-12-03",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 49,
@@ -470,7 +504,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-03",
-"closed": "2026-12-13"
+"closed": "2026-12-13",
+"release": null
 },
 {
 "id": 50,
@@ -483,7 +518,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-03",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 52,
@@ -499,7 +535,8 @@
 "status": "fixed",
 "theme": "signalling",
 "opened": "2026-12-04",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 53,
@@ -512,7 +549,8 @@
 "status": "planned",
 "theme": "stations",
 "opened": "2026-12-04",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 54,
@@ -527,7 +565,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-04",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 55,
@@ -542,7 +581,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-04",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 56,
@@ -557,7 +597,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-04",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 57,
@@ -570,7 +611,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-04",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 58,
@@ -585,7 +627,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-04",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 59,
@@ -600,7 +643,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-04",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 60,
@@ -616,7 +660,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-04",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 62,
@@ -631,7 +676,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-04",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 66,
@@ -644,7 +690,8 @@
 "status": "fixed",
 "theme": "economy",
 "opened": "2026-12-04",
-"closed": "2026-12-20"
+"closed": "2026-12-20",
+"release": null
 },
 {
 "id": 67,
@@ -657,7 +704,8 @@
 "status": "testing",
 "theme": "stations",
 "opened": "2026-12-04",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 68,
@@ -670,7 +718,8 @@
 "status": "testing",
 "theme": "world",
 "opened": "2026-12-05",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 69,
@@ -683,7 +732,8 @@
 "status": "fixed",
 "theme": "economy",
 "opened": "2026-12-05",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 70,
@@ -698,7 +748,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-05",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 71,
@@ -713,7 +764,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-05",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 72,
@@ -727,7 +779,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-05",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 73,
@@ -740,7 +793,8 @@
 "status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-05",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 76,
@@ -754,7 +808,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-05",
-"closed": "2026-12-20"
+"closed": "2026-12-20",
+"release": null
 },
 {
 "id": 77,
@@ -767,7 +822,8 @@
 "status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-05",
-"closed": "2026-12-20"
+"closed": "2026-12-20",
+"release": null
 },
 {
 "id": 78,
@@ -784,7 +840,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": "2026-12-20"
+"closed": "2026-12-20",
+"release": null
 },
 {
 "id": 79,
@@ -797,7 +854,8 @@
 "status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-06",
-"closed": "2026-12-20"
+"closed": "2026-12-20",
+"release": null
 },
 {
 "id": 80,
@@ -815,7 +873,8 @@
 "status": "testing",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 81,
@@ -828,7 +887,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": "2026-12-20"
+"closed": "2026-12-20",
+"release": null
 },
 {
 "id": 83,
@@ -842,7 +902,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": "2026-12-20"
+"closed": "2026-12-20",
+"release": null
 },
 {
 "id": 84,
@@ -857,7 +918,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": "2026-12-20"
+"closed": "2026-12-20",
+"release": null
 },
 {
 "id": 85,
@@ -873,7 +935,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": "2026-12-20"
+"closed": "2026-12-20",
+"release": null
 },
 {
 "id": 86,
@@ -888,7 +951,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": "2026-12-20"
+"closed": "2026-12-20",
+"release": null
 },
 {
 "id": 87,
@@ -904,7 +968,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": "2026-12-20"
+"closed": "2026-12-20",
+"release": null
 },
 {
 "id": 88,
@@ -919,7 +984,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": "2026-12-20"
+"closed": "2026-12-20",
+"release": null
 },
 {
 "id": 89,
@@ -934,7 +1000,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": "2026-12-20"
+"closed": "2026-12-20",
+"release": null
 },
 {
 "id": 90,
@@ -947,7 +1014,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": "2026-12-20"
+"closed": "2026-12-20",
+"release": null
 },
 {
 "id": 94,
@@ -963,7 +1031,8 @@
 "status": "progress",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 95,
@@ -980,7 +1049,8 @@
 "status": "testing",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 96,
@@ -994,7 +1064,8 @@
 "status": "testing",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 97,
@@ -1008,7 +1079,8 @@
 "status": "testing",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 98,
@@ -1021,7 +1093,8 @@
 "status": "testing",
 "theme": "economy",
 "opened": "2026-12-06",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 101,
@@ -1034,7 +1107,8 @@
 "status": "testing",
 "theme": "signalling",
 "opened": "2026-12-06",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 103,
@@ -1047,7 +1121,8 @@
 "status": "fixed",
 "theme": "economy",
 "opened": "2026-12-06",
-"closed": "2026-12-20"
+"closed": "2026-12-20",
+"release": null
 },
 {
 "id": 105,
@@ -1062,7 +1137,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 106,
@@ -1075,7 +1151,8 @@
 "status": "fixed",
 "theme": "signalling",
 "opened": "2026-12-06",
-"closed": "2026-12-13"
+"closed": "2026-12-13",
+"release": null
 },
 {
 "id": 107,
@@ -1088,7 +1165,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": "2026-12-11"
+"closed": "2026-12-11",
+"release": null
 },
 {
 "id": 108,
@@ -1101,7 +1179,8 @@
 "status": "notplanned",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 109,
@@ -1114,7 +1193,8 @@
 "status": "testing",
 "theme": "lineside",
 "opened": "2026-12-07",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 110,
@@ -1127,7 +1207,8 @@
 "status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-07",
-"closed": "2026-12-13"
+"closed": "2026-12-13",
+"release": null
 },
 {
 "id": 111,
@@ -1140,7 +1221,8 @@
 "status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-08",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 112,
@@ -1153,7 +1235,8 @@
 "status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-08",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 113,
@@ -1166,7 +1249,8 @@
 "status": "planned",
 "theme": "world",
 "opened": "2026-12-08",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 114,
@@ -1179,7 +1263,8 @@
 "status": "testing",
 "theme": "lineside",
 "opened": "2026-12-08",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 115,
@@ -1192,7 +1277,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-09",
-"closed": "2026-12-13"
+"closed": "2026-12-13",
+"release": null
 },
 {
 "id": 116,
@@ -1203,7 +1289,8 @@
 "status": "notplanned",
 "theme": "economy",
 "opened": "2026-12-09",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 117,
@@ -1217,7 +1304,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-10",
-"closed": "2026-12-13"
+"closed": "2026-12-13",
+"release": null
 },
 {
 "id": 118,
@@ -1230,7 +1318,8 @@
 "status": "planned",
 "theme": "stations",
 "opened": "2026-12-10",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 119,
@@ -1244,7 +1333,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-11",
-"closed": "2026-12-13"
+"closed": "2026-12-13",
+"release": null
 },
 {
 "id": 120,
@@ -1260,7 +1350,8 @@
 "status": "progress",
 "theme": "shunting",
 "opened": "2026-12-11",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 123,
@@ -1275,7 +1366,8 @@
 "status": "testing",
 "theme": "stations",
 "opened": "2026-12-11",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 125,
@@ -1288,7 +1380,8 @@
 "status": "testing",
 "theme": "signalling",
 "opened": "2026-12-11",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 132,
@@ -1302,7 +1395,8 @@
 "status": "testing",
 "theme": "signalling",
 "opened": "2026-12-11",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 133,
@@ -1315,7 +1409,8 @@
 "status": "fixed",
 "theme": "economy",
 "opened": "2026-12-12",
-"closed": "2026-12-13"
+"closed": "2026-12-13",
+"release": null
 },
 {
 "id": 134,
@@ -1328,7 +1423,8 @@
 "status": "fixed",
 "theme": "economy",
 "opened": "2026-12-12",
-"closed": "2026-12-13"
+"closed": "2026-12-13",
+"release": null
 },
 {
 "id": 135,
@@ -1341,7 +1437,8 @@
 "status": "fixed",
 "theme": "economy",
 "opened": "2026-12-12",
-"closed": "2026-12-13"
+"closed": "2026-12-13",
+"release": null
 },
 {
 "id": 136,
@@ -1354,7 +1451,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-12",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 137,
@@ -1367,7 +1465,8 @@
 "status": "planned",
 "theme": "signalling",
 "opened": "2026-12-12",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 138,
@@ -1380,7 +1479,8 @@
 "status": "planned",
 "theme": "lineside",
 "opened": "2026-12-12",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 139,
@@ -1393,7 +1493,8 @@
 "status": "planned",
 "theme": "world",
 "opened": "2026-12-12",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 140,
@@ -1407,7 +1508,8 @@
 "status": "fixed",
 "theme": "stations",
 "opened": "2026-12-13",
-"closed": "2026-12-13"
+"closed": "2026-12-13",
+"release": null
 },
 {
 "id": 141,
@@ -1420,7 +1522,8 @@
 "status": "fixed",
 "theme": "economy",
 "opened": "2026-12-11",
-"closed": "2026-12-13"
+"closed": "2026-12-13",
+"release": null
 },
 {
 "id": 142,
@@ -1433,7 +1536,8 @@
 "status": "considering",
 "theme": "economy",
 "opened": "2026-12-11",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 143,
@@ -1446,7 +1550,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-11",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 144,
@@ -1459,7 +1564,8 @@
 "status": "fixed",
 "theme": "economy",
 "opened": "2026-12-11",
-"closed": "2026-12-13"
+"closed": "2026-12-13",
+"release": null
 },
 {
 "id": 145,
@@ -1472,7 +1578,8 @@
 "status": "fixed",
 "theme": "world",
 "opened": "2026-12-11",
-"closed": "2026-12-13"
+"closed": "2026-12-13",
+"release": null
 },
 {
 "id": 146,
@@ -1485,7 +1592,8 @@
 "status": "testing",
 "theme": "signalling",
 "opened": "2026-12-13",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 149,
@@ -1501,7 +1609,8 @@
 "status": "planned",
 "theme": "stations",
 "opened": "2026-12-13",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 152,
@@ -1514,7 +1623,8 @@
 "status": "planned",
 "theme": "signalling",
 "opened": "2026-12-13",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 153,
@@ -1527,7 +1637,8 @@
 "status": "planned",
 "theme": "world",
 "opened": "2026-12-13",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 154,
@@ -1538,7 +1649,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-13",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 155,
@@ -1551,7 +1663,8 @@
 "status": "planned",
 "theme": "stations",
 "opened": "2026-12-13",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 156,
@@ -1564,7 +1677,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-13",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 157,
@@ -1577,7 +1691,8 @@
 "status": "planned",
 "theme": "lineside",
 "opened": "2026-12-13",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 158,
@@ -1590,7 +1705,8 @@
 "status": "planned",
 "theme": "stations",
 "opened": "2026-12-13",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 159,
@@ -1603,7 +1719,8 @@
 "status": "planned",
 "theme": "stations",
 "opened": "2026-12-14",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 160,
@@ -1616,7 +1733,8 @@
 "status": "planned",
 "theme": "world",
 "opened": "2026-12-15",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 161,
@@ -1629,7 +1747,8 @@
 "status": "planned",
 "theme": "stations",
 "opened": "2026-12-15",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 162,
@@ -1642,7 +1761,8 @@
 "status": "planned",
 "theme": "stations",
 "opened": "2026-12-16",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 163,
@@ -1656,7 +1776,8 @@
 "status": "planned",
 "theme": "world",
 "opened": "2026-12-16",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 164,
@@ -1669,7 +1790,8 @@
 "status": "considering",
 "theme": "economy",
 "opened": "2026-12-17",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 165,
@@ -1682,7 +1804,8 @@
 "status": "testing",
 "theme": "lineside",
 "opened": "2026-12-17",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 166,
@@ -1695,7 +1818,8 @@
 "status": "testing",
 "theme": "economy",
 "opened": "2026-12-17",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 167,
@@ -1708,7 +1832,8 @@
 "status": "testing",
 "theme": "economy",
 "opened": "2026-12-17",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 168,
@@ -1721,7 +1846,8 @@
 "status": "testing",
 "theme": "signalling",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 169,
@@ -1735,7 +1861,8 @@
 "status": "testing",
 "theme": "stations",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 170,
@@ -1748,7 +1875,8 @@
 "status": "testing",
 "theme": "signalling",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 173,
@@ -1761,7 +1889,8 @@
 "status": "testing",
 "theme": "economy",
 "opened": null,
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 196,
@@ -1774,7 +1903,8 @@
 "status": "testing",
 "theme": "economy",
 "opened": null,
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 199,
@@ -1787,7 +1917,8 @@
 "status": "testing",
 "theme": "economy",
 "opened": null,
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 261,
@@ -1801,7 +1932,8 @@
 "status": "progress",
 "theme": "shunting",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 262,
@@ -1814,7 +1946,8 @@
 "status": "progress",
 "theme": "shunting",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 263,
@@ -1827,7 +1960,8 @@
 "status": "progress",
 "theme": "shunting",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 264,
@@ -1840,7 +1974,8 @@
 "status": "progress",
 "theme": "shunting",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 265,
@@ -1854,7 +1989,8 @@
 "status": "testing",
 "theme": "shunting",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 266,
@@ -1867,7 +2003,8 @@
 "status": "progress",
 "theme": "shunting",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 267,
@@ -1880,7 +2017,8 @@
 "status": "planned",
 "theme": "shunting",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 268,
@@ -1893,7 +2031,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 270,
@@ -1906,7 +2045,8 @@
 "status": "considering",
 "theme": "economy",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 271,
@@ -1919,7 +2059,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 274,
@@ -1932,7 +2073,8 @@
 "status": "known",
 "theme": "economy",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 276,
@@ -1946,7 +2088,8 @@
 "status": "planned",
 "theme": "stations",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 277,
@@ -1959,7 +2102,8 @@
 "status": "planned",
 "theme": "lineside",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 278,
@@ -1972,7 +2116,8 @@
 "status": "considering",
 "theme": "signalling",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 279,
@@ -1985,7 +2130,8 @@
 "status": "considering",
 "theme": "signalling",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 280,
@@ -1998,7 +2144,8 @@
 "status": "considering",
 "theme": "stations",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 281,
@@ -2011,7 +2158,8 @@
 "status": "planned",
 "theme": "lineside",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 282,
@@ -2025,7 +2173,8 @@
 "status": "planned",
 "theme": "stations",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 286,
@@ -2038,7 +2187,8 @@
 "status": "considering",
 "theme": "economy",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 287,
@@ -2052,7 +2202,8 @@
 "status": "planned",
 "theme": "world",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 288,
@@ -2065,7 +2216,8 @@
 "status": "planned",
 "theme": "world",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 289,
@@ -2078,7 +2230,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 290,
@@ -2091,7 +2244,8 @@
 "status": "considering",
 "theme": "economy",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 291,
@@ -2105,7 +2259,8 @@
 "status": "considering",
 "theme": "lineside",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 292,
@@ -2119,7 +2274,8 @@
 "status": "considering",
 "theme": "lineside",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 294,
@@ -2132,7 +2288,8 @@
 "status": "considering",
 "theme": "world",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 295,
@@ -2145,7 +2302,8 @@
 "status": "planned",
 "theme": "world",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 296,
@@ -2159,7 +2317,8 @@
 "status": "planned",
 "theme": "world",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 297,
@@ -2172,7 +2331,8 @@
 "status": "planned",
 "theme": "world",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 298,
@@ -2185,7 +2345,8 @@
 "status": "planned",
 "theme": "signalling",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 299,
@@ -2198,7 +2359,8 @@
 "status": "considering",
 "theme": "stations",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 301,
@@ -2209,7 +2371,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 304,
@@ -2223,7 +2386,8 @@
 "status": "planned",
 "theme": "shunting",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 316,
@@ -2237,7 +2401,8 @@
 "status": "planned",
 "theme": "signalling",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 318,
@@ -2250,7 +2415,8 @@
 "status": "considering",
 "theme": "economy",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 319,
@@ -2264,7 +2430,8 @@
 "status": "planned",
 "theme": "world",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 324,
@@ -2277,7 +2444,8 @@
 "status": "testing",
 "theme": "shunting",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 325,
@@ -2291,7 +2459,8 @@
 "status": "testing",
 "theme": "shunting",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 326,
@@ -2304,7 +2473,8 @@
 "status": "testing",
 "theme": "shunting",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 327,
@@ -2318,7 +2488,8 @@
 "status": "planned",
 "theme": "shunting",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 328,
@@ -2331,7 +2502,8 @@
 "status": "testing",
 "theme": "shunting",
 "opened": "2026-12-18",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 329,
@@ -2344,7 +2516,8 @@
 "status": "testing",
 "theme": "economy",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 330,
@@ -2355,7 +2528,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 331,
@@ -2366,7 +2540,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 332,
@@ -2377,7 +2552,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 333,
@@ -2388,7 +2564,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 334,
@@ -2399,7 +2576,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 335,
@@ -2410,7 +2588,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 341,
@@ -2423,7 +2602,8 @@
 "status": "known",
 "theme": "world",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 342,
@@ -2436,7 +2616,8 @@
 "status": "testing",
 "theme": "signalling",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 343,
@@ -2447,7 +2628,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 344,
@@ -2458,7 +2640,8 @@
 "status": "progress",
 "theme": "economy",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 346,
@@ -2469,7 +2652,8 @@
 "status": "testing",
 "theme": "economy",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 347,
@@ -2480,7 +2664,8 @@
 "status": "testing",
 "theme": "economy",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 348,
@@ -2493,7 +2678,8 @@
 "status": "planned",
 "theme": "stations",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 350,
@@ -2506,7 +2692,8 @@
 "status": "testing",
 "theme": "shunting",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 355,
@@ -2519,7 +2706,8 @@
 "status": "planned",
 "theme": "shunting",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 357,
@@ -2532,7 +2720,8 @@
 "status": "testing",
 "theme": "shunting",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 369,
@@ -2546,7 +2735,8 @@
 "status": "planned",
 "theme": "stations",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 371,
@@ -2561,7 +2751,8 @@
 "status": "testing",
 "theme": "stations",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 374,
@@ -2576,7 +2767,8 @@
 "status": "testing",
 "theme": "stations",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 376,
@@ -2591,7 +2783,8 @@
 "status": "testing",
 "theme": "stations",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 377,
@@ -2605,7 +2798,8 @@
 "status": "testing",
 "theme": "stations",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 378,
@@ -2618,7 +2812,8 @@
 "status": "planned",
 "theme": "stations",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 379,
@@ -2632,7 +2827,8 @@
 "status": "testing",
 "theme": "stations",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 380,
@@ -2645,7 +2841,8 @@
 "status": "testing",
 "theme": "signalling",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 381,
@@ -2653,12 +2850,13 @@
 "mods": [
 "British Signals"
 ],
-"summary": "On a cantilever the signal stopped short of the line it controls. Without overhead wires the head now hangs over the near rail. Under wires it hangs just beside its line, as on real electrified lines, so its safety cage stays clear of the wire and of a train's pantograph. In testing.",
+"summary": "On a cantilever the signal stopped short of the line it controls. Without overhead wires the head now hangs over the near rail. Under wires the head is being raised above the contact wire so it can hang over its own line too, clear of the pantographs.",
 "type": "Bug",
-"status": "testing",
+"status": "progress",
 "theme": "signalling",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 382,
@@ -2672,7 +2870,8 @@
 "status": "testing",
 "theme": "lineside",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 383,
@@ -2686,7 +2885,8 @@
 "status": "testing",
 "theme": "lineside",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 384,
@@ -2699,7 +2899,8 @@
 "status": "testing",
 "theme": "signalling",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 385,
@@ -2713,7 +2914,8 @@
 "status": "testing",
 "theme": "stations",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 386,
@@ -2726,7 +2928,8 @@
 "status": "testing",
 "theme": "stations",
 "opened": "2026-12-19",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 398,
@@ -2737,7 +2940,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-20",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 399,
@@ -2750,7 +2954,8 @@
 "status": "known",
 "theme": "world",
 "opened": "2026-12-20",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 400,
@@ -2761,7 +2966,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-20",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 401,
@@ -2772,7 +2978,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-20",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 402,
@@ -2783,7 +2990,8 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-20",
-"closed": null
+"closed": null,
+"release": null
 },
 {
 "id": 403,
@@ -2794,7 +3002,23 @@
 "status": "planned",
 "theme": "economy",
 "opened": "2026-12-20",
-"closed": null
+"closed": null,
+"release": null
+},
+{
+"id": 411,
+"title": "Option to stop station and building models changing with the era",
+"mods": [
+"British Economy",
+"British Railway Stations"
+],
+"summary": "Pieces that change their look as the years pass can cost performance in big games. We're adding an option to switch era changes off (off by default) and making the changes cheaper where they stay on.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-20",
+"closed": null,
+"release": null
 }
 ],
 "themes": [
@@ -2827,6 +3051,18 @@
 "id": "economy",
 "name": "Economy and gameplay",
 "blurb": "How the railway earns and spends: running costs, fares, headcodes and named trains, specials, mail, heritage lines and the late game."
+}
+],
+"releases": [
+{
+"id": "next",
+"name": "Next release",
+"blurb": "All the station work and all outstanding bug fixes."
+},
+{
+"id": "after",
+"name": "Release after",
+"blurb": "Shunting: coupling, yards and yard operations."
 }
 ]
 }
