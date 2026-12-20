@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T23:52Z",
+"updated": "2026-12-20T00:51Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -387,10 +387,10 @@
 ],
 "summary": "A modern-style subway (underpass) for platforms, to match modern stations.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-03",
-"closed": null
+"closed": "2026-12-20"
 },
 {
 "id": 44,
@@ -400,10 +400,10 @@
 ],
 "summary": "Departmental trains (track recording, engineers' and inspection trains) running over your lines cut the running costs of the lines they cover.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-03",
-"closed": null
+"closed": "2026-12-20"
 },
 {
 "id": 45,
@@ -427,10 +427,10 @@
 ],
 "summary": "Cut-out speed boards with route pointers, white or yellow figures by era, ALL LINES / ALL ROUTES plates and a short post for yards.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-03",
-"closed": null
+"closed": "2026-12-20"
 },
 {
 "id": 47,
@@ -641,10 +641,10 @@
 ],
 "summary": "Named trains need an express line, but on the game's maps no line could qualify. The local and InterCity spacing rules now scale with the size of the map.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "economy",
 "opened": "2026-12-04",
-"closed": null
+"closed": "2026-12-20"
 },
 {
 "id": 67,
@@ -657,6 +657,19 @@
 "status": "testing",
 "theme": "stations",
 "opened": "2026-12-04",
+"closed": null
+},
+{
+"id": 68,
+"title": "Aerial ropeway spans overlapping",
+"mods": [
+"British Industries"
+],
+"summary": "Ropeway spans placed by hand overlapped and the buckets clipped. A new Spans option lays 1, 2, 3, 4, 6 or 8 spans of 60 m in a line as one piece. Fix built and in testing.",
+"type": "Bug",
+"status": "testing",
+"theme": "world",
+"opened": "2026-12-05",
 "closed": null
 },
 {
@@ -738,10 +751,10 @@
 ],
 "summary": "Ready-made curved goods stations, like the curved passenger stations.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-05",
-"closed": null
+"closed": "2026-12-20"
 },
 {
 "id": 77,
@@ -751,10 +764,10 @@
 ],
 "summary": "A setting to swap the game's automatic buffer stops at track ends for none or a British friction buffer.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-05",
-"closed": null
+"closed": "2026-12-20"
 },
 {
 "id": 78,
@@ -768,10 +781,10 @@
 ],
 "summary": "The station footbridge no longer clashes with a road overbridge or High Level Line in the same section.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": null
+"closed": "2026-12-20"
 },
 {
 "id": 79,
@@ -781,10 +794,10 @@
 ],
 "summary": "Road and rail bridges can now have up to 12 spans.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-06",
-"closed": null
+"closed": "2026-12-20"
 },
 {
 "id": 80,
@@ -812,10 +825,10 @@
 ],
 "summary": "Road overbridges can now cross wide stations, up to 16 tracks, standing on piers on the island platforms.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": null
+"closed": "2026-12-20"
 },
 {
 "id": 83,
@@ -826,10 +839,10 @@
 ],
 "summary": "The Terminus End Screen now places at the buffer end once the head building is taken out first; the descriptions explain how.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": null
+"closed": "2026-12-20"
 },
 {
 "id": 84,
@@ -841,10 +854,10 @@
 ],
 "summary": "The platform awning ridge looked like a shiny blue stripe; it's now matt cast iron.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": null
+"closed": "2026-12-20"
 },
 {
 "id": 85,
@@ -857,10 +870,10 @@
 ],
 "summary": "Buffer stops at station track ends stood crossways and the last bit of track looked different; both fixed.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": null
+"closed": "2026-12-20"
 },
 {
 "id": 86,
@@ -872,10 +885,10 @@
 ],
 "summary": "Stations showed overhead line supports with no wires; the wiring check has been fixed.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": null
+"closed": "2026-12-20"
 },
 {
 "id": 87,
@@ -888,10 +901,10 @@
 ],
 "summary": "The ready-made terminus in a cutting now comes with its end wall and a booking hall on top.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": null
+"closed": "2026-12-20"
 },
 {
 "id": 88,
@@ -903,10 +916,10 @@
 ],
 "summary": "Concourse roofs get a proper boarded edge and neater ends to each ridge.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": null
+"closed": "2026-12-20"
 },
 {
 "id": 89,
@@ -918,10 +931,10 @@
 ],
 "summary": "A fence is now added where tracks end against a concourse.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": null
+"closed": "2026-12-20"
 },
 {
 "id": 90,
@@ -930,6 +943,39 @@
 "Modern British Stations"
 ],
 "summary": "Small gaps between modern platform canopy bays on tight curves are gone.",
+"type": "Bug",
+"status": "fixed",
+"theme": "stations",
+"opened": "2026-12-06",
+"closed": "2026-12-20"
+},
+{
+"id": 94,
+"title": "Buffer stops don't snap to track ends inside a station",
+"mods": [
+"British Economy",
+"British Railway Stations",
+"Curved Platforms",
+"Misc Asset Pack"
+],
+"summary": "Buffer stops placed at a track end inside a station don't snap to it. Being worked on.",
+"type": "Bug",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-06",
+"closed": null
+},
+{
+"id": 95,
+"title": "Terminus end fence too tall",
+"mods": [
+"British Economy",
+"British Railway Stations",
+"British Stations Expanded",
+"Curved Platforms",
+"Modern British Stations"
+],
+"summary": "The fence across a terminus's track ends stood too tall. Fixed, being tested for the next update.",
 "type": "Bug",
 "status": "testing",
 "theme": "stations",
@@ -947,6 +993,33 @@
 "type": "Bug",
 "status": "testing",
 "theme": "stations",
+"opened": "2026-12-06",
+"closed": null
+},
+{
+"id": 97,
+"title": "Flickering label on the help point",
+"mods": [
+"British Stations Expanded",
+"Modern British Stations"
+],
+"summary": "The help point's label flickered. Fixed, being tested for the next update.",
+"type": "Bug",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-06",
+"closed": null
+},
+{
+"id": 98,
+"title": "Departmental diesel unit: 'No path at all'",
+"mods": [
+"British Economy"
+],
+"summary": "A departmental diesel unit could report no path on a route other trains use. Fixed, being tested for the next update.",
+"type": "Bug",
+"status": "testing",
+"theme": "economy",
 "opened": "2026-12-06",
 "closed": null
 },
@@ -971,10 +1044,10 @@
 ],
 "summary": "Fast stopping trains were given express (class 1) headcodes. Headcode class now follows the calling pattern, not just top speed.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "economy",
 "opened": "2026-12-06",
-"closed": null
+"closed": "2026-12-20"
 },
 {
 "id": 105,
@@ -1431,6 +1504,174 @@
 "closed": null
 },
 {
+"id": 152,
+"title": "Yellow ground disc signals",
+"mods": [
+"British Signals"
+],
+"summary": "Yellow ground discs, which allowed unsignalled moves along sidings in certain conditions, to go alongside the other ground signals.",
+"type": "Feature",
+"status": "planned",
+"theme": "signalling",
+"opened": "2026-12-13",
+"closed": null
+},
+{
+"id": 153,
+"title": "Make a town grow on demand",
+"mods": [
+"Town Growth Control"
+],
+"summary": "The ability to make a town grow straight away, and perhaps a way to control where it grows.",
+"type": "Feature",
+"status": "planned",
+"theme": "world",
+"opened": "2026-12-13",
+"closed": null
+},
+{
+"id": 154,
+"title": "French translation",
+"mods": [],
+"summary": "A request for French translations of all the mods, or guidance on how players can add a translation themselves.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-13",
+"closed": null
+},
+{
+"id": 155,
+"title": "Plain modern platforms",
+"mods": [
+"Modern British Stations"
+],
+"summary": "Plain versions of the modern platforms, with no furniture on them.",
+"type": "Feature",
+"status": "planned",
+"theme": "stations",
+"opened": "2026-12-13",
+"closed": null
+},
+{
+"id": 156,
+"title": "Trip freight workings",
+"mods": [
+"British Economy"
+],
+"summary": "Local pick-up and drop-off freight trips to and from marshalling yards that earn a little money instead of running at a heavy loss.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-13",
+"closed": null
+},
+{
+"id": 157,
+"title": "Build bridges one span at a time",
+"mods": [
+"Misc Asset Pack"
+],
+"summary": "A build menu that places a bridge one span at a time, so you can mix and match spans to make any length.",
+"type": "Feature",
+"status": "planned",
+"theme": "lineside",
+"opened": "2026-12-13",
+"closed": null
+},
+{
+"id": 158,
+"title": "Taller embankment stations",
+"mods": [
+"British Stations Expanded"
+],
+"summary": "A wider range of heights for embankment stations, such as 10 m or 12 m.",
+"type": "Feature",
+"status": "planned",
+"theme": "stations",
+"opened": "2026-12-13",
+"closed": null
+},
+{
+"id": 159,
+"title": "A station on a bridge",
+"mods": [
+"British Stations Expanded"
+],
+"summary": "Stations that stand fully elevated on a bridge, like the embankment stations but raised right up.",
+"type": "Feature",
+"status": "planned",
+"theme": "stations",
+"opened": "2026-12-14",
+"closed": null
+},
+{
+"id": 160,
+"title": "Waste recycling industry",
+"mods": [
+"British Industries"
+],
+"summary": "A new industry that turns waste, produced once a town's needs are met, into metal.",
+"type": "Feature",
+"status": "planned",
+"theme": "world",
+"opened": "2026-12-15",
+"closed": null
+},
+{
+"id": 161,
+"title": "Station modules based on DLR stations",
+"mods": [
+"Modern British Stations"
+],
+"summary": "New station modules modelled on Docklands Light Railway stations, scaled up for mainline trains.",
+"type": "Feature",
+"status": "planned",
+"theme": "stations",
+"opened": "2026-12-15",
+"closed": null
+},
+{
+"id": 162,
+"title": "Cargo loading at passenger platforms",
+"mods": [
+"British Railway Stations"
+],
+"summary": "A request to let cargo load and unload at the passenger platforms in the British station packs.",
+"type": "Feature",
+"status": "planned",
+"theme": "stations",
+"opened": "2026-12-16",
+"closed": null
+},
+{
+"id": 163,
+"title": "Power station that keeps towns supplied with coal",
+"mods": [
+"British Economy",
+"British Industries"
+],
+"summary": "A suggestion for a power station that takes in coal and produces nothing, with a contract to keep it supplied. If its coal stock runs out, the town's reputation drops to zero and the town stops growing.",
+"type": "Feature",
+"status": "planned",
+"theme": "world",
+"opened": "2026-12-16",
+"closed": null
+},
+{
+"id": 164,
+"title": "Wider building range around stations (up to 900 m)",
+"mods": [
+"British Economy"
+],
+"summary": "A request to let British Economy buildings count for a station from up to 900 m away, so depots can be larger and better spaced from stations. Under consideration.",
+"type": "Feature",
+"status": "considering",
+"theme": "economy",
+"opened": "2026-12-17",
+"closed": null
+},
+{
 "id": 165,
 "title": "Automatic speed boards could stand in another track at junctions",
 "mods": [
@@ -1507,6 +1748,32 @@
 "status": "testing",
 "theme": "signalling",
 "opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 173,
+"title": "A station building tagged as works gives a huge overhaul saving",
+"mods": [
+"British Economy"
+],
+"summary": "Tagging a station's own building as a works counted it as a railway works and saved far too much. Fixed, being tested for the next update.",
+"type": "Bug",
+"status": "testing",
+"theme": "economy",
+"opened": null,
+"closed": null
+},
+{
+"id": 196,
+"title": "Grant extensions never pay out",
+"mods": [
+"British Economy"
+],
+"summary": "Accepting a grant extension never paid the money. Fixed, being tested for the next update.",
+"type": "Bug",
+"status": "testing",
+"theme": "economy",
+"opened": null,
 "closed": null
 },
 {
@@ -1616,6 +1883,190 @@
 "closed": null
 },
 {
+"id": 268,
+"title": "Mail depots that swap mail between road and rail",
+"mods": [
+"British Economy"
+],
+"summary": "Mail lorries wouldn't unload Sorted Mail at newly placed mail depots, even with a warehouse beside them. Mail depots should work like the ports, passing mail between road and rail with a warehouse built in.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 270,
+"title": "Era-correct mail loads",
+"mods": [
+"British Economy"
+],
+"summary": "Mail cargo loads that suit the era, such as Yorks, BRUTEs, parcels and newspapers, so you won't see Yorks in 1910.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 271,
+"title": "Era cargo models for milk, meat, furniture and machines",
+"mods": [
+"British Economy"
+],
+"summary": "Cargo models for milk, meat, furniture and machines that suit each era, replacing the standard ones where needed.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 274,
+"title": "Railway Office opens by itself",
+"mods": [
+"British Economy"
+],
+"summary": "The Railway Office window can open on its own during play. Being looked at.",
+"type": "Bug",
+"status": "known",
+"theme": "economy",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 276,
+"title": "More road options on bridge modules",
+"mods": [
+"British Stations Expanded",
+"Misc Asset Pack"
+],
+"summary": "More road choices on the underbridge and overbridge modules: one-way, four-lane and country roads.",
+"type": "Feature",
+"status": "planned",
+"theme": "stations",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 277,
+"title": "Low-bridge signs on bridges",
+"mods": [
+"Misc Asset Pack"
+],
+"summary": "Optional low-bridge warning signs on the bridge models in the Misc Asset Pack.",
+"type": "Feature",
+"status": "planned",
+"theme": "lineside",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 278,
+"title": "Signal box stairs with a half landing",
+"mods": [
+"British Signal Boxes"
+],
+"summary": "Signal box stairs, on both the new designs and the existing box, get a half landing so the steps no longer stick out towards the tracks.",
+"type": "Feature",
+"status": "planned",
+"theme": "signalling",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 279,
+"title": "Standalone signal boxes: maintenance as an option",
+"mods": [
+"British Signal Boxes"
+],
+"summary": "Standalone signal boxes whose maintenance function can be switched on or off, with it off by default.",
+"type": "Feature",
+"status": "planned",
+"theme": "signalling",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 280,
+"title": "More rural station buildings",
+"mods": [
+"British Railway Stations"
+],
+"summary": "More rural station building variations, such as a stone station house with an office range and a gabled single-storey range.",
+"type": "Feature",
+"status": "planned",
+"theme": "stations",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 281,
+"title": "Carriage Works with a modern twist across the eras",
+"mods": [
+"British Railway Works and Depots"
+],
+"summary": "The popular Carriage Works kept as the same building, but refurbished and updated as the eras go by.",
+"type": "Feature",
+"status": "planned",
+"theme": "lineside",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 282,
+"title": "Tyne and Wear Metro station styling and speed boards",
+"mods": [
+"British Lineside",
+"Modern British Stations"
+],
+"summary": "Station styling and speed boards in the style of the Tyne and Wear Metro. Metro-style canopy banding is already in; the speed boards are still to be looked at.",
+"type": "Feature",
+"status": "planned",
+"theme": "stations",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 286,
+"title": "Earlier start date (1850)",
+"mods": [
+"British Economy"
+],
+"summary": "Exploring an earlier start to the game, from 1850. On hold until the Early Start Manager has been polished.",
+"type": "Feature",
+"status": "considering",
+"theme": "economy",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 287,
+"title": "Ferry port rework",
+"mods": [
+"British Ports"
+],
+"summary": "The first ferry port looked too small and its ramp didn't line up. It will be reworked later as part of the Ports pack.",
+"type": "Feature",
+"status": "planned",
+"theme": "world",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 288,
+"title": "Train ferry",
+"mods": [
+"British Ports"
+],
+"summary": "An idea for a train ferry. Idea only for now.",
+"type": "Feature",
+"status": "planned",
+"theme": "world",
+"opened": "2026-12-18",
+"closed": null
+},
+{
 "id": 289,
 "title": "Coastal resorts",
 "mods": [
@@ -1629,6 +2080,19 @@
 "closed": null
 },
 {
+"id": 290,
+"title": "Versions of British Economy for other countries",
+"mods": [
+"British Economy"
+],
+"summary": "A request for a Dutch version, with the idea of a core economy plus national packs. On hold until the British packs are released.",
+"type": "Feature",
+"status": "considering",
+"theme": "economy",
+"opened": "2026-12-18",
+"closed": null
+},
+{
 "id": 291,
 "title": "AWS and TPWS for the lineside equipment",
 "mods": [
@@ -1636,6 +2100,20 @@
 "British Lineside"
 ],
 "summary": "Placed AWS and TPWS equipment would count towards the safety programmes in British Economy (AWS from 1958, TPWS from 2003). How it counts, and what happens to lines without it, is still being decided.",
+"type": "Feature",
+"status": "considering",
+"theme": "lineside",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 292,
+"title": "GSM-R radio and platelayers' huts as gameplay",
+"mods": [
+"British Economy",
+"British Lineside"
+],
+"summary": "Under consideration: GSM-R radio and platelayers' huts that give maintenance benefits in British Economy. Not decided yet.",
 "type": "Feature",
 "status": "considering",
 "theme": "lineside",
@@ -1718,6 +2196,31 @@
 "type": "Feature",
 "status": "considering",
 "theme": "stations",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 301,
+"title": "A mod for naming lines",
+"mods": [],
+"summary": "A planned mod for giving lines their own names. It overlaps with the headcodes in British Economy, and whether it goes ahead on its own is being reviewed.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-18",
+"closed": null
+},
+{
+"id": 304,
+"title": "Rail line tool: warn about tender-first running",
+"mods": [
+"Dynamic Train Pathfinding",
+"Yard shunting"
+],
+"summary": "At a terminus with no turntable, the locomotive runs round its train and leaves tender-first. The new rail line tool will warn you about this and about a missing run-round loop. The design study is done.",
+"type": "Feature",
+"status": "planned",
+"theme": "shunting",
 "opened": "2026-12-18",
 "closed": null
 },
@@ -1905,7 +2408,7 @@
 ],
 "summary": "Older versions of British Industries: Primary re-dress the game's own farms, coal mines, steel mills, quarries and breweries, and parts of the game's buildings are left behind or out of place, farms worst of all. The fix makes the pack placeable buildings only and leaves the game's industries untouched; it is being tested for the next update.",
 "type": "Bug",
-"status": "considering",
+"status": "known",
 "theme": "world",
 "opened": "2026-12-19",
 "closed": null
@@ -2038,11 +2541,12 @@
 "title": "Running-in boards clip platform number signs and roof columns",
 "mods": [
 "British Railway Stations",
-"British Stations Expanded Again"
+"British Stations Expanded Again",
+"Curved Platforms"
 ],
-"summary": "Running-in boards are spaced along the platform without checking what else stands there, so platform number signs and trainshed roof columns poke through them. The planned fix moves each board to the nearest clear spot, or leaves one out, in every station pack that places them.",
+"summary": "Fixed, being tested: running-in boards now stand a little further along the platform, clear of the platform number signs and trainshed roof columns.",
 "type": "Bug",
-"status": "known",
+"status": "testing",
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null
@@ -2051,11 +2555,13 @@
 "id": 374,
 "title": "Station Name in Stones won't place and doesn't spell the name",
 "mods": [
-"British Railway Stations"
+"British Railway Stations",
+"British Station Gardens and Furniture",
+"Modern British Stations"
 ],
-"summary": "The Station Name in Stones piece, a grass bank for the best-kept station prize, can't be placed at the station, and its stones don't spell out the station's name. Both are being looked into.",
+"summary": "Fixed, being tested: the Name in Stones now spells the station's name in whitewashed stones. There is a larger free-placed bank and a smaller one that sits on the platform.",
 "type": "Bug",
-"status": "considering",
+"status": "testing",
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null
@@ -2142,6 +2648,34 @@
 "closed": null
 },
 {
+"id": 382,
+"title": "Multiple-unit shed: depot sign stretched",
+"mods": [
+"British Economy",
+"British Railway Works and Depots"
+],
+"summary": "The Traction Maintenance Depot board on the shed's offices was stretched. Fixed, being tested for the next update.",
+"type": "Bug",
+"status": "testing",
+"theme": "lineside",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 383,
+"title": "Multiple-unit shed doesn't work as a depot with Depot on",
+"mods": [
+"British Economy",
+"British Railway Works and Depots"
+],
+"summary": "The multiple-unit shed's Depot choice did nothing. Fixed, being tested for the next update; a shed built before needs moving or rebuilding.",
+"type": "Bug",
+"status": "testing",
+"theme": "lineside",
+"opened": "2026-12-19",
+"closed": null
+},
+{
 "id": 384,
 "title": "Signal posts float above the ballast with the base off to one side",
 "mods": [
@@ -2151,6 +2685,33 @@
 "type": "Bug",
 "status": "testing",
 "theme": "signalling",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 385,
+"title": "Parcels tug: lettering stretched on the bonnet",
+"mods": [
+"British Economy",
+"British Railway Stations"
+],
+"summary": "The BRITISH RAIL and PARCELS lettering on the platform parcels tug was stretched. Fixed, being tested for the next update.",
+"type": "Bug",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 386,
+"title": "Southern lamp post with the station name: model needs rework",
+"mods": [
+"British Railway Stations"
+],
+"summary": "The Southern concrete lamp post with the station's name sign is plain and out of proportion. It is going to be remodelled, with a proper lantern and the sign at the right size.",
+"type": "Bug",
+"status": "known",
+"theme": "stations",
 "opened": "2026-12-19",
 "closed": null
 }
