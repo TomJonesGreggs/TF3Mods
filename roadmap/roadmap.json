@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T12:50Z",
+"updated": "2026-12-20T13:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -2390,6 +2390,21 @@
 "release": "after"
 },
 {
+"id": 311,
+"title": "Gentle 1000 m curved platform pieces retired from new builds",
+"mods": [
+"British Railway Stations",
+"Curved Platforms"
+],
+"summary": "The 1000 m curved platform pieces are being taken out of the build menus so they can't be placed in new stations. Stations that already use them keep working.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-18",
+"closed": null,
+"release": "next"
+},
+{
 "id": 316,
 "title": "Live signal box panel in your web browser",
 "mods": [
@@ -2824,7 +2839,7 @@
 ],
 "summary": "Company liveries for British stations are built and waiting to be tested, as an optional pack of their own (British Station Liveries) so players who do not use them load nothing extra; the companies' running-in and platform number boards are in that pack too. A Company piece placed in a station repaints the whole station in that railway's colours by era, with its own name boards and building signs",
 "type": "Feature",
-"status": "progress",
+"status": "testing",
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null,
@@ -3013,6 +3028,21 @@
 "British Railway Stations"
 ],
 "summary": "Players found The Coaching Inn slowing big games. A fix is in testing: a new Era updates setting (Off by default) decides whether inns change with the years; with it Off, each inn keeps the look it was built with and the inn's script does nothing. With it On, inns change only at the turn of a year, a few a day. Station Name in Stones no longer checks anything daily: it spells the name once, when p",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-20",
+"closed": null,
+"release": "next"
+},
+{
+"id": 417,
+"title": "Combined passenger and goods platforms get their own build tab, with full NER and Modern ranges",
+"mods": [
+"British Railway Stations",
+"Modern British Stations"
+],
+"summary": "Platforms that take both passengers and goods are getting their own tab in the station build menu, and the North Eastern and Modern station styles are getting the full set of pieces for passenger, goods and combined platforms.",
 "type": "Feature",
 "status": "progress",
 "theme": "stations",
