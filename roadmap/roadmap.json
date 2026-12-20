@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T10:49Z",
+"updated": "2026-12-20T11:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -2822,9 +2822,9 @@
 "British Railway Stations",
 "British Stations Expanded Again"
 ],
-"summary": "Company liveries for British stations are built and waiting to be tested, as an optional pack of their own (British Station Liveries) so players who do not use them load nothing extra. A Company piece placed in a station repaints the whole station in that railway's colours by era, with its own name boards and building signs. Great Western, Southern, LMS, North Eastern, Great Northern and Caledonia",
+"summary": "Company liveries for British stations are built and waiting to be tested, as an optional pack of their own (British Station Liveries) so players who do not use them load nothing extra; the companies' running-in and platform number boards are in that pack too. A Company piece placed in a station repaints the whole station in that railway's colours by era, with its own name boards and building signs",
 "type": "Feature",
-"status": "testing",
+"status": "progress",
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null,
@@ -2852,7 +2852,7 @@
 ],
 "summary": "On a cantilever the signal stopped short of the line it controls. Without overhead wires the head now hangs over the near rail. Under wires it now hangs over its own line too, lifted above the wires and a train's pantograph, with its safety cage clear of them. A cantilever's settings window now also checks that its upright stands in the cess, not between two tracks, and offers the side and span th",
 "type": "Bug",
-"status": "testing",
+"status": "progress",
 "theme": "signalling",
 "opened": "2026-12-19",
 "closed": null,
