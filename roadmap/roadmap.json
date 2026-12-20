@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T13:49Z",
+"updated": "2026-12-20T14:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -2396,9 +2396,9 @@
 "British Railway Stations",
 "Curved Platforms"
 ],
-"summary": "The 1000 m curved platform pieces are being taken out of the build menus so they can't be placed in new stations. Stations that already use them keep working.",
+"summary": "The 1000 m curved platform pieces are leaving the build menus: they can't be placed in new stations, and the ready-made station's Curve radius offers 500 m and 300 m. Stations that already use them keep working as before. Ready for testing.",
 "type": "Feature",
-"status": "progress",
+"status": "testing",
 "theme": "stations",
 "opened": "2026-12-18",
 "closed": null,
@@ -3042,9 +3042,9 @@
 "British Railway Stations",
 "Modern British Stations"
 ],
-"summary": "Platforms that take both passengers and goods are getting their own tab in the station build menu, and the North Eastern and Modern station styles are getting the full set of pieces for passenger, goods and combined platforms.",
+"summary": "Built, waiting for testing: a new \"Combined Platforms\" tab for platforms that take both passengers and goods, with North Eastern and Modern versions in straight, curved and half-width shapes, and new Modern goods platforms.",
 "type": "Feature",
-"status": "progress",
+"status": "testing",
 "theme": "stations",
 "opened": "2026-12-20",
 "closed": null,
