@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T02:50Z",
+"updated": "2026-12-20T03:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -2559,9 +2559,9 @@
 "British Station Gardens and Furniture",
 "Modern British Stations"
 ],
-"summary": "Fixed, being tested: the Name in Stones now spells the station's name in whitewashed stones. There is a larger free-placed bank and a smaller one that sits on the platform.",
+"summary": "Being fixed: in testing the stones were never laid. The fix is in testing: the stones spell the station's name, and a free-placed bank away from any station spells the nearest town's name. There is a larger free-placed bank and a smaller one that sits on the platform.",
 "type": "Bug",
-"status": "progress",
+"status": "testing",
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null
@@ -2571,11 +2571,12 @@
 "title": "No terminus fence at a bay end closed by a plain platform piece",
 "mods": [
 "British Economy",
-"British Railway Stations"
+"British Railway Stations",
+"Curved Platforms"
 ],
-"summary": "When a plain platform piece was laid across the end of a bay road as the concourse, no fence was put across the track end. Any platform piece standing across a track end now gets the terminus fence, in all the British station packs. In testing.",
+"summary": "When a plain platform piece was laid across the end of a bay road as the concourse, no fence was put across the track end. Any platform piece standing across a track end now gets the terminus fence, in British Railway Stations, British Economy and now Curved Platforms too. In testing.",
 "type": "Bug",
-"status": "progress",
+"status": "testing",
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null
@@ -2640,7 +2641,7 @@
 "mods": [
 "British Signals"
 ],
-"summary": "On a cantilever, the arm stopped short of the far track, so the signal head hung off the end instead of over the line it controls. The arm now reaches to the centre of the far line for both track spacings, and existing signals rebuild to the new length. In testing.",
+"summary": "On a cantilever the signal stopped short of the line it controls. Without overhead wires the head now hangs over the near rail. Under wires it hangs just beside its line, as on real electrified lines, so its safety cage stays clear of the wire and of a train's pantograph. In testing.",
 "type": "Bug",
 "status": "testing",
 "theme": "signalling",
@@ -2681,7 +2682,7 @@
 "mods": [
 "British Signals"
 ],
-"summary": "Signal posts could stand in mid-air just above the ballast, with the concrete base and location case set apart by the side of the line. The fix stands every post on its own base at ground level with the case beside it, for every mounting and both signal styles. In testing.",
+"summary": "Signal posts now stand on their own concrete base at ground level. The cable pit beside the post had been sinking into the ground and showing as a dark patch. It now sits a little proud of the trackside, clear of the post's base, for every signal style. In testing.",
 "type": "Bug",
 "status": "testing",
 "theme": "signalling",
