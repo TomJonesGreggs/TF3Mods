@@ -218,7 +218,7 @@ function render(){
     const groups = {};
     dated.forEach(i => (groups[i.closed] = groups[i.closed] || []).push(i));
     html += section("ready", by("ready").sort((a,b)=>b.id-a.id), "Fixed and tested; these come with the next update to the mod.");
-    html += section("testing", by("testing").sort((a,b)=>b.id-a.id), "Fixed in development and being tested in game.");
+    html += section("testing", by("testing").sort((a,b)=>b.id-a.id), "Fixed in development and being tested in game; planned for the next update once they pass.");
     html += `<h2><span class="dot" style="background:var(--green)"></span>Released<span class="count">${fixed.length}</span></h2>`;
     if(!fixed.length) html += list([]);
     Object.keys(groups).sort().reverse().forEach(d => { html += `<div class="group-date">${fmtDate(d)}</div>` + list(groups[d]); });
@@ -230,7 +230,7 @@ function render(){
     const np = by("notplanned");
     if(np.length) html += `<details><summary>Not planned (${np.length})</summary>${list(np)}</details>`;
   } else {
-    html += section("known", by("known").filter(i => i.type === "Bug" || !type).sort((a,b)=>b.id-a.id), "Reported problems not fixed yet. Fixes awaiting release are on the Changelog tab.");
+    html += section("known", items.filter(i => i.status === "known" || (i.status === "progress" && i.type === "Bug")).sort((a,b)=>b.id-a.id), "Reported problems not fixed yet, including ones being worked on now. Fixes awaiting release are on the Changelog tab.");
   }
   $("#view").innerHTML = html;
 }
@@ -238,8 +238,9 @@ function tiles(){
   const n = k => data.items.filter(i => i.status === k).length;
   const cutoff = new Date(Date.now() - 30*864e5).toISOString().slice(0,10);
   const recent = data.items.filter(i => i.status === "fixed" && i.closed && i.closed >= cutoff).length;
-  const t = [["ready","In the next update",n("ready"),"changelog"],["testing","In testing",n("testing"),"changelog"],["progress","In progress",n("progress"),"upcoming"],
-             ["planned","Planned",n("planned"),"upcoming"],["known","Known issues",n("known"),"known"],
+  const knownN = data.items.filter(i => i.status === "known" || (i.status === "progress" && i.type === "Bug")).length;
+  const t = [["ready","In the next update",n("ready") + n("testing"),"changelog"],["testing","In testing",n("testing"),"changelog"],["progress","In progress",n("progress"),"upcoming"],
+             ["planned","Planned",n("planned"),"upcoming"],["known","Known issues",knownN,"known"],
              ["fixed","Released in the last 30 days",recent,"changelog"]];
   $("#tiles").innerHTML = t.map(([k,l,c,go]) => `<button class="tile t-${k}" data-go="${go}"><b>${c}</b><span>${l}</span></button>`).join("");
   document.querySelectorAll(".tile").forEach(b => b.onclick = () => setTab(b.dataset.go));
