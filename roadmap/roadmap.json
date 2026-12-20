@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T08:08Z",
+"updated": "2026-12-20T08:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -162,7 +162,7 @@
 "theme": "lineside",
 "opened": "2026-12-02",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 12,
@@ -205,7 +205,7 @@
 "theme": "economy",
 "opened": "2026-12-02",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 16,
@@ -346,7 +346,7 @@
 "theme": "lineside",
 "opened": "2026-12-02",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 32,
@@ -405,7 +405,7 @@
 "theme": "stations",
 "opened": "2026-12-03",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 43,
@@ -448,7 +448,7 @@
 "theme": "stations",
 "opened": "2026-12-03",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 46,
@@ -491,7 +491,7 @@
 "theme": "stations",
 "opened": "2026-12-03",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 49,
@@ -705,7 +705,7 @@
 "theme": "stations",
 "opened": "2026-12-04",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 68,
@@ -719,7 +719,7 @@
 "theme": "world",
 "opened": "2026-12-05",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 69,
@@ -874,7 +874,7 @@
 "theme": "stations",
 "opened": "2026-12-06",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 81,
@@ -1032,7 +1032,7 @@
 "theme": "stations",
 "opened": "2026-12-06",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 95,
@@ -1050,7 +1050,7 @@
 "theme": "stations",
 "opened": "2026-12-06",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 96,
@@ -1065,7 +1065,7 @@
 "theme": "stations",
 "opened": "2026-12-06",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 97,
@@ -1080,7 +1080,7 @@
 "theme": "stations",
 "opened": "2026-12-06",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 98,
@@ -1094,7 +1094,7 @@
 "theme": "economy",
 "opened": "2026-12-06",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 101,
@@ -1194,7 +1194,7 @@
 "theme": "lineside",
 "opened": "2026-12-07",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 110,
@@ -1264,7 +1264,7 @@
 "theme": "lineside",
 "opened": "2026-12-08",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 115,
@@ -1319,7 +1319,7 @@
 "theme": "stations",
 "opened": "2026-12-10",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 119,
@@ -1351,7 +1351,7 @@
 "theme": "shunting",
 "opened": "2026-12-11",
 "closed": null,
-"release": null
+"release": "after"
 },
 {
 "id": 123,
@@ -1367,7 +1367,7 @@
 "theme": "stations",
 "opened": "2026-12-11",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 125,
@@ -1381,7 +1381,7 @@
 "theme": "signalling",
 "opened": "2026-12-11",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 132,
@@ -1396,7 +1396,7 @@
 "theme": "signalling",
 "opened": "2026-12-11",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 133,
@@ -1593,7 +1593,7 @@
 "theme": "signalling",
 "opened": "2026-12-13",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 149,
@@ -1610,7 +1610,7 @@
 "theme": "stations",
 "opened": "2026-12-13",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 152,
@@ -1805,7 +1805,7 @@
 "theme": "lineside",
 "opened": "2026-12-17",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 166,
@@ -1819,7 +1819,7 @@
 "theme": "economy",
 "opened": "2026-12-17",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 167,
@@ -1833,7 +1833,7 @@
 "theme": "economy",
 "opened": "2026-12-17",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 168,
@@ -1847,7 +1847,7 @@
 "theme": "signalling",
 "opened": "2026-12-18",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 169,
@@ -1862,7 +1862,7 @@
 "theme": "stations",
 "opened": "2026-12-18",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 170,
@@ -1890,7 +1890,7 @@
 "theme": "economy",
 "opened": null,
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 196,
@@ -1904,7 +1904,7 @@
 "theme": "economy",
 "opened": null,
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 199,
@@ -1918,7 +1918,7 @@
 "theme": "economy",
 "opened": null,
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 261,
@@ -1933,7 +1933,7 @@
 "theme": "shunting",
 "opened": "2026-12-18",
 "closed": null,
-"release": null
+"release": "after"
 },
 {
 "id": 262,
@@ -1947,7 +1947,7 @@
 "theme": "shunting",
 "opened": "2026-12-18",
 "closed": null,
-"release": null
+"release": "after"
 },
 {
 "id": 263,
@@ -1961,7 +1961,7 @@
 "theme": "shunting",
 "opened": "2026-12-18",
 "closed": null,
-"release": null
+"release": "after"
 },
 {
 "id": 264,
@@ -1975,7 +1975,7 @@
 "theme": "shunting",
 "opened": "2026-12-18",
 "closed": null,
-"release": null
+"release": "after"
 },
 {
 "id": 265,
@@ -1990,7 +1990,7 @@
 "theme": "shunting",
 "opened": "2026-12-18",
 "closed": null,
-"release": null
+"release": "after"
 },
 {
 "id": 266,
@@ -2004,7 +2004,7 @@
 "theme": "shunting",
 "opened": "2026-12-18",
 "closed": null,
-"release": null
+"release": "after"
 },
 {
 "id": 267,
@@ -2018,7 +2018,7 @@
 "theme": "shunting",
 "opened": "2026-12-18",
 "closed": null,
-"release": null
+"release": "after"
 },
 {
 "id": 268,
@@ -2074,7 +2074,7 @@
 "theme": "economy",
 "opened": "2026-12-18",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 276,
@@ -2145,7 +2145,7 @@
 "theme": "stations",
 "opened": "2026-12-18",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 281,
@@ -2387,7 +2387,7 @@
 "theme": "shunting",
 "opened": "2026-12-18",
 "closed": null,
-"release": null
+"release": "after"
 },
 {
 "id": 316,
@@ -2445,7 +2445,7 @@
 "theme": "shunting",
 "opened": "2026-12-18",
 "closed": null,
-"release": null
+"release": "after"
 },
 {
 "id": 325,
@@ -2460,7 +2460,7 @@
 "theme": "shunting",
 "opened": "2026-12-18",
 "closed": null,
-"release": null
+"release": "after"
 },
 {
 "id": 326,
@@ -2474,7 +2474,7 @@
 "theme": "shunting",
 "opened": "2026-12-18",
 "closed": null,
-"release": null
+"release": "after"
 },
 {
 "id": 327,
@@ -2489,7 +2489,7 @@
 "theme": "shunting",
 "opened": "2026-12-18",
 "closed": null,
-"release": null
+"release": "after"
 },
 {
 "id": 328,
@@ -2503,7 +2503,7 @@
 "theme": "shunting",
 "opened": "2026-12-18",
 "closed": null,
-"release": null
+"release": "after"
 },
 {
 "id": 329,
@@ -2517,7 +2517,7 @@
 "theme": "economy",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 330,
@@ -2603,7 +2603,7 @@
 "theme": "world",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 342,
@@ -2617,7 +2617,7 @@
 "theme": "signalling",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 343,
@@ -2653,7 +2653,7 @@
 "theme": "economy",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 347,
@@ -2665,7 +2665,7 @@
 "theme": "economy",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 348,
@@ -2693,7 +2693,7 @@
 "theme": "shunting",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "after"
 },
 {
 "id": 355,
@@ -2707,7 +2707,7 @@
 "theme": "shunting",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "after"
 },
 {
 "id": 357,
@@ -2721,7 +2721,7 @@
 "theme": "shunting",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "after"
 },
 {
 "id": 369,
@@ -2736,7 +2736,7 @@
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 371,
@@ -2752,7 +2752,7 @@
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 374,
@@ -2768,7 +2768,7 @@
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 376,
@@ -2784,7 +2784,7 @@
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 377,
@@ -2799,7 +2799,7 @@
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 378,
@@ -2813,7 +2813,7 @@
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 379,
@@ -2828,7 +2828,7 @@
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 380,
@@ -2850,13 +2850,13 @@
 "mods": [
 "British Signals"
 ],
-"summary": "On a cantilever the signal stopped short of the line it controls. Without overhead wires the head now hangs over the near rail. Under wires the head is being raised above the contact wire so it can hang over its own line too, clear of the pantographs.",
+"summary": "On a cantilever the signal stopped short of the line it controls. Without overhead wires the head now hangs over the near rail. Under wires it now hangs over its own line too, lifted above the wires and a train's pantograph, with its safety cage clear of them. In testing.",
 "type": "Bug",
-"status": "progress",
+"status": "testing",
 "theme": "signalling",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 382,
@@ -2871,7 +2871,7 @@
 "theme": "lineside",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 383,
@@ -2886,7 +2886,7 @@
 "theme": "lineside",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 384,
@@ -2900,7 +2900,7 @@
 "theme": "signalling",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 385,
@@ -2915,7 +2915,7 @@
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 386,
@@ -2929,7 +2929,7 @@
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 398,
@@ -2955,7 +2955,7 @@
 "theme": "world",
 "opened": "2026-12-20",
 "closed": null,
-"release": null
+"release": "next"
 },
 {
 "id": 400,
@@ -3012,13 +3012,13 @@
 "British Economy",
 "British Railway Stations"
 ],
-"summary": "Pieces that change their look as the years pass can cost performance in big games. We're adding an option to switch era changes off (off by default) and making the changes cheaper where they stay on.",
+"summary": "Players found The Coaching Inn slowing big games. A fix is in testing: the inn's checks are now tiny, and Station Name in Stones' daily check is much lighter. A new Era updates setting (Off by default) decides whether inns still change with the years; with it Off, each inn keeps the look it was built with.",
 "type": "Feature",
 "status": "progress",
 "theme": "stations",
 "opened": "2026-12-20",
 "closed": null,
-"release": null
+"release": "next"
 }
 ],
 "themes": [
