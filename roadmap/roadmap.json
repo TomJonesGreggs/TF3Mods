@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T16:49Z",
+"updated": "2026-12-20T17:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -2777,7 +2777,7 @@
 "British Station Gardens and Furniture",
 "Modern British Stations"
 ],
-"summary": "Fixed, in testing: the stones spell the station's name (or, away from any station, the nearest town's) when you place them, on a larger free-placed bank and a smaller one on the platform, in a proper grass bank. The name is laid once and does not change: after renaming a station, remove the stones and place them again.",
+"summary": "Fixed, in testing: the stones spell the station's name (or, away from any station, the nearest town's) when you place them, on a larger free-placed bank and a smaller one on the platform. The grass bank now sits in a low stone planter kerb. The name is laid once and does not change: after renaming a station, remove the stones and place them again.",
 "type": "Bug",
 "status": "testing",
 "theme": "stations",
@@ -2839,7 +2839,7 @@
 ],
 "summary": "Company liveries for British stations are built and waiting to be tested, as an optional pack of their own (British Station Liveries) so players who do not use them load nothing extra; the companies' running-in and platform number boards are in that pack too. A Company piece placed in a station repaints the whole station in that railway's colours by era, with its own name boards and building signs",
 "type": "Feature",
-"status": "progress",
+"status": "testing",
 "theme": "stations",
 "opened": "2026-12-19",
 "closed": null,
@@ -3046,6 +3046,46 @@
 "type": "Feature",
 "status": "testing",
 "theme": "stations",
+"opened": "2026-12-20",
+"closed": null,
+"release": "next"
+},
+{
+"id": 421,
+"title": "Station buildings leave gaps, missing fences and platform edges",
+"mods": [
+"British Railway Stations"
+],
+"summary": "Country station buildings that stood short of their space (parcels dock, goods office, goods sheds, shelters, lamp hut, ranges) now reach its ends and meet the buildings beside them, and where a building has its own bit of platform, its open end now has the platform edge and a fence. Waiting for an in-game check.",
+"type": "Bug",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-20",
+"closed": null,
+"release": "next"
+},
+{
+"id": 422,
+"title": "Fish Dock Platform: better fish boxes and clean joins to the platform",
+"mods": [
+"British Railway Stations"
+],
+"summary": "The fish boxes on the Fish Dock Platform are being replaced with the game's own crate models, and the piece is being fixed to join neatly to the platforms and canopies beside it.",
+"type": "Bug",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-20",
+"closed": null,
+"release": "next"
+},
+{
+"id": 423,
+"title": "Error when selecting the Railway Company Head Office or Motorail terminal",
+"mods": [],
+"summary": "Clicking the Railway Company Head Office showed a \"Could not read audio buffer\" error because its selection sound could not be found; the Motorail terminal and the town stop had the same fault. Fixed and waiting for an in-game check.",
+"type": "Bug",
+"status": "testing",
+"theme": "economy",
 "opened": "2026-12-20",
 "closed": null,
 "release": "next"
