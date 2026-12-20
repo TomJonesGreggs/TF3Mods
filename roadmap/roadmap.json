@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T11:49Z",
+"updated": "2026-12-20T12:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -2852,7 +2852,7 @@
 ],
 "summary": "On a cantilever the signal stopped short of the line it controls. Without overhead wires the head now hangs over the near rail. Under wires it now hangs over its own line too, lifted above the wires and a train's pantograph, with its safety cage clear of them. A cantilever's settings window now also checks that its upright stands in the cess, not between two tracks, and offers the side and span th",
 "type": "Bug",
-"status": "progress",
+"status": "testing",
 "theme": "signalling",
 "opened": "2026-12-19",
 "closed": null,
