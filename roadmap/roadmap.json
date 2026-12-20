@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T17:49Z",
+"updated": "2026-12-20T18:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -3066,13 +3066,13 @@
 },
 {
 "id": 422,
-"title": "Fish Dock Platform: better fish boxes and clean joins to the platform",
+"title": "Fish Dock, Mail Platform and Coal Staithes: better fish boxes and clean joins to the platforms",
 "mods": [
 "British Railway Stations"
 ],
-"summary": "The fish boxes on the Fish Dock Platform are being replaced with the game's own crate models, and the piece is being fixed to join neatly to the platforms and canopies beside it.",
+"summary": "The Fish Dock Platform now uses the game's own fish boxes and barrels and the North Eastern canopy, so it joins the canopies and fences beside it; the Mail Platform takes the platform's surface, edge, fence and canopy beside a North Eastern platform, and platforms now end properly against the Coal Staithes. Ready for testing.",
 "type": "Bug",
-"status": "progress",
+"status": "testing",
 "theme": "stations",
 "opened": "2026-12-20",
 "closed": null,
@@ -3086,6 +3086,23 @@
 "type": "Bug",
 "status": "testing",
 "theme": "economy",
+"opened": "2026-12-20",
+"closed": null,
+"release": "next"
+},
+{
+"id": 424,
+"title": "Red Star, Modern and Grand Entrance buildings leave gaps; tidier building ends",
+"mods": [
+"British Economy",
+"British Railway Stations",
+"British Stations Expanded",
+"Curved Platforms"
+],
+"summary": "The Red Star Parcels Office and Depot, the Grand Embankment Entrances and the country buildings in British Economy's and Curved Platforms' own menus now reach the ends of their space and meet the buildings beside them; buildings at the end of a row get a short fence along their bit of platform (a concrete one for the Modern buildings), and the lengthened country buildings keep their corner stones,",
+"type": "Bug",
+"status": "testing",
+"theme": "stations",
 "opened": "2026-12-20",
 "closed": null,
 "release": "next"
