@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T06:49Z",
+"updated": "2026-12-20T07:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -1969,7 +1969,7 @@
 ],
 "summary": "Signal box stairs, on both the new designs and the existing box, get a half landing so the steps no longer stick out towards the tracks.",
 "type": "Feature",
-"status": "planned",
+"status": "considering",
 "theme": "signalling",
 "opened": "2026-12-18",
 "closed": null
@@ -1982,7 +1982,7 @@
 ],
 "summary": "Standalone signal boxes whose maintenance function can be switched on or off, with it off by default.",
 "type": "Feature",
-"status": "planned",
+"status": "considering",
 "theme": "signalling",
 "opened": "2026-12-18",
 "closed": null
@@ -1995,7 +1995,7 @@
 ],
 "summary": "More rural station building variations, such as a stone station house with an office range and a gabled single-storey range.",
 "type": "Feature",
-"status": "planned",
+"status": "considering",
 "theme": "stations",
 "opened": "2026-12-18",
 "closed": null
@@ -2044,7 +2044,8 @@
 "id": 287,
 "title": "Ferry port rework",
 "mods": [
-"British Ports"
+"British Ports",
+"Overseas Trade"
 ],
 "summary": "The first ferry port looked too small and its ramp didn't line up. It will be reworked later as part of the Ports pack.",
 "type": "Feature",
@@ -2372,6 +2373,17 @@
 "title": "Adjustable length for special economy stations and loaders",
 "mods": [],
 "summary": "Player suggestion: be able to change the length of the special economy stations and the other special stations such as the coal and mineral loaders. Not yet looked at.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-19",
+"closed": null
+},
+{
+"id": 333,
+"title": "Scrap yards and manufacturing",
+"mods": [],
+"summary": "A player asked for scrap yards and manufacturing. Logged as a request; not looked at yet.",
 "type": "Feature",
 "status": "planned",
 "theme": "economy",
@@ -2730,11 +2742,13 @@
 {
 "id": 399,
 "title": "Game crashes when placing a road cargo bay at a cargo station",
-"mods": [],
-"summary": "Reported by a player: the game crashes as soon as you hover over a slot on the universal cargo station to place one of the mod's road cargo bays. Not yet looked at.",
+"mods": [
+"British Industries"
+],
+"summary": "Reported by a player: the game crashes as soon as you hover over a slot on the universal cargo station to place one of the mod's road cargo bays. Logged as a top-priority bug; not fixed yet.",
 "type": "Bug",
 "status": "known",
-"theme": "economy",
+"theme": "world",
 "opened": "2026-12-20",
 "closed": null
 },
