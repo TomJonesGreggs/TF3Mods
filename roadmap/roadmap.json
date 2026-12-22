@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T12:49Z",
+"updated": "2026-12-22T13:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -378,12 +378,12 @@
 },
 {
 "id": 41,
-"title": "Servicing Point: cheaper servicing between full depot visits",
+"title": "Servicing at stations: fewer trips back to the depot",
 "mods": [
 "British Economy",
 "British Railway Works and Depots"
 ],
-"summary": "A Servicing Point (a water tower for steam, later a fuel island) where trains get a quick, cheaper service between full depot visits.",
+"summary": "Water columns, water towers, fuelling points and cleaning platforms at your stations will keep trains going for longer between full depot services. You will choose how often trains go to the depot in the Railway Office.",
 "type": "Feature",
 "status": "progress",
 "theme": "lineside",
@@ -3037,6 +3037,20 @@
 "release": "next"
 },
 {
+"id": 395,
+"title": "Platforms that serve both goods and passenger trains",
+"mods": [
+"British Railway Stations"
+],
+"summary": "North Eastern platform pieces that can load goods as well as passengers, for small stations where one platform did everything.",
+"type": "Feature",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-20",
+"closed": null,
+"release": "next"
+},
+{
 "id": 398,
 "title": "Loading gauges",
 "mods": [],
@@ -3126,6 +3140,20 @@
 "release": "next"
 },
 {
+"id": 415,
+"title": "More ready-made stations: coal depot, fish dock, modern halt, metro and mail",
+"mods": [
+"British Railway Stations"
+],
+"summary": "Five more stations you can place in one go: a coal depot, a fish dock, a modern halt, a metro station and a mail platform station.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-20",
+"closed": null,
+"release": null
+},
+{
 "id": 417,
 "title": "Combined passenger and goods platforms get their own build tab, with full NER and Modern ranges",
 "mods": [
@@ -3198,6 +3226,136 @@
 "release": "next"
 },
 {
+"id": 445,
+"title": "Derelict buildings and platforms as station pieces",
+"mods": [
+"British Railway Stations"
+],
+"summary": "The overgrown and boarded-up buildings and platforms can be added to a modular station from a build menu of their own.",
+"type": "Feature",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 453,
+"title": "Goods stations load their own cargo faster, with longer platforms",
+"mods": [
+"British Economy",
+"British Industries",
+"British Railway Stations"
+],
+"summary": "Each specialised goods station loads the cargo it was built for more quickly, and comes with longer platform choices.",
+"type": "Feature",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 457,
+"title": "Container yard rebuilt",
+"mods": [
+"British Economy"
+],
+"summary": "The container yard is being rebuilt from the ground up, with better models and layout.",
+"type": "Feature",
+"status": "testing",
+"theme": "economy",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 460,
+"title": "Three new ready-made country stations",
+"mods": [
+"British Railway Stations"
+],
+"summary": "A halt, a small country station and a medium one, ready to place in one go.",
+"type": "Feature",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 462,
+"title": "British Departmental Stock: tampers, breakdown cranes and engineers' trains",
+"mods": [
+"British Departmental Stock"
+],
+"summary": "A new pack of engineers' trains: track tampers, a steam breakdown crane and a modern telescopic crane, ballast hoppers, track carriers, tool and mess vans, a crane support coach, a track recording coach and an inspection saloon.",
+"type": "Feature",
+"status": "progress",
+"theme": "lineside",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 463,
+"title": "British Towns: quality pass and a shared framework for town styles",
+"mods": [
+"British Towns"
+],
+"summary": "The town buildings are being checked and improved, and other modders will be able to add their own town styles through a simple shared framework.",
+"type": "Feature",
+"status": "progress",
+"theme": "world",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 466,
+"title": "Hump yard ready to play",
+"mods": [
+"Yard shunting"
+],
+"summary": "Finishing the working hump yard: tested on a real playthrough map, with a clearer window and a player guide.",
+"type": "Feature",
+"status": "testing",
+"theme": "shunting",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 467,
+"title": "Grand terminus buildings: finishing touches",
+"mods": [
+"British Stations Expanded Again"
+],
+"summary": "The grand head building and its side buildings are getting a full quality pass.",
+"type": "Feature",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 470,
+"title": "Place station signs from British Station Signage on our buildings",
+"mods": [
+"British Railway Stations",
+"British Stations Expanded Again",
+"Modern British Stations"
+],
+"summary": "Our station buildings are gaining fixing points, so signs from the British Station Signage mod can be placed on them.",
+"type": "Feature",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
 "id": 475,
 "title": "British signals: show existing signals while placing",
 "mods": [],
@@ -3246,6 +3404,275 @@
 "release": null
 },
 {
+"id": 482,
+"title": "Water columns, water tanks and platform water towers",
+"mods": [
+"British Railway Stations"
+],
+"summary": "Water columns and tanks for steam-age stations and engine sheds.",
+"type": "Feature",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 483,
+"title": "Timber trestle platforms",
+"mods": [
+"British Disused Stations",
+"British Railway Stations"
+],
+"summary": "Light timber platforms for halts, platform extensions and bays.",
+"type": "Feature",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 484,
+"title": "Small wooden station roof for a one-platform terminus",
+"mods": [
+"British Disused Stations",
+"British Railway Stations"
+],
+"summary": "A little overall roof in timber for a country terminus with one platform.",
+"type": "Feature",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 485,
+"title": "Island platform offices with doors on both sides",
+"mods": [
+"British Disused Stations",
+"British Railway Stations"
+],
+"summary": "Station offices made for the middle of an island platform, with doors and room to walk past on both faces.",
+"type": "Feature",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 492,
+"title": "Border cottage station",
+"mods": [
+"British Disused Stations",
+"British Railway Stations"
+],
+"summary": "A small stone cottage station in the style of the old Border Counties line.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 493,
+"title": "Signal boxes on the platform",
+"mods": [
+"British Disused Stations",
+"British Railway Stations"
+],
+"summary": "Signal boxes that stand on the station platform: a low stone box, a bracketed brick box, and an island box that passengers walk beneath.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 494,
+"title": "Camping coaches",
+"mods": [
+"British Disused Stations",
+"British Railway Stations"
+],
+"summary": "Old coaches parked in a siding as holiday homes, one to four in a row, in green or maroon with cream.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 495,
+"title": "Station house on a bank",
+"mods": [
+"British Disused Stations",
+"British Railway Stations"
+],
+"summary": "A station house two storeys high on the platform side and three on the road side, for lines on an embankment.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 496,
+"title": "Village station with a small trainshed",
+"mods": [
+"British Disused Stations",
+"British Railway Stations"
+],
+"summary": "A country station with its own little trainshed over the platforms.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 497,
+"title": "Railway granary",
+"mods": [
+"British Disused Stations",
+"British Railway Stations"
+],
+"summary": "A tall railway granary in stone or brick, or a small brick warehouse, to stand beside a goods siding.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 498,
+"title": "Light railway set",
+"mods": [
+"British Disused Stations",
+"British Railway Stations"
+],
+"summary": "Everything for a light railway terminus: a small office hut, a timber-fronted platform, a water tank and a round-roofed goods shed.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 499,
+"title": "Station with a water tank for a roof",
+"mods": [
+"British Disused Stations",
+"British Railway Stations"
+],
+"summary": "An unusual country station whose roof is a water tank for the engines.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 500,
+"title": "Newcastle and Berwick stone stations",
+"mods": [
+"British Disused Stations",
+"British Railway Stations"
+],
+"summary": "The handsome stone stations of the Newcastle and Berwick line.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 501,
+"title": "Highland spa terminus",
+"mods": [
+"British Disused Stations",
+"British Railway Stations"
+],
+"summary": "A Highland terminus for a spa town, with its glazed platform canopy.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 502,
+"title": "All-timber country station",
+"mods": [
+"British Disused Stations",
+"British Railway Stations"
+],
+"summary": "A complete country station built in timber.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 503,
+"title": "Wagon turntable with a shunting horse",
+"mods": [
+"British Disused Stations",
+"British Railway Stations"
+],
+"summary": "A small wagon turntable for goods yards, with the horse that moved the wagons.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 504,
+"title": "Stations closed to passengers but still open for goods",
+"mods": [
+"British Disused Stations",
+"British Railway Stations"
+],
+"summary": "A choice that turns a country station into a goods-only one, with the passenger side shut up.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 505,
+"title": "Booking hall at the edge of a cutting",
+"mods": [
+"British Disused Stations",
+"British Railway Stations"
+],
+"summary": "A booking hall at street level above a deep cutting, with the platforms down below.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
 "id": 507,
 "title": "Through goods sheds as station modules",
 "mods": [
@@ -3280,6 +3707,152 @@
 "British Railway Works and Depots"
 ],
 "summary": "A wider choice of engine sheds, carriage sheds and modern train depots for the Railway Works and Depots pack, from small country sheds to today's maintenance buildings.",
+"type": "Feature",
+"status": "progress",
+"theme": "lineside",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 511,
+"title": "Island platform shelter",
+"mods": [
+"British Disused Stations",
+"British Railway Stations"
+],
+"summary": "A small open shelter under a wide low roof, for the middle of a double-width platform.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 513,
+"title": "Depots, not signal boxes, look after your trains",
+"mods": [
+"British Economy",
+"British Signal Boxes"
+],
+"summary": "Signal boxes currently keep trains in good condition better than depots do. Depots are to become stronger, and signal boxes will go back to controlling signals only.",
+"type": "Feature",
+"status": "progress",
+"theme": "signalling",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 514,
+"title": "Camping coaches earn a small summer income",
+"mods": [
+"British Economy",
+"British Railway Stations"
+],
+"summary": "With British Economy, camping coaches bring in a little rent each summer from the 1930s to 1970.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 515,
+"title": "Working granary station, and disused industry buildings",
+"mods": [
+"British Industries",
+"British Railway Stations"
+],
+"summary": "A granary goods station for loading grain and other goods, and disused versions of industry buildings to go beside your closed lines: first a coal staith, lime kilns, a colliery headframe and floor maltings.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 516,
+"title": "Electric 1960 diesel depot",
+"mods": [
+"British Railway Works and Depots"
+],
+"summary": "The 1960 diesel depot gains an overhead wires choice, with taller doors for electric trains.",
+"type": "Feature",
+"status": "progress",
+"theme": "lineside",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 517,
+"title": "Breakdown cranes at work, as scenery",
+"mods": [
+"British Departmental Stock"
+],
+"summary": "An idea: still scenes of the breakdown cranes lifting a wagon or a piece of track, to place beside the line.",
+"type": "Feature",
+"status": "planned",
+"theme": "lineside",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 518,
+"title": "British Disused Stations: a new pack",
+"mods": [
+"British Disused Stations"
+],
+"summary": "A new pack of country stations and railway buildings from lines that have long since closed, modelled on places in the North East, the Borders and Scotland.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 519,
+"title": "Choose whether trains slow down at yellow signals",
+"mods": [
+"British Signals",
+"Dynamic Train Pathfinding"
+],
+"summary": "Trains ease off when a signal shows yellow, as a real driver would. This is on by default and can be switched off at any time in the Dynamic Train Pathfinding window, on the Settings tab. We are making the switch easier to find.",
+"type": "Feature",
+"status": "planned",
+"theme": "signalling",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 520,
+"title": "Engineers' trains with real jobs to do",
+"mods": [
+"British Departmental Stock",
+"British Economy"
+],
+"summary": "Departmental trains will need to cover a good share of your network each month to keep the track in shape. Now and then something will fail on a particular stretch of line, and you will have to send the right engineers' train to fix it.",
+"type": "Feature",
+"status": "progress",
+"theme": "lineside",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 521,
+"title": "Engineers' trains for every era",
+"mods": [
+"British Departmental Stock"
+],
+"summary": "More engineers' vehicles for the early and middle years, so there is always something to inspect, maintain and repair the track with: planned are a Victorian inspection saloon, ballast wagons, a hand crane and a 1960s tamper.",
 "type": "Feature",
 "status": "progress",
 "theme": "lineside",
