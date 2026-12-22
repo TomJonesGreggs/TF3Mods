@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T06:49Z",
+"updated": "2026-12-22T07:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -2314,7 +2314,7 @@
 ],
 "summary": "An option to slow or stop town growth, with Standard, 50%, 10% and Off presets, for all towns or one town at a time. In private testing; release not decided yet.",
 "type": "Feature",
-"status": "planned",
+"status": "considering",
 "theme": "world",
 "opened": "2026-12-18",
 "closed": null,
@@ -2342,7 +2342,7 @@
 ],
 "summary": "A live map of your network outside the game, in a line-map style with trains shown by headcode, alongside the signal box panel (#316). It needs the Lua Bridge mod from GitHub.",
 "type": "Feature",
-"status": "planned",
+"status": "considering",
 "theme": "signalling",
 "opened": "2026-12-18",
 "closed": null,
@@ -2365,10 +2365,12 @@
 {
 "id": 301,
 "title": "A mod for naming lines",
-"mods": [],
+"mods": [
+"British Economy"
+],
 "summary": "A planned mod for giving lines their own names. It overlaps with the headcodes in British Economy, and whether it goes ahead on its own is being reviewed.",
 "type": "Feature",
-"status": "planned",
+"status": "considering",
 "theme": "economy",
 "opened": "2026-12-18",
 "closed": null,
@@ -2390,6 +2392,34 @@
 "release": "after"
 },
 {
+"id": 309,
+"title": "Two-thirds width platforms",
+"mods": [
+"British Railway Stations"
+],
+"summary": "A request for platform pieces at two-thirds of the usual width. Planned; not started yet.",
+"type": "Feature",
+"status": "planned",
+"theme": "stations",
+"opened": "2026-12-18",
+"closed": null,
+"release": "next"
+},
+{
+"id": 310,
+"title": "Choose whether a platform takes passengers, goods or both",
+"mods": [
+"British Railway Stations"
+],
+"summary": "A request for one platform piece with a choice of passengers, goods or both, in place of the separate goods-only pieces. Combined passenger and goods platforms are already in testing; the rest is under consideration.",
+"type": "Feature",
+"status": "considering",
+"theme": "stations",
+"opened": "2026-12-18",
+"closed": null,
+"release": "next"
+},
+{
 "id": 311,
 "title": "Gentle 1000 m curved platform pieces retired from new builds",
 "mods": [
@@ -2403,6 +2433,20 @@
 "opened": "2026-12-18",
 "closed": null,
 "release": "next"
+},
+{
+"id": 312,
+"title": "Longer railway supplies buildings for longer trains",
+"mods": [
+"British Railway Works and Depots"
+],
+"summary": "A request for longer versions of the railway supplies buildings, so longer trains can use them. Planned; not started yet.",
+"type": "Feature",
+"status": "planned",
+"theme": "lineside",
+"opened": "2026-12-18",
+"closed": null,
+"release": null
 },
 {
 "id": 316,
@@ -2561,11 +2605,14 @@
 {
 "id": 332,
 "title": "Adjustable length for special economy stations and loaders",
-"mods": [],
-"summary": "Player suggestion: be able to change the length of the special economy stations and the other special stations such as the coal and mineral loaders. Not yet looked at.",
+"mods": [
+"British Economy",
+"British Industries"
+],
+"summary": "Player suggestion: be able to change the length of the special economy stations and the other special stations such as the coal and mineral loaders. A length choice for the loaders, railheads and sidings is built and in testing.",
 "type": "Feature",
-"status": "planned",
-"theme": "economy",
+"status": "testing",
+"theme": "world",
 "opened": "2026-12-19",
 "closed": null,
 "release": null
@@ -2573,11 +2620,13 @@
 {
 "id": 333,
 "title": "Scrap yards and manufacturing",
-"mods": [],
+"mods": [
+"British Industries"
+],
 "summary": "A player asked for scrap yards and manufacturing. Logged as a request; not looked at yet.",
 "type": "Feature",
 "status": "planned",
-"theme": "economy",
+"theme": "world",
 "opened": "2026-12-19",
 "closed": null,
 "release": null
@@ -2597,7 +2646,9 @@
 {
 "id": 335,
 "title": "Bonus income for trains with a restaurant or buffet car",
-"mods": [],
+"mods": [
+"British Economy"
+],
 "summary": "Player suggestion: a bonus payment for trains that include a restaurant or buffet car, much like the payment for a refreshment building at a station, and perhaps sleeper trains that work like charter trains. Not yet looked at.",
 "type": "Feature",
 "status": "planned",
@@ -2686,7 +2737,10 @@
 "id": 348,
 "title": "Use the game's own station buildings with British platforms",
 "mods": [
-"British Railway Stations"
+"British Railway Stations",
+"British Stations Expanded",
+"Curved Platforms",
+"Modern British Stations"
 ],
 "summary": "Idea: let the base game's station buildings be used with the British station modules, adding steps so their platform-side doors open onto the British platforms, which sit at a different height. At the idea stage.",
 "type": "Feature",
@@ -2711,6 +2765,30 @@
 "release": "after"
 },
 {
+"id": 353,
+"title": "Hump signal lamps don't match what the yard is doing",
+"mods": [],
+"summary": "The hump signal always showed the same lit lamps, and the yard window's icon was out of date. A fix is in testing: the signal shows Stop, Hump slow or Hump normal as the yard works, and the window draws the same signal.",
+"type": "Bug",
+"status": "testing",
+"theme": "economy",
+"opened": "2026-12-19",
+"closed": null,
+"release": "after"
+},
+{
+"id": 354,
+"title": "Yard trains came back with the locomotive at the rear",
+"mods": [],
+"summary": "Trains on a yard line ending at a terminus came back pushing their wagons, locomotive last. A fix is in testing: where the terminus has a crossover the locomotive runs round, and the yard's layout check names termini where it can't.",
+"type": "Bug",
+"status": "testing",
+"theme": "economy",
+"opened": "2026-12-19",
+"closed": null,
+"release": "after"
+},
+{
 "id": 355,
 "title": "Hump yards players can build on their own maps",
 "mods": [
@@ -2720,6 +2798,18 @@
 "type": "Feature",
 "status": "planned",
 "theme": "shunting",
+"opened": "2026-12-19",
+"closed": null,
+"release": "after"
+},
+{
+"id": 356,
+"title": "Yards: cripple roads and wagon repair sheds",
+"mods": [],
+"summary": "Mark a sorting road for cripples: worn wagons are sorted onto it, mended in a wagon repair shed and sent back over the hump. Built and in testing.",
+"type": "Feature",
+"status": "testing",
+"theme": "economy",
 "opened": "2026-12-19",
 "closed": null,
 "release": "after"
@@ -3113,7 +3203,7 @@
 "mods": [],
 "summary": "When placing signals from the British signals tab, the signals you have already built are not shown, unlike with the game's own signals. This request is to show them there too. New idea, not looked at yet.",
 "type": "Feature",
-"status": "planned",
+"status": "testing",
 "theme": "economy",
 "opened": "2026-12-22",
 "closed": null,
@@ -3149,7 +3239,7 @@
 "mods": [],
 "summary": "On the left-hand traffic half-barrier level crossing, the barrier arms come down across the pavement instead of the road. Reported by a player and not looked at yet.",
 "type": "Bug",
-"status": "known",
+"status": "testing",
 "theme": "economy",
 "opened": "2026-12-22",
 "closed": null,
