@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T01:49Z",
+"updated": "2026-12-22T02:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -1547,7 +1547,7 @@
 ],
 "summary": "Modern trains should cost less to run than they do in the base game. To be built once the late-game balance has been measured.",
 "type": "Feature",
-"status": "planned",
+"status": "considering",
 "theme": "economy",
 "opened": "2026-12-11",
 "closed": null,
@@ -3106,6 +3106,54 @@
 "opened": "2026-12-20",
 "closed": null,
 "release": "next"
+},
+{
+"id": 475,
+"title": "British signals: show existing signals while placing",
+"mods": [],
+"summary": "When placing signals from the British signals tab, the signals you have already built are not shown, unlike with the game's own signals. This request is to show them there too. New idea, not looked at yet.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 476,
+"title": "Booking hall entrance and tram tracks for embankment stations",
+"mods": [],
+"summary": "A request to let elevated island platforms take passengers without a separate booking hall, by adding a booking hall or other entrance to the underbridge, and to allow tram tracks on the underbridge road. New idea, not looked at yet.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 477,
+"title": "Goods sidings, and sidings where empty trains stay put",
+"mods": [],
+"summary": "A request for a siding where goods can be loaded and unloaded, plus a second version where empty stock trains stay on the map while they wait. New idea, not looked at yet.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 478,
+"title": "Half-barrier crossing arms close over the pavement",
+"mods": [],
+"summary": "On the left-hand traffic half-barrier level crossing, the barrier arms come down across the pavement instead of the road. Reported by a player and not looked at yet.",
+"type": "Bug",
+"status": "known",
+"theme": "economy",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
 }
 ],
 "themes": [
