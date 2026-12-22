@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T16:49Z",
+"updated": "2026-12-22T17:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -3263,7 +3263,7 @@
 ],
 "summary": "The container yard is being rebuilt from the ground up, with better models and layout.",
 "type": "Feature",
-"status": "testing",
+"status": "progress",
 "theme": "economy",
 "opened": "2026-12-22",
 "closed": null,
@@ -3694,7 +3694,7 @@
 ],
 "summary": "The multiple-unit shed will have a Length choice, so longer trains fit inside. Sheds already built stay as they are.",
 "type": "Feature",
-"status": "testing",
+"status": "progress",
 "theme": "lineside",
 "opened": "2026-12-22",
 "closed": null,
@@ -3768,7 +3768,7 @@
 ],
 "summary": "A granary goods station for loading grain and other goods, and disused versions of industry buildings to go beside your closed lines: first a coal staith, lime kilns, a colliery headframe and floor maltings.",
 "type": "Feature",
-"status": "testing",
+"status": "progress",
 "theme": "stations",
 "opened": "2026-12-22",
 "closed": null,
@@ -3870,6 +3870,62 @@
 "type": "Feature",
 "status": "progress",
 "theme": "lineside",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 528,
+"title": "Buildings on raised stations no longer lift the ground around them",
+"mods": [
+"British Stations Expanded"
+],
+"summary": "Station buildings made for raised stations stood about a metre and a half too high, so the ground was pulled up around them. New versions fit stations raised by 4 to 12 metres.",
+"type": "Bug",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 529,
+"title": "Rail operating centre has a proper menu picture",
+"mods": [
+"British Economy"
+],
+"summary": "The rail operating centre's picture in the build menu was plain grey.",
+"type": "Bug",
+"status": "progress",
+"theme": "economy",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 530,
+"title": "Forklift stands inside the rail goods shed",
+"mods": [
+"British Industries"
+],
+"summary": "The forklift at the modern rail goods shed was parked out at the platform edge.",
+"type": "Bug",
+"status": "progress",
+"theme": "world",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 531,
+"title": "Flickering surfaces on a station house bay window fixed",
+"mods": [
+"British Railway Stations"
+],
+"summary": "Some surfaces on the bay window of the red brick station house flickered.",
+"type": "Bug",
+"status": "progress",
+"theme": "stations",
 "opened": "2026-12-22",
 "closed": null,
 "release": null
