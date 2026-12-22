@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T18:50Z",
+"updated": "2026-12-22T19:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -3263,7 +3263,7 @@
 ],
 "summary": "The container yard is being rebuilt from the ground up, with better models and layout.",
 "type": "Feature",
-"status": "progress",
+"status": "testing",
 "theme": "economy",
 "opened": "2026-12-22",
 "closed": null,
@@ -3938,7 +3938,7 @@
 ],
 "summary": "The switch tampers come in Network Rail yellow and in Colas Rail colours, and their two halves are drawn to the same scale in the menu.",
 "type": "Feature",
-"status": "progress",
+"status": "testing",
 "theme": "lineside",
 "opened": "2026-12-22",
 "closed": null,
@@ -3958,6 +3958,34 @@
 "type": "Feature",
 "status": "progress",
 "theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 534,
+"title": "Station roofs: stray lines through the slates fixed",
+"mods": [
+"British Railway Stations"
+],
+"summary": "Thin lines of the walls and beams showed through some station roofs.",
+"type": "Bug",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 535,
+"title": "Modern goods shed has lights at night",
+"mods": [
+"British Industries"
+],
+"summary": "The modern goods shed had no working lights after dark.",
+"type": "Bug",
+"status": "progress",
+"theme": "world",
 "opened": "2026-12-22",
 "closed": null,
 "release": null
