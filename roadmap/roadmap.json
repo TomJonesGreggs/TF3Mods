@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T16:50Z",
+"updated": "2026-12-23T17:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -1533,7 +1533,7 @@
 ],
 "summary": "A fares policy for the late game: each January choose to follow costs, hold fares or go above costs.",
 "type": "Feature",
-"status": "considering",
+"status": "progress",
 "theme": "economy",
 "opened": "2026-12-11",
 "closed": null,
@@ -2471,7 +2471,7 @@
 ],
 "summary": "What towns ask for will follow British history by era, building on the household coal (switching to heating oil from the late 1950s) and mail already in British Economy, and tie into one supplies loop: keep your towns supplied by rail and they reward you. Being scoped now.",
 "type": "Feature",
-"status": "considering",
+"status": "progress",
 "theme": "economy",
 "opened": "2026-12-18",
 "closed": null,
@@ -4231,7 +4231,7 @@
 ],
 "summary": "Track and platform modules that leave the main platforms at an angle, so a goods yard or bay can sit off to one side, as at many real stations.",
 "type": "Feature",
-"status": "planned",
+"status": "progress",
 "theme": "stations",
 "opened": "2026-12-23",
 "closed": null,
@@ -4308,6 +4308,20 @@
 "type": "Feature",
 "status": "progress",
 "theme": "signalling",
+"opened": "2026-12-23",
+"closed": null,
+"release": null
+},
+{
+"id": 561,
+"title": "Game crashes when placing Subway Steps",
+"mods": [
+"British Railway Stations"
+],
+"summary": "Player report: the game crashes when Subway Steps are placed in a station. Being looked at.",
+"type": "Bug",
+"status": "progress",
+"theme": "stations",
 "opened": "2026-12-23",
 "closed": null,
 "release": null
