@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T18:49Z",
+"updated": "2026-12-23T19:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4322,6 +4322,20 @@
 "type": "Bug",
 "status": "progress",
 "theme": "stations",
+"opened": "2026-12-23",
+"closed": null,
+"release": null
+},
+{
+"id": 565,
+"title": "Angry passengers at overcrowded stations",
+"mods": [
+"British Economy"
+],
+"summary": "An idea for the economy: when a station is too crowded, its passengers get angry, so busy stations need enough room and enough trains.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
 "opened": "2026-12-23",
 "closed": null,
 "release": null
