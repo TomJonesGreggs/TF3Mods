@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T12:50Z",
+"updated": "2026-12-23T13:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -201,11 +201,11 @@
 ],
 "summary": "The Class 325 carries mail when British Economy is running, and ordinary goods without it.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "economy",
 "opened": "2026-12-02",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 16,
@@ -385,10 +385,10 @@
 ],
 "summary": "Water columns, water towers, fuelling points and cleaning platforms at your stations will keep trains going for longer between full depot services. You will choose how often trains go to the depot in the Railway Office.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-02",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -1104,10 +1104,10 @@
 ],
 "summary": "Trains take another road when theirs is blocked, and faster trains overtake slower ones where a loop or spare platform lets them. In closed beta as Dynamic Train Pathfinding.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "signalling",
 "opened": "2026-12-06",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -1392,11 +1392,11 @@
 ],
 "summary": "British Signals set to Controlled or Automatic stayed at clear even when the line ahead was occupied, with Dynamic Train Pathfinding running. A fix is in testing.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "signalling",
 "opened": "2026-12-11",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 133,
@@ -1589,11 +1589,11 @@
 ],
 "summary": "Pressing Esc now cancels placing a signal.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "signalling",
 "opened": "2026-12-13",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 149,
@@ -1872,10 +1872,10 @@
 ],
 "summary": "Give each line a train type (express, regional, freight and so on) so the dispatcher knows what has priority, without needing headcodes. Lines with no type set get a sensible guess from their trains.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "signalling",
 "opened": "2026-12-18",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -2679,11 +2679,11 @@
 ],
 "summary": "When a slow and a fast train stand at the same station on different platforms, the slow one can be sent off first and the fast one ends up stuck behind it. Dynamic Train Pathfinding should let the faster train go first.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "signalling",
 "opened": "2026-12-19",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 343,
@@ -2715,11 +2715,11 @@
 "mods": [],
 "summary": "When Dynamic Train Pathfinding applies a speed limit (for example a restriction or a lower-speed route), the train's speed drops instantly instead of braking smoothly. We're looking at it.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "economy",
 "opened": "2026-12-19",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 347,
@@ -2727,11 +2727,11 @@
 "mods": [],
 "summary": "Trains that had been slowed for a yellow signal when the game was saved could keep that lower speed for good after loading, and switching the easing setting on then slowed them further. A fix that puts them back to normal speed on load is in testing.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "economy",
 "opened": "2026-12-19",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 348,
@@ -2901,11 +2901,11 @@
 ],
 "summary": "Fixed, being tested: running-in boards now stand a little further along the platform, clear of the platform number signs and trainshed roof columns.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-19",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 374,
@@ -2917,11 +2917,11 @@
 ],
 "summary": "Fixed, in testing: the stones spell the station's name (or, away from any station, the nearest town's) when you place them, on a larger free-placed bank and a smaller one on the platform. The grass bank now sits in a low stone planter kerb. The name is laid once and does not change: after renaming a station, remove the stones and place them again.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-19",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 376,
@@ -2933,11 +2933,11 @@
 ],
 "summary": "When a plain platform piece was laid across the end of a bay road as the concourse, no fence was put across the track end. Any platform piece standing across a track end now gets the terminus fence, in British Railway Stations, British Economy and now Curved Platforms too. In testing.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-19",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 377,
@@ -2948,11 +2948,11 @@
 ],
 "summary": "Footbridges were deleted when a gap, grass strip or other module without track lay between their two platforms. The fix lets a footbridge span any station slot between them as long as it lands on a platform at each end, in all the British station packs. In testing.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-19",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 378,
@@ -2991,10 +2991,10 @@
 ],
 "summary": "The straight signal posts have a version with a mesh safe-working platform for electrified lines, but the cranked platform-end post did not. This adds it for both the BR filament and modern LED signals, 2, 3 and 4 aspects, with or without a junction indicator, without changing existing signals. In testing.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "signalling",
 "opened": "2026-12-19",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3005,11 +3005,11 @@
 ],
 "summary": "On a cantilever the signal stopped short of the line it controls. Without overhead wires the head now hangs over the near rail. Under wires it now hangs over its own line too, lifted above the wires and a train's pantograph, with its safety cage clear of them. A cantilever's settings window now also checks that its upright stands in the cess, not between two tracks, and offers the side and span th",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "signalling",
 "opened": "2026-12-19",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 382,
@@ -3020,11 +3020,11 @@
 ],
 "summary": "The Traction Maintenance Depot board on the shed's offices was stretched. Fixed, being tested for the next update.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-19",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 383,
@@ -3035,11 +3035,11 @@
 ],
 "summary": "The multiple-unit shed's Depot choice did nothing. Fixed, being tested for the next update; a shed built before needs moving or rebuilding.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-19",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 384,
@@ -3049,11 +3049,11 @@
 ],
 "summary": "Signal posts now stand on their own concrete base at ground level. The cable pit beside the post had been sinking into the ground and showing as a dark patch. It now sits a little proud of the trackside, clear of the post's base, for every signal style. In testing.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "signalling",
 "opened": "2026-12-19",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 385,
@@ -3064,11 +3064,11 @@
 ],
 "summary": "The BRITISH RAIL and PARCELS lettering on the platform parcels tug was stretched. Fixed, being tested for the next update.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-19",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 386,
@@ -3092,11 +3092,11 @@
 ],
 "summary": "North Eastern platform pieces that can load goods as well as passengers, for small stations where one platform did everything.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-20",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 398,
@@ -3293,10 +3293,10 @@
 ],
 "summary": "The overgrown and boarded-up buildings and platforms can be added to a modular station from a build menu of their own.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3309,10 +3309,10 @@
 ],
 "summary": "Each specialised goods station loads the cargo it was built for more quickly, and comes with longer platform choices.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3323,10 +3323,10 @@
 ],
 "summary": "The container yard is being rebuilt from the ground up, with better models and layout.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "economy",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3337,10 +3337,10 @@
 ],
 "summary": "A halt, a small country station and a medium one, ready to place in one go.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3351,11 +3351,11 @@
 ],
 "summary": "A new pack of engineers' trains: track tampers, a steam breakdown crane and a modern telescopic crane, ballast hoppers, track carriers, tool and mess vans, a crane support coach, a track recording coach and an inspection saloon.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-22",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 463,
@@ -3393,10 +3393,10 @@
 ],
 "summary": "The grand head building and its side buildings are getting a full quality pass.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3409,10 +3409,10 @@
 ],
 "summary": "Our station buildings are gaining fixing points, so signs from the British Station Signage mod can be placed on them.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3476,10 +3476,10 @@
 ],
 "summary": "Water columns and tanks for steam-age stations and engine sheds.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3506,10 +3506,10 @@
 ],
 "summary": "A little overall roof in timber for a country terminus with one platform.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3536,10 +3536,10 @@
 ],
 "summary": "A small stone cottage station in the style of the old Border Counties line.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3551,10 +3551,10 @@
 ],
 "summary": "Signal boxes that stand on the station platform: a low stone box, a bracketed brick box, and an island box that passengers walk beneath.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3566,10 +3566,10 @@
 ],
 "summary": "Old coaches parked in a siding as holiday homes, one to four in a row, in green or maroon with cream.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3581,10 +3581,10 @@
 ],
 "summary": "A station house two storeys high on the platform side and three on the road side, for lines on an embankment.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3596,10 +3596,10 @@
 ],
 "summary": "A country station with its own little trainshed over the platforms.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3611,10 +3611,10 @@
 ],
 "summary": "A tall railway granary in stone or brick, or a small brick warehouse, to stand beside a goods siding.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3626,10 +3626,10 @@
 ],
 "summary": "Everything for a light railway terminus: a small office hut, a timber-fronted platform, a water tank and a round-roofed goods shed.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3641,10 +3641,10 @@
 ],
 "summary": "An unusual country station whose roof is a water tank for the engines.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3656,10 +3656,10 @@
 ],
 "summary": "The handsome stone stations of the Newcastle and Berwick line.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3671,10 +3671,10 @@
 ],
 "summary": "A Highland terminus for a spa town, with its glazed platform canopy.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3686,10 +3686,10 @@
 ],
 "summary": "A complete country station built in timber.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3716,10 +3716,10 @@
 ],
 "summary": "A choice that turns a country station into a goods-only one, with the passenger side shut up.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3731,10 +3731,10 @@
 ],
 "summary": "A booking hall at street level above a deep cutting, with the platforms down below.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3759,10 +3759,10 @@
 ],
 "summary": "The multiple-unit shed will have a Length choice, so longer trains fit inside. Sheds already built stay as they are.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3773,10 +3773,10 @@
 ],
 "summary": "A wider choice of engine sheds, carriage sheds and modern train depots for the Railway Works and Depots pack, from small country sheds to today's maintenance buildings.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3788,10 +3788,10 @@
 ],
 "summary": "A small open shelter under a wide low roof, for the middle of a double-width platform.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3833,10 +3833,10 @@
 ],
 "summary": "A granary goods station for loading grain and other goods, and disused versions of industry buildings to go beside your closed lines: first a coal staith, lime kilns, a colliery headframe and floor maltings.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3847,10 +3847,10 @@
 ],
 "summary": "The 1960 diesel depot gains an overhead wires choice, with taller doors for electric trains.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3875,11 +3875,11 @@
 ],
 "summary": "A new pack of country stations and railway buildings from lines that have long since closed, modelled on places in the North East, the Borders and Scotland.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 519,
@@ -3919,11 +3919,11 @@
 ],
 "summary": "More engineers' vehicles for the early and middle years, so there is always something to inspect, maintain and repair the track with: planned are a Victorian inspection saloon, ballast wagons, a hand crane and a 1960s tamper.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-22",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 522,
@@ -3947,10 +3947,10 @@
 ],
 "summary": "Station buildings made for raised stations stood about a metre and a half too high, so the ground was pulled up around them. New versions fit stations raised by 4 to 12 metres.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3961,10 +3961,10 @@
 ],
 "summary": "The rail operating centre's picture in the build menu was plain grey.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "economy",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3975,10 +3975,10 @@
 ],
 "summary": "The forklift at the modern rail goods shed was parked out at the platform edge.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "world",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -3989,10 +3989,10 @@
 ],
 "summary": "Some surfaces on the bay window of the red brick station house flickered.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -4003,11 +4003,11 @@
 ],
 "summary": "The switch tampers come in Network Rail yellow and in Colas Rail colours, and their two halves are drawn to the same scale in the menu.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-22",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 533,
@@ -4021,10 +4021,10 @@
 ],
 "summary": "The sign over a station building's main door will show the operating company's logo and the station's own name, with a fixing point for signs from British Station Signage.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -4035,10 +4035,10 @@
 ],
 "summary": "Thin lines of the walls and beams showed through some station roofs.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -4049,10 +4049,10 @@
 ],
 "summary": "The modern goods shed had no working lights after dark.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "world",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -4075,11 +4075,11 @@
 ],
 "summary": "The village train shed, the Highland island building and parts of the Berwick rooms did not show in the game.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 540,
@@ -4131,11 +4131,26 @@
 ],
 "summary": "Still versions of the cranes, tampers, wagons and coaches of the departmental pack that snap on to a track, to dress a siding or an engineers' yard.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-22",
+"closed": "2026-12-23",
+"release": null
+},
+{
+"id": 545,
+"title": "Double platform ends that curve in",
+"mods": [
+"British Economy",
+"British Railway Stations"
+],
+"summary": "New end pieces for double-width platforms: one edge stays straight while the other curves in, so a loop line runs back towards the main line along the platform. Being planned.",
+"type": "Feature",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-23",
 "closed": null,
-"release": "next"
+"release": null
 }
 ],
 "themes": [
