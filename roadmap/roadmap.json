@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T23:50Z",
+"updated": "2026-12-23T00:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -3636,7 +3636,7 @@
 ],
 "summary": "A small wagon turntable for goods yards, with the horse that moved the wagons.",
 "type": "Feature",
-"status": "progress",
+"status": "testing",
 "theme": "stations",
 "opened": "2026-12-22",
 "closed": null,
@@ -3868,7 +3868,7 @@
 ],
 "summary": "The autumn leaf-fall train for British Departmental Stock: flat wagons with water tanks and rail treatment equipment, sold as a ready-made pair, to run between two locomotives.",
 "type": "Feature",
-"status": "progress",
+"status": "testing",
 "theme": "lineside",
 "opened": "2026-12-22",
 "closed": null,
