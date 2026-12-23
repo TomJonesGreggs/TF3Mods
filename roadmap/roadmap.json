@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T19:49Z",
+"updated": "2026-12-23T20:00Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -3162,9 +3162,9 @@
 "British Industries",
 "British Railway Stations"
 ],
-"summary": "Player suggestion: let specialist stations, such as the wagon tippler, have several platforms as well as being extendable, so they can handle longer trains. A length choice for these stations is built and in testing; several platforms side by side are not built yet.",
+"summary": "Player suggestion: let specialist stations, such as the wagon tippler, have several platforms as well as being extendable, so they can handle longer trains. Longer versions, and a wagon tippler with two tracks side by side, are built and waiting to be tested in the game.",
 "type": "Feature",
-"status": "planned",
+"status": "progress",
 "theme": "stations",
 "opened": "2026-12-20",
 "closed": null,
