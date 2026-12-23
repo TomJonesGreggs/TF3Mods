@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T20:49Z",
+"updated": "2026-12-23T21:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -1646,7 +1646,7 @@
 "mods": [],
 "summary": "A request for French translations of all the mods, or guidance on how players can add a translation themselves.",
 "type": "Feature",
-"status": "planned",
+"status": "progress",
 "theme": "economy",
 "opened": "2026-12-13",
 "closed": null,
@@ -1660,10 +1660,10 @@
 ],
 "summary": "Plain versions of the modern platforms, with no furniture on them.",
 "type": "Feature",
-"status": "planned",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-13",
-"closed": null,
+"closed": "2026-12-23",
 "release": null
 },
 {
@@ -1698,11 +1698,13 @@
 "id": 158,
 "title": "Taller embankment stations",
 "mods": [
-"British Stations Expanded"
+"British Railway Stations",
+"British Stations Expanded",
+"Modern British Stations"
 ],
-"summary": "A wider range of heights for embankment stations, such as 10 m or 12 m.",
+"summary": "Walls and station entrances for embankments and cuttings of 10 m and 12 m, now also a choice on the ready-made stations. Built, being tested.",
 "type": "Feature",
-"status": "planned",
+"status": "progress",
 "theme": "stations",
 "opened": "2026-12-13",
 "closed": null,
@@ -2227,7 +2229,7 @@
 ],
 "summary": "An early idea for coastal resort towns in British Economy. Not designed yet.",
 "type": "Feature",
-"status": "planned",
+"status": "progress",
 "theme": "economy",
 "opened": "2026-12-18",
 "closed": null,
@@ -2256,7 +2258,7 @@
 ],
 "summary": "Placed AWS and TPWS equipment would count towards the safety programmes in British Economy (AWS from 1958, TPWS from 2003). How it counts, and what happens to lines without it, is still being decided.",
 "type": "Feature",
-"status": "considering",
+"status": "testing",
 "theme": "lineside",
 "opened": "2026-12-18",
 "closed": null,
@@ -2271,7 +2273,7 @@
 ],
 "summary": "Under consideration: GSM-R radio and platelayers' huts that give maintenance benefits in British Economy. Not decided yet.",
 "type": "Feature",
-"status": "considering",
+"status": "testing",
 "theme": "lineside",
 "opened": "2026-12-18",
 "closed": null,
@@ -2421,14 +2423,14 @@
 },
 {
 "id": 311,
-"title": "Gentle 1000 m curved platform pieces retired from new builds",
+"title": "More platform styles for different eras",
 "mods": [
 "British Railway Stations",
 "Curved Platforms"
 ],
-"summary": "The 1000 m curved platform pieces are leaving the build menus: they can't be placed in new stations, and the ready-made station's Curve radius offers 500 m and 300 m. Stations that already use them keep working as before. Ready for testing.",
+"summary": "More platform styles to match different years. Planned; not started yet.",
 "type": "Feature",
-"status": "testing",
+"status": "planned",
 "theme": "stations",
 "opened": "2026-12-18",
 "closed": null,
@@ -3193,7 +3195,7 @@
 ],
 "summary": "Players found The Coaching Inn slowing big games. A fix is in testing: a new Era updates setting (Off by default) decides whether inns change with the years; with it Off, each inn keeps the look it was built with and the inn's script does nothing. With it On, inns change only at the turn of a year, a few a day. Station Name in Stones no longer checks anything daily: it spells the name once, when p",
 "type": "Feature",
-"status": "progress",
+"status": "testing",
 "theme": "stations",
 "opened": "2026-12-20",
 "closed": null,
@@ -3447,14 +3449,14 @@
 },
 {
 "id": 476,
-"title": "Booking hall entrance and tram tracks for embankment stations",
+"title": "Underbridge entrances bring passengers without a booking hall, and tram tracks on bridge roads",
 "mods": [
 "British Railway Stations",
 "British Stations Expanded"
 ],
-"summary": "A request to let elevated island platforms take passengers without a separate booking hall, by adding a booking hall or other entrance to the underbridge, and to allow tram tracks on the underbridge road. New idea, not looked at yet.",
+"summary": "Island platforms reached only by Underbridge Steps got no passengers unless the station also had a booking hall. That was a bug: the steps, and the other ways in from the street, now bring passengers on their own. The road through an Underbridge or over a Road Overbridge can also have tram tracks. Built, being tested.",
 "type": "Feature",
-"status": "planned",
+"status": "progress",
 "theme": "stations",
 "opened": "2026-12-22",
 "closed": null,
@@ -4369,6 +4371,20 @@
 "type": "Feature",
 "status": "planned",
 "theme": "world",
+"opened": "2026-12-23",
+"closed": null,
+"release": null
+},
+{
+"id": 568,
+"title": "Railway Supplies Depot looks the same in both sizes",
+"mods": [
+"British Economy"
+],
+"summary": "Choosing Small or Large for the Railway Supplies Depot changes what it stores and costs, but the building and its siding look the same. A fix is planned.",
+"type": "Bug",
+"status": "known",
+"theme": "economy",
 "opened": "2026-12-23",
 "closed": null,
 "release": null
