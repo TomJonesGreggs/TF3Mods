@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T20:00Z",
+"updated": "2026-12-23T20:01Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4336,6 +4336,20 @@
 "type": "Feature",
 "status": "planned",
 "theme": "economy",
+"opened": "2026-12-23",
+"closed": null,
+"release": null
+},
+{
+"id": 566,
+"title": "Nuclear industry: fuel and waste by rail",
+"mods": [
+"British Industries"
+],
+"summary": "An idea for British Industries: a nuclear industry for later years, with fuel to deliver to power stations and used fuel and waste to take away by rail. At an early stage.",
+"type": "Feature",
+"status": "planned",
+"theme": "world",
 "opened": "2026-12-23",
 "closed": null,
 "release": null
