@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T20:01Z",
+"updated": "2026-12-23T20:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -1606,11 +1606,11 @@
 ],
 "summary": "A station's company paint will repaint the whole station, so one piece sets the livery instead of choosing hundreds of variants.",
 "type": "Feature",
-"status": "planned",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-13",
-"closed": null,
-"release": "next"
+"closed": "2026-12-23",
+"release": null
 },
 {
 "id": 152,
@@ -2054,9 +2054,9 @@
 "mods": [
 "British Economy"
 ],
-"summary": "Cargo models for milk, meat, furniture and machines that suit each era, replacing the standard ones where needed.",
+"summary": "Loads of milk, meat, furniture and machines that suit the years before 1950, with milk loads for later years too. They are in British Economy and are being checked in the game.",
 "type": "Feature",
-"status": "planned",
+"status": "testing",
 "theme": "economy",
 "opened": "2026-12-18",
 "closed": null,
@@ -2486,7 +2486,7 @@
 ],
 "summary": "The port pieces are being reworked so they're easier to use: warehouses that place cleanly on the quay, and coal staiths that line up with each other and the quay without fiddly adjustment.",
 "type": "Feature",
-"status": "planned",
+"status": "progress",
 "theme": "world",
 "opened": "2026-12-18",
 "closed": null,
@@ -3413,6 +3413,24 @@
 "theme": "stations",
 "opened": "2026-12-22",
 "closed": "2026-12-23",
+"release": null
+},
+{
+"id": 471,
+"title": "Passengers can't cross under the tracks from Subway Steps",
+"mods": [
+"British Economy",
+"British Ports",
+"British Railway Stations",
+"British Stations Expanded",
+"Curved Platforms"
+],
+"summary": "In British stations, passengers could walk down Subway Steps but not get through to the next platform. A footbridge was never affected. Fixed, being tested for the next update; a station takes it up when you next change it.",
+"type": "Bug",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
 "release": null
 },
 {
@@ -4344,6 +4362,7 @@
 "id": 566,
 "title": "Nuclear industry: fuel and waste by rail",
 "mods": [
+"British Economy",
 "British Industries"
 ],
 "summary": "An idea for British Industries: a nuclear industry for later years, with fuel to deliver to power stations and used fuel and waste to take away by rail. At an early stage.",
