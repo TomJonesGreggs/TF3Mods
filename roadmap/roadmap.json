@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T13:49Z",
+"updated": "2026-12-23T14:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4146,6 +4146,77 @@
 ],
 "summary": "New end pieces for double-width platforms: one edge stays straight while the other curves in, so a loop line runs back towards the main line along the platform. Being planned.",
 "type": "Feature",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-23",
+"closed": null,
+"release": null
+},
+{
+"id": 546,
+"title": "Modern goods on Modern platforms",
+"mods": [
+"British Stations Expanded",
+"Curved Platforms"
+],
+"summary": "Modern goods and combined platforms no longer show old wooden crates and barrows. They get wrapped pallets and steel roll cages instead.",
+"type": "Bug",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-23",
+"closed": null,
+"release": null
+},
+{
+"id": 547,
+"title": "Better departure screens on Modern platforms",
+"mods": [
+"British Stations Expanded"
+],
+"summary": "The platform departure screens cut off their text. They are being redrawn as proper LED dot displays that light up and change page.",
+"type": "Feature",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-23",
+"closed": null,
+"release": null
+},
+{
+"id": 548,
+"title": "Bridge Road choices now change the road",
+"mods": [
+"British Stations Expanded"
+],
+"summary": "The country road, one-way street and four-lane road had no effect on a Road Overbridge or Underbridge. The country road and one-way street now work on both, and the four-lane road on a Road Overbridge.",
+"type": "Bug",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-23",
+"closed": null,
+"release": null
+},
+{
+"id": 549,
+"title": "Station signs on the Booking Office over a bridge",
+"mods": [
+"British Railway Stations"
+],
+"summary": "The Booking Office on a Road Overbridge had no place for lit station name lettering, flags or end-wall signs, and on the larger offices the one place it had was hidden behind the awning. All of them now have places.",
+"type": "Bug",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-23",
+"closed": null,
+"release": null
+},
+{
+"id": 552,
+"title": "Help points no longer have missing sides",
+"mods": [
+"Modern British Stations"
+],
+"summary": "The help points on Modern platforms could be seen through: the pillar had its sides turned inwards. They are solid now, in every operator's colours.",
+"type": "Bug",
 "status": "testing",
 "theme": "stations",
 "opened": "2026-12-23",
