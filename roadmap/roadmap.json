@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T21:49Z",
+"updated": "2026-12-24T22:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -1476,7 +1476,7 @@
 ],
 "summary": "More depot pieces: a big steam shed, diesel refuelling, overhead wire ends, more loco shed variants, inspection pits.",
 "type": "Feature",
-"status": "planned",
+"status": "testing",
 "theme": "lineside",
 "opened": "2026-12-12",
 "closed": null,
@@ -4791,6 +4791,20 @@
 ],
 "summary": "With British Stations on and Modern British Stations off, the game's own stations could stop working in the build menu until the game was restarted. A cure is built and comes with the next update. Until then, start the game again, or turn Modern British Stations on.",
 "type": "Bug",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-24",
+"closed": null,
+"release": null
+},
+{
+"id": 622,
+"title": "Small goods yards for country stations",
+"mods": [
+"British Railway Stations"
+],
+"summary": "Track layouts for a country station's goods yard, with a through goods shed, coal and lime drops, a cattle dock and a yard that looks like one, all to be built from the station pieces. In the works.",
+"type": "Feature",
 "status": "progress",
 "theme": "stations",
 "opened": "2026-12-24",
