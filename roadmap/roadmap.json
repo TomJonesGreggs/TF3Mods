@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T08:50Z",
+"updated": "2026-12-24T09:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4664,7 +4664,7 @@
 ],
 "summary": "Some quay pieces only line up one way round, so tracks can miss each other when a port is put together. We're looking at pieces that turn to fit, and a junction for either hand.",
 "type": "Bug",
-"status": "known",
+"status": "progress",
 "theme": "world",
 "opened": "2026-12-24",
 "closed": null,
