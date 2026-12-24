@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T04:50Z",
+"updated": "2026-12-24T05:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -1533,7 +1533,7 @@
 ],
 "summary": "A fares policy for the late game: each January choose to follow costs, hold fares or go above costs.",
 "type": "Feature",
-"status": "progress",
+"status": "ready",
 "theme": "economy",
 "opened": "2026-12-11",
 "closed": null,
@@ -3264,7 +3264,7 @@
 "mods": [],
 "summary": "Clicking the Railway Company Head Office showed a \"Could not read audio buffer\" error because its selection sound could not be found; the Motorail terminal and the town stop had the same fault. Fixed and waiting for an in-game check.",
 "type": "Bug",
-"status": "testing",
+"status": "ready",
 "theme": "economy",
 "opened": "2026-12-20",
 "closed": null,
@@ -3910,7 +3910,7 @@
 ],
 "summary": "Trains ease off when a signal shows yellow, as a real driver would. This is on by default and can be switched off at any time, on the Settings tab of the Dynamic Train Pathfinding window. Next, the same switch comes to British Signals' own signal settings window.",
 "type": "Feature",
-"status": "testing",
+"status": "ready",
 "theme": "signalling",
 "opened": "2026-12-22",
 "closed": null,
