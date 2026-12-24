@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T03:50Z",
+"updated": "2026-12-24T04:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -2824,7 +2824,7 @@
 ],
 "summary": "A Check yard button on the Yard Master's Yard tab checks a hump yard against ten layout rules, such as every reception road being reachable from the main line, sorting roads long enough for outgoing trains and signals into the reception and departure roads. Each rule shows a tick or a cross in plain words, with a Show button that moves the camera to it. In testing.",
 "type": "Feature",
-"status": "testing",
+"status": "ready",
 "theme": "shunting",
 "opened": "2026-12-19",
 "closed": null,
@@ -2860,7 +2860,7 @@
 "mods": [],
 "summary": "The Yard Master window said departure and reception pieces were missing even while the yard station's own roads were in use. Fixed, in testing.",
 "type": "Bug",
-"status": "testing",
+"status": "ready",
 "theme": "economy",
 "opened": "2026-12-19",
 "closed": null,
@@ -3441,7 +3441,7 @@
 "mods": [],
 "summary": "When placing signals from the British signals tab, the signals you have already built are not shown, unlike with the game's own signals. This request is to show them there too. New idea, not looked at yet.",
 "type": "Feature",
-"status": "testing",
+"status": "ready",
 "theme": "economy",
 "opened": "2026-12-22",
 "closed": null,
@@ -4081,7 +4081,7 @@
 "mods": [],
 "summary": "The two toolbar buttons were plain words; they are now icons like the others.",
 "type": "Bug",
-"status": "testing",
+"status": "ready",
 "theme": "economy",
 "opened": "2026-12-22",
 "closed": null,
@@ -4581,7 +4581,7 @@
 "mods": [],
 "summary": "When you edit a station, the Tracks tab shows a long row of internal track pieces, some with the wrong picture. They will be hidden.",
 "type": "Bug",
-"status": "progress",
+"status": "ready",
 "theme": "economy",
 "opened": "2026-12-24",
 "closed": null,
@@ -4595,7 +4595,7 @@
 ],
 "summary": "If you load an older railway without the packs British Economy now needs, a message will tell you which ones to switch on. Being tested.",
 "type": "Bug",
-"status": "testing",
+"status": "ready",
 "theme": "economy",
 "opened": "2026-12-24",
 "closed": null,
@@ -4625,6 +4625,20 @@
 "Modern British Stations"
 ],
 "summary": "The floors inside the modern station buildings will be a mid-grey, so an open doorway no longer looks like a blank white panel. Planned for after the coming release.",
+"type": "Bug",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-24",
+"closed": null,
+"release": null
+},
+{
+"id": 595,
+"title": "Glass station roof shines white in low sun",
+"mods": [
+"British Stations Expanded"
+],
+"summary": "The curved roof of the modern glass station shone bright white when the sun was low. It is getting a duller, seamed metal sheet.",
 "type": "Bug",
 "status": "progress",
 "theme": "stations",
