@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T10:50Z",
+"updated": "2026-12-24T11:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4707,6 +4707,20 @@
 ],
 "summary": "New station car parks built up from pieces, from a small yard to park and ride and multi-storey, based on real British stations.",
 "type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-24",
+"closed": null,
+"release": null
+},
+{
+"id": 600,
+"title": "Level crossing in a station: the pieces can be placed",
+"mods": [
+"British Stations Expanded"
+],
+"summary": "The Level Crossing Section and Crossing Gap pieces could not be used in most stations. Being looked into.",
+"type": "Bug",
 "status": "progress",
 "theme": "stations",
 "opened": "2026-12-24",
