@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T07:50Z",
+"updated": "2026-12-24T08:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -546,7 +546,7 @@
 ],
 "summary": "Underground, light rail and tram station pieces for the British stations series.",
 "type": "Feature",
-"status": "planned",
+"status": "progress",
 "theme": "stations",
 "opened": "2026-12-04",
 "closed": null,
@@ -1448,7 +1448,7 @@
 ],
 "summary": "Mark lines as heritage railways, with heritage assets and railtours in British Economy.",
 "type": "Feature",
-"status": "planned",
+"status": "ready",
 "theme": "economy",
 "opened": "2026-12-12",
 "closed": null,
@@ -4649,6 +4649,50 @@
 ],
 "summary": "The curved roof of the modern glass station shone bright white when the sun was low. It is getting a duller, seamed metal sheet.",
 "type": "Bug",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-24",
+"closed": null,
+"release": null
+},
+{
+"id": 596,
+"title": "British Ports: quay pieces that turn to meet each other's tracks",
+"mods": [
+"British Economy",
+"British Ports"
+],
+"summary": "Some quay pieces only line up one way round, so tracks can miss each other when a port is put together. We're looking at pieces that turn to fit, and a junction for either hand.",
+"type": "Bug",
+"status": "known",
+"theme": "world",
+"opened": "2026-12-24",
+"closed": null,
+"release": null
+},
+{
+"id": 597,
+"title": "Brick arches for embankment stations",
+"mods": [
+"British Railway Stations",
+"British Stations Expanded"
+],
+"summary": "Embankment stations will be able to stand on brick arches, open or with a booking hall and shops inside, with steps down to the street. You draw your own roads through the open arches.",
+"type": "Feature",
+"status": "planned",
+"theme": "stations",
+"opened": "2026-12-24",
+"closed": null,
+"release": null
+},
+{
+"id": 598,
+"title": "More modern station buildings",
+"mods": [
+"Modern British Stations"
+],
+"summary": "More kinds of modern station buildings, from small halts to large town stations, based on real British ones.",
+"type": "Feature",
 "status": "progress",
 "theme": "stations",
 "opened": "2026-12-24",
