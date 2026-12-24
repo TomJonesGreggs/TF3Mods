@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T17:49Z",
+"updated": "2026-12-24T18:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -328,7 +328,7 @@
 ],
 "summary": "Idea: a working power station that takes merry-go-round coal trains, with coal falling into the wagons. Waiting for a decision before it's built.",
 "type": "Feature",
-"status": "considering",
+"status": "planned",
 "theme": "world",
 "opened": "2026-12-02",
 "closed": null,
@@ -1547,7 +1547,7 @@
 ],
 "summary": "Modern trains should cost less to run than they do in the base game. To be built once the late-game balance has been measured.",
 "type": "Feature",
-"status": "considering",
+"status": "planned",
 "theme": "economy",
 "opened": "2026-12-11",
 "closed": null,
@@ -2142,7 +2142,7 @@
 ],
 "summary": "More rural station building variations, such as a stone station house with an office range and a gabled single-storey range.",
 "type": "Feature",
-"status": "considering",
+"status": "planned",
 "theme": "stations",
 "opened": "2026-12-18",
 "closed": null,
@@ -2315,7 +2315,7 @@
 ],
 "summary": "An option to slow or stop town growth, with Standard, 50%, 10% and Off presets, for all towns or one town at a time. In private testing; release not decided yet.",
 "type": "Feature",
-"status": "considering",
+"status": "progress",
 "theme": "world",
 "opened": "2026-12-18",
 "closed": null,
@@ -2371,10 +2371,10 @@
 ],
 "summary": "A planned mod for giving lines their own names. It overlaps with the headcodes in British Economy, and whether it goes ahead on its own is being reviewed.",
 "type": "Feature",
-"status": "considering",
+"status": "notplanned",
 "theme": "economy",
 "opened": "2026-12-18",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -2414,7 +2414,7 @@
 ],
 "summary": "A request for one platform piece with a choice of passengers, goods or both, in place of the separate goods-only pieces. Combined passenger and goods platforms are already in testing; the rest is under consideration.",
 "type": "Feature",
-"status": "considering",
+"status": "planned",
 "theme": "stations",
 "opened": "2026-12-18",
 "closed": null,
@@ -3132,9 +3132,9 @@
 "British Railway Stations",
 "British Stations Expanded"
 ],
-"summary": "Player suggestion: at embankment stations, let the station building sit under the platforms with the underpass, so tracks can run on the outside with island platforms. Today the building can only go at the edge or end of the station. Not yet looked at.",
+"summary": "At raised stations the booking hall can stand down on the street beside an outer track, so the tracks can run on the outside with island platforms between them. Built and tested; it comes with the next update.",
 "type": "Feature",
-"status": "planned",
+"status": "ready",
 "theme": "stations",
 "opened": "2026-12-20",
 "closed": null,
@@ -3206,7 +3206,7 @@
 "mods": [
 "British Railway Stations"
 ],
-"summary": "Eighteen more stations you can place in one go, from a country halt to a grand terminus, with a coal depot, a fish dock, a cutting station and a metro station. Each has its own picture in the menu. Being tested for the next update.",
+"summary": "Not going ahead: these new ready-made stations will not be released. The four that are out already (Rural Halt, Small and Medium Rural Station, Island Station) stay.",
 "type": "Feature",
 "status": "testing",
 "theme": "stations",
@@ -3541,6 +3541,20 @@
 "summary": "Station offices made for the middle of an island platform, with doors and room to walk past on both faces.",
 "type": "Feature",
 "status": "testing",
+"theme": "stations",
+"opened": "2026-12-22",
+"closed": null,
+"release": null
+},
+{
+"id": 490,
+"title": "Known issue: station Configure menu reloads after clearing the search box",
+"mods": [
+"British Railway Stations"
+],
+"summary": "If you search in a station's Configure menu, clear the box, close the menu and open it again, the interface reloads with an error. It also happens on the game's own stations, so it looks like a fault in the game's menu. Nothing in your save is lost.",
+"type": "Bug",
+"status": "known",
 "theme": "stations",
 "opened": "2026-12-22",
 "closed": null,
@@ -4564,7 +4578,7 @@
 ],
 "summary": "The road network couldn't be joined to the truck stop of the Rail Freight Terminal: every road collided. It was a bug. It is cured, and comes with the next update.",
 "type": "Bug",
-"status": "known",
+"status": "ready",
 "theme": "economy",
 "opened": "2026-12-24",
 "closed": null,
@@ -4664,7 +4678,7 @@
 ],
 "summary": "Some quay pieces only lined up one way round, so tracks could miss each other when a port was put together. The next update brings pieces that turn to fit, and junctions for either hand.",
 "type": "Bug",
-"status": "progress",
+"status": "ready",
 "theme": "world",
 "opened": "2026-12-24",
 "closed": null,
@@ -4763,10 +4777,10 @@
 ],
 "summary": "On maps with the subarctic economy the game could stop at the end of a month, or when a Railway Clearing House or a Country Merchant was placed. Out since 24 December: revision 252 of British Rail Economy and Realism puts both right. Your saves are fine: load the last one and play on. If it still happens to you, please tell us with the form.",
 "type": "Bug",
-"status": "known",
+"status": "fixed",
 "theme": "economy",
 "opened": "2026-12-24",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
