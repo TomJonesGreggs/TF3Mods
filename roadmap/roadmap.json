@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T16:50Z",
+"updated": "2026-12-24T17:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -1730,7 +1730,7 @@
 "mods": [
 "British Industries"
 ],
-"summary": "A new industry that turns waste, produced once a town's needs are met, into metal.",
+"summary": "A new industry that turns waste into metal. Agreed: scrap comes first, then waste. Planned for the update after the next one.",
 "type": "Feature",
 "status": "planned",
 "theme": "world",
@@ -4278,7 +4278,7 @@
 "mods": [
 "British Industries"
 ],
-"summary": "Player report: a depot placed on the end of the colliery screens' two tracks does not line up with them. Being looked at.",
+"summary": "Out since 24 December: \"Track ends\", a choice on colliery screens, sidings, loading loops and goods stations, so that their tracks meet those of a depot. Ones you have built keep their tracks. If yours still doesn't line up, please tell us with the form.",
 "type": "Bug",
 "status": "progress",
 "theme": "world",
@@ -4505,7 +4505,7 @@
 "British Economy",
 "British Ports"
 ],
-"summary": "The port's built-in warehouse can't be served from nearby stations or truck stops, only from the quayside tracks. It also can't be switched off or given a cargo filter, which can cut throughput. Reported by a player and waiting to be looked at.",
+"summary": "The port's built-in warehouse can't be served from nearby stations or truck stops, and it couldn't be switched off. A setting that stops ports from holding goods is built and planned for the next update.",
 "type": "Bug",
 "status": "known",
 "theme": "world",
@@ -4519,7 +4519,7 @@
 "mods": [
 "British Ports"
 ],
-"summary": "The game treats all the quayside tracks in a port as a single block, so once one train or tram enters, nothing else can get into the dock. This makes extra terminals outside the dock much less useful. Reported by a player and waiting to be looked at.",
+"summary": "In a port, a train on the quayside tracks can keep others out. Trains that share one line of rails have to wait for each other. We are looking at whether path signals before the port let trains on different lines in together.",
 "type": "Bug",
 "status": "known",
 "theme": "world",
@@ -4534,7 +4534,7 @@
 "British Signals",
 "Dynamic Train Pathfinding"
 ],
-"summary": "A player reports that trains sometimes drop their maximum speed at random points and only regain it after passing a signal. It isn't yet clear which mod is involved or whether this is a bug. Waiting to be looked at.",
+"summary": "Trains sometimes lost speed for no reason and only regained it after the next signal. The cause is found: Dynamic Train Pathfinding made them ease off at signals that showed no caution. A cure is built and planned for its next update.",
 "type": "Bug",
 "status": "testing",
 "theme": "signalling",
@@ -4548,7 +4548,7 @@
 "mods": [
 "British Stations Expanded"
 ],
-"summary": "A request to allow bigger stations in cuttings, so wider layouts still get the arched roofs and the arched road bridges over the entrance instead of falling back to girder bridges. Currently the largest comfortable layout is about three platforms.",
+"summary": "A request for bigger stations in cuttings that keep the arched roofs and the arched road bridges. Built: cutting stations of up to twelve rows, with roofs side by side and a long arch for the road bridge. It is being tested and is planned for the next update.",
 "type": "Feature",
 "status": "progress",
 "theme": "stations",
@@ -4562,7 +4562,7 @@
 "mods": [
 "British Economy"
 ],
-"summary": "A player can't connect the road network to the truck stop on an intermodal station, as every road type they tried collides. It isn't yet clear whether this is a bug or a placement issue. Waiting to be looked at.",
+"summary": "The road network couldn't be joined to the truck stop of the Rail Freight Terminal: every road collided. It was a bug. It is cured, and comes with the next update.",
 "type": "Bug",
 "status": "known",
 "theme": "economy",
@@ -4662,7 +4662,7 @@
 "British Economy",
 "British Ports"
 ],
-"summary": "Some quay pieces only line up one way round, so tracks can miss each other when a port is put together. We're looking at pieces that turn to fit, and a junction for either hand.",
+"summary": "Some quay pieces only lined up one way round, so tracks could miss each other when a port was put together. The next update brings pieces that turn to fit, and junctions for either hand.",
 "type": "Bug",
 "status": "progress",
 "theme": "world",
@@ -4747,7 +4747,7 @@
 "mods": [
 "British Stations Expanded"
 ],
-"summary": "A player reported something wrong with the covered stairs that lead from a road bridge down to a platform. We are looking into it.",
+"summary": "The covered stairs that lead from a road bridge down to a platform had a loose plate at the booking office and roofs that didn't meet. They are mended, and it comes with the next update.",
 "type": "Bug",
 "status": "known",
 "theme": "stations",
@@ -4757,11 +4757,11 @@
 },
 {
 "id": 607,
-"title": "Game crashes at the end of a month",
+"title": "Game crashes at the end of a month, or when a Clearing House is placed",
 "mods": [
 "British Economy"
 ],
-"summary": "On maps with the subarctic economy the game could stop at the end of a month. Today's update of British Rail Economy and Realism, revision 251, puts that right. Your saves are fine: load the last one and play on. Still being worked on, for the same maps only: placing the Railway Clearing House, the Country Merchant or the Milk Stand can stop the game, so please leave these three out until the next",
+"summary": "On maps with the subarctic economy the game could stop at the end of a month, or when a Railway Clearing House or a Country Merchant was placed. Out since 24 December: revision 252 of British Rail Economy and Realism puts both right. Your saves are fine: load the last one and play on. If it still happens to you, please tell us with the form.",
 "type": "Bug",
 "status": "known",
 "theme": "economy",
@@ -4775,7 +4775,7 @@
 "mods": [
 "British Railway Stations"
 ],
-"summary": "With British Stations on and Modern British Stations off, the game's own stations could stop working in the build menu until the game was restarted.",
+"summary": "With British Stations on and Modern British Stations off, the game's own stations could stop working in the build menu until the game was restarted. A cure is built and comes with the next update. Until then, start the game again, or turn Modern British Stations on.",
 "type": "Bug",
 "status": "progress",
 "theme": "stations",
