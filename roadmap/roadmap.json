@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T06:50Z",
+"updated": "2026-12-24T07:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4501,11 +4501,14 @@
 {
 "id": 584,
 "title": "Port warehouse can only be reached by the port's own tracks",
-"mods": [],
+"mods": [
+"British Economy",
+"British Ports"
+],
 "summary": "The port's built-in warehouse can't be served from nearby stations or truck stops, only from the quayside tracks. It also can't be switched off or given a cargo filter, which can cut throughput. Reported by a player and waiting to be looked at.",
 "type": "Bug",
 "status": "known",
-"theme": "economy",
+"theme": "world",
 "opened": "2026-12-24",
 "closed": null,
 "release": null
@@ -4527,11 +4530,14 @@
 {
 "id": 586,
 "title": "Trains lose top speed at random points until the next signal",
-"mods": [],
+"mods": [
+"British Signals",
+"Dynamic Train Pathfinding"
+],
 "summary": "A player reports that trains sometimes drop their maximum speed at random points and only regain it after passing a signal. It isn't yet clear which mod is involved or whether this is a bug. Waiting to be looked at.",
 "type": "Bug",
 "status": "known",
-"theme": "economy",
+"theme": "signalling",
 "opened": "2026-12-24",
 "closed": null,
 "release": null
@@ -4553,7 +4559,9 @@
 {
 "id": 588,
 "title": "Can't connect roads to the truck stop at an intermodal station",
-"mods": [],
+"mods": [
+"British Economy"
+],
 "summary": "A player can't connect the road network to the truck stop on an intermodal station, as every road type they tried collides. It isn't yet clear whether this is a bug or a placement issue. Waiting to be looked at.",
 "type": "Bug",
 "status": "known",
@@ -4565,11 +4573,13 @@
 {
 "id": 589,
 "title": "Passenger port with an integrated railway station",
-"mods": [],
+"mods": [
+"British Ports"
+],
 "summary": "A suggestion for a passenger port that includes its own railway station, in the style of early 1900s Portsmouth Harbour. This is an idea for now.",
 "type": "Feature",
 "status": "planned",
-"theme": "economy",
+"theme": "world",
 "opened": "2026-12-24",
 "closed": null,
 "release": null
