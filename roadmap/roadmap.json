@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T13:49Z",
+"updated": "2026-12-24T14:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -1028,11 +1028,11 @@
 ],
 "summary": "Out since 24 December: a Buffer stops choice for stations, none, by year or one of seven kinds, wherever a track ends inside the station.",
 "type": "Bug",
-"status": "progress",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-06",
-"closed": null,
-"release": "next"
+"closed": "2026-12-24",
+"release": null
 },
 {
 "id": 95,
@@ -1315,11 +1315,11 @@
 ],
 "summary": "Out since 24 December: footbridges with stairs on both sides, and early footbridges facing the other way.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-10",
-"closed": null,
-"release": "next"
+"closed": "2026-12-24",
+"release": null
 },
 {
 "id": 119,
@@ -1448,10 +1448,10 @@
 ],
 "summary": "Out since 24 December, in British Rail Economy and Realism: from 1951, hand a quiet line to volunteers as a heritage railway, and visitors pay extra for old engines.",
 "type": "Feature",
-"status": "ready",
+"status": "fixed",
 "theme": "economy",
 "opened": "2026-12-12",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -1533,10 +1533,10 @@
 ],
 "summary": "Out since 24 December: each January from 1948 on, choose to hold fares, follow costs or go above them.",
 "type": "Feature",
-"status": "ready",
+"status": "fixed",
 "theme": "economy",
 "opened": "2026-12-11",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -1704,10 +1704,10 @@
 ],
 "summary": "Out since 24 December: walls and station entrances for embankments and cuttings of 10 m and 12 m, also as a choice on the ready-made stations.",
 "type": "Feature",
-"status": "progress",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-13",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -2441,7 +2441,7 @@
 "mods": [
 "British Railway Works and Depots"
 ],
-"summary": "A request for longer versions of the railway supplies buildings, so longer trains can use them. Planned; not started yet.",
+"summary": "Planned for the next release: the Railway Supplies Depot can have a siding of 240 or 320 m, so that longer trains fit. It is made and still has to be tried in the game.",
 "type": "Feature",
 "status": "planned",
 "theme": "lineside",
@@ -2963,11 +2963,11 @@
 ],
 "summary": "Out since 24 December: the Great Western station building has a lit booking hall with a way through to the trains, and matching wings to lengthen its front.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-19",
-"closed": null,
-"release": "next"
+"closed": "2026-12-24",
+"release": null
 },
 {
 "id": 379,
@@ -3165,10 +3165,10 @@
 ],
 "summary": "Out since 24 December, for the wagon tippler: a version with two tracks side by side, and longer ones. Other specialist stations may follow.",
 "type": "Feature",
-"status": "progress",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-20",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -3177,7 +3177,7 @@
 "mods": [
 "British Railway Works and Depots"
 ],
-"summary": "Coal and lime cells, a coal merchant's yard and a stores compound are in the packs already, and British goods stations have a warehouse built in. British Ports has three brick warehouses that can stand on any level ground and hold 500 goods for each building. A brick coal stage with a water tank on top, in the manner of the one at Didcot, is made and still has to be tried in the game.",
+"summary": "Coal and lime cells, a coal merchant's yard and a stores compound are in the packs already, and British goods stations have a warehouse built in. British Ports has three brick warehouses that can stand on any level ground and hold 500 goods for each building. A brick or stone Goods Warehouse for the game's own Warehouse menu is agreed for the next update. A brick coal stage with a water tank on to",
 "type": "Feature",
 "status": "planned",
 "theme": "lineside",
@@ -3202,13 +3202,13 @@
 },
 {
 "id": 415,
-"title": "More ready-made stations: coal depot, fish dock, modern halt, metro and mail",
+"title": "Eighteen more ready-made stations",
 "mods": [
 "British Railway Stations"
 ],
-"summary": "Five more stations you can place in one go: a coal depot, a fish dock, a modern halt, a metro station and a mail platform station.",
+"summary": "Eighteen more stations you can place in one go, from a country halt to a grand terminus, with a coal depot, a fish dock, a cutting station and a metro station. Each has its own picture in the menu. Being tested for the next update.",
 "type": "Feature",
-"status": "progress",
+"status": "testing",
 "theme": "stations",
 "opened": "2026-12-20",
 "closed": null,
@@ -3428,10 +3428,10 @@
 ],
 "summary": "Out since 24 December: passengers can cross under the tracks from Subway Steps. A station you have already built takes it up when you next change it.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -3455,7 +3455,7 @@
 ],
 "summary": "Out since 24 December: underbridge entrances bring passengers without a booking hall, and the road under or over a station can have tram tracks.",
 "type": "Feature",
-"status": "testing",
+"status": "planned",
 "theme": "stations",
 "opened": "2026-12-22",
 "closed": null,
@@ -3924,11 +3924,11 @@
 ],
 "summary": "Out since 24 December: track faults on your lines, and a Send button in the Railway Office that sends an engineers' train to mend them.",
 "type": "Feature",
-"status": "ready",
+"status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-22",
-"closed": null,
-"release": "next"
+"closed": "2026-12-24",
+"release": null
 },
 {
 "id": 521,
@@ -4108,10 +4108,10 @@
 ],
 "summary": "Out since 24 December: the coal heap and the stacker-reclaimer are modelled again from scratch, and the older crane has a proper grab.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "world",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -4122,10 +4122,10 @@
 ],
 "summary": "Out since 24 December: Modern passenger, combined and goods platforms with nothing on them: no seats, lamps, signs or fence.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-22",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -4165,10 +4165,10 @@
 ],
 "summary": "Out since 24 December: end pieces for double-width platforms, one edge straight while the other curves in, so a loop line can run back towards the main line.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-23",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -4180,10 +4180,10 @@
 ],
 "summary": "Out since 24 December: Modern goods and combined platforms carry wrapped pallets and steel roll cages in place of old wooden crates and barrows.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-23",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -4208,10 +4208,10 @@
 ],
 "summary": "Out since 24 December: the country road and the one-way street work on a Road Overbridge and an Underbridge, and the four-lane road on a Road Overbridge.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-23",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -4222,10 +4222,10 @@
 ],
 "summary": "Out since 24 December: the Booking Office over a bridge has places for lit station names, flags and end-wall signs.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-23",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -4266,10 +4266,10 @@
 ],
 "summary": "Out since 24 December: with the UK Loading Gauge mod on, stations have a Track spacing choice that lays tracks 3.4 m apart.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-23",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -4295,10 +4295,10 @@
 ],
 "summary": "Out since 24 December: the smaller Southern and Great Western buildings are measured again, so doors, windows and storeys match the others.",
 "type": "Bug",
-"status": "progress",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-23",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -4382,10 +4382,10 @@
 ],
 "summary": "Out since 24 December: the Small and the Large depot have a building and siding of their own.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "economy",
 "opened": "2026-12-23",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -4398,10 +4398,10 @@
 ],
 "summary": "Out since 24 December: stations at ground level can have island platforms, reached by a footbridge or subway from the street or a station building.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-23",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -4480,10 +4480,10 @@
 "mods": [],
 "summary": "Out since 24 December: ticket machines and help points show a proper front, and the Ticket Machine for platforms is a new model.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "economy",
 "opened": "2026-12-24",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -4536,7 +4536,7 @@
 ],
 "summary": "A player reports that trains sometimes drop their maximum speed at random points and only regain it after passing a signal. It isn't yet clear which mod is involved or whether this is a bug. Waiting to be looked at.",
 "type": "Bug",
-"status": "known",
+"status": "testing",
 "theme": "signalling",
 "opened": "2026-12-24",
 "closed": null,
@@ -4590,10 +4590,10 @@
 "mods": [],
 "summary": "Out since 24 December: the Tracks tab of the station editor only lists tracks meant for players.",
 "type": "Bug",
-"status": "ready",
+"status": "fixed",
 "theme": "economy",
 "opened": "2026-12-24",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -4604,10 +4604,10 @@
 ],
 "summary": "Out since 24 December: load an older railway without the packs British Rail Economy and Realism needs, and a message tells you which ones to switch on.",
 "type": "Bug",
-"status": "ready",
+"status": "fixed",
 "theme": "economy",
 "opened": "2026-12-24",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -4620,10 +4620,10 @@
 ],
 "summary": "Out since 24 December: gravel under the sloped ends of platforms keeps grass and flowers out. A station you have already built takes it up when you next change it.",
 "type": "Bug",
-"status": "progress",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-24",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -4719,9 +4719,9 @@
 "mods": [
 "British Stations Expanded"
 ],
-"summary": "The Level Crossing Section and Crossing Gap pieces could not be used in most stations. Being looked into.",
+"summary": "The Level Crossing Section and Crossing Gap pieces could not be used in most stations. One new Level Crossing piece takes their place: it can go on any section with track, the platforms there make room, and people can walk over it to the other platforms. It is being tested for the next update.",
 "type": "Bug",
-"status": "progress",
+"status": "testing",
 "theme": "stations",
 "opened": "2026-12-24",
 "closed": null,
