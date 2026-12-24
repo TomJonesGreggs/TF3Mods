@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T00:50Z",
+"updated": "2026-12-24T01:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4482,6 +4482,18 @@
 "summary": "The ticket machines and help points in the modern stations were plain blue boxes, or had their words the wrong way round. They now show a proper front, and the Ticket Machine for platforms is a new model.",
 "type": "Bug",
 "status": "testing",
+"theme": "economy",
+"opened": "2026-12-24",
+"closed": null,
+"release": null
+},
+{
+"id": 579,
+"title": "Flickering walls and floors on some buildings",
+"mods": [],
+"summary": "On some buildings two surfaces lay in exactly the same place, so the game could not tell which one to show and they could flicker. We are moving them apart, pack by pack.",
+"type": "Bug",
+"status": "progress",
 "theme": "economy",
 "opened": "2026-12-24",
 "closed": null,
