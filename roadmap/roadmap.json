@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T23:49Z",
+"updated": "2026-12-24T00:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4441,9 +4441,49 @@
 ],
 "summary": "The hedges in the town gardens look like plain green boxes and are being remade.",
 "type": "Bug",
-"status": "progress",
+"status": "testing",
 "theme": "world",
 "opened": "2026-12-23",
+"closed": null,
+"release": null
+},
+{
+"id": 576,
+"title": "Class 325: missing revision number",
+"mods": [
+"Class 325"
+],
+"summary": "A player reports that the Class 325 has no revision number, which causes trouble for mods that depend on it. The cause is being checked.",
+"type": "Bug",
+"status": "progress",
+"theme": "economy",
+"opened": "2026-12-24",
+"closed": null,
+"release": null
+},
+{
+"id": 577,
+"title": "Departure boards from another mod on our stations",
+"mods": [
+"British Railway Stations"
+],
+"summary": "If you have UK Dynamic Departure Boards, you will be able to place its boards as a piece of our stations.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-24",
+"closed": null,
+"release": null
+},
+{
+"id": 578,
+"title": "Ticket machines in the modern stations show their screens",
+"mods": [],
+"summary": "The ticket machines and help points in the modern stations were plain blue boxes, or had their words the wrong way round. They now show a proper front, and the Ticket Machine for platforms is a new model.",
+"type": "Bug",
+"status": "testing",
+"theme": "economy",
+"opened": "2026-12-24",
 "closed": null,
 "release": null
 }
