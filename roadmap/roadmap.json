@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T02:50Z",
+"updated": "2026-12-24T03:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4455,10 +4455,10 @@
 ],
 "summary": "A player reports that the Class 325 has no revision number, which causes trouble for mods that depend on it. The cause is being checked.",
 "type": "Bug",
-"status": "progress",
+"status": "fixed",
 "theme": "economy",
 "opened": "2026-12-24",
-"closed": null,
+"closed": "2026-12-24",
 "release": null
 },
 {
@@ -4514,11 +4514,13 @@
 {
 "id": 585,
 "title": "Whole quayside track area acts as one signal block",
-"mods": [],
+"mods": [
+"British Ports"
+],
 "summary": "The game treats all the quayside tracks in a port as a single block, so once one train or tram enters, nothing else can get into the dock. This makes extra terminals outside the dock much less useful. Reported by a player and waiting to be looked at.",
 "type": "Bug",
 "status": "known",
-"theme": "economy",
+"theme": "world",
 "opened": "2026-12-24",
 "closed": null,
 "release": null
@@ -4569,6 +4571,63 @@
 "type": "Feature",
 "status": "planned",
 "theme": "economy",
+"opened": "2026-12-24",
+"closed": null,
+"release": null
+},
+{
+"id": 591,
+"title": "Station Tracks tab lists pieces not meant for players",
+"mods": [],
+"summary": "When you edit a station, the Tracks tab shows a long row of internal track pieces, some with the wrong picture. They will be hidden.",
+"type": "Bug",
+"status": "progress",
+"theme": "economy",
+"opened": "2026-12-24",
+"closed": null,
+"release": null
+},
+{
+"id": 592,
+"title": "Old saves: a message when a required pack is off",
+"mods": [
+"British Economy"
+],
+"summary": "If you load an older railway without the packs British Economy now needs, a message will tell you which ones to switch on. Being tested.",
+"type": "Bug",
+"status": "testing",
+"theme": "economy",
+"opened": "2026-12-24",
+"closed": null,
+"release": null
+},
+{
+"id": 593,
+"title": "Grass grows through platform ramps",
+"mods": [
+"British Economy",
+"British Railway Stations",
+"Curved Platforms"
+],
+"summary": "Gravel will go under the sloped ends of platforms too, so grass and flowers no longer grow through them. A station you have already built takes it up when you next change it.",
+"type": "Bug",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-24",
+"closed": null,
+"release": null
+},
+{
+"id": 594,
+"title": "Pale floors in the modern station buildings",
+"mods": [
+"British Stations Expanded",
+"Modern British Stations"
+],
+"summary": "The floors inside the modern station buildings will be a mid-grey, so an open doorway no longer looks like a blank white panel. Planned for after the coming release.",
+"type": "Bug",
+"status": "progress",
+"theme": "stations",
 "opened": "2026-12-24",
 "closed": null,
 "release": null
