@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T06:50Z",
+"updated": "2026-12-25T07:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4814,11 +4814,13 @@
 {
 "id": 632,
 "title": "Cutting approach walls: option for ground right up to the top edge",
-"mods": [],
+"mods": [
+"Misc Asset Pack"
+],
 "summary": "Idea from a player: an option for cutting approach walls to have ground built in that comes right up to the edge at the top. This is an idea and has not been looked at yet.",
 "type": "Feature",
 "status": "planned",
-"theme": "economy",
+"theme": "lineside",
 "opened": "2026-12-25",
 "closed": null,
 "release": null
@@ -4826,11 +4828,14 @@
 {
 "id": 633,
 "title": "British Stations Expanded: ground-level way onto island platforms",
-"mods": [],
+"mods": [
+"British Railway Stations",
+"British Stations Expanded"
+],
 "summary": "Idea from a player: a ground-level entrance to island platforms, by a footbridge over the outer tracks down to the roadside, by subway steps, or both. This is an idea and has not been looked at yet.",
 "type": "Feature",
-"status": "planned",
-"theme": "economy",
+"status": "considering",
+"theme": "stations",
 "opened": "2026-12-25",
 "closed": null,
 "release": null
@@ -4838,11 +4843,14 @@
 {
 "id": 634,
 "title": "British Signals: trains slowing down at random points",
-"mods": [],
+"mods": [
+"British Signals",
+"Dynamic Train Pathfinding"
+],
 "summary": "A player reports trains losing speed at random points along a line with British Signals installed, and running at full speed once it was removed. This is a new report and has not been looked at yet.",
 "type": "Bug",
-"status": "known",
-"theme": "economy",
+"status": "testing",
+"theme": "signalling",
 "opened": "2026-12-25",
 "closed": null,
 "release": null
@@ -4850,11 +4858,14 @@
 {
 "id": 635,
 "title": "Cargo stations: specialised loading modules instead of platforms",
-"mods": [],
+"mods": [
+"British Industries",
+"British Railway Stations"
+],
 "summary": "Idea from a player: cargo stations could use specialised modules in place of platforms, such as crane modules with a chosen bulk load like stone, or pipes and filling arms for liquid terminals. This is an idea and has not been looked at yet.",
 "type": "Feature",
 "status": "planned",
-"theme": "economy",
+"theme": "stations",
 "opened": "2026-12-25",
 "closed": null,
 "release": null
@@ -4862,11 +4873,14 @@
 {
 "id": 636,
 "title": "British Ports: option to leave out the warehouse",
-"mods": [],
+"mods": [
+"British Economy",
+"British Ports"
+],
 "summary": "A player reports that the British Ports have no option to choose whether a warehouse is built. This is a new report and has not been looked at yet.",
-"type": "Bug",
-"status": "known",
-"theme": "economy",
+"type": "Feature",
+"status": "considering",
+"theme": "world",
 "opened": "2026-12-25",
 "closed": null,
 "release": null
