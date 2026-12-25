@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T12:49Z",
+"updated": "2026-12-25T13:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4897,6 +4897,34 @@
 "theme": "stations",
 "opened": "2026-12-25",
 "closed": "2026-12-25",
+"release": null
+},
+{
+"id": 640,
+"title": "Better yard cranes and hoists",
+"mods": [
+"British Railway Stations"
+],
+"summary": "The hand cranes and hoists in goods yards, sheds and on quays are being drawn again in more detail.",
+"type": "Feature",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-25",
+"closed": null,
+"release": null
+},
+{
+"id": 641,
+"title": "Apple trees beside signals",
+"mods": [
+"British Signals"
+],
+"summary": "An apple tree by the line where drivers wait at a red signal, grown from the cores thrown out of the cab.",
+"type": "Feature",
+"status": "planned",
+"theme": "signalling",
+"opened": "2026-12-25",
+"closed": null,
 "release": null
 }
 ],
