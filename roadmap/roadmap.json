@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T09:49Z",
+"updated": "2026-12-25T10:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4883,6 +4883,20 @@
 "theme": "world",
 "opened": "2026-12-25",
 "closed": null,
+"release": null
+},
+{
+"id": 638,
+"title": "Through Goods Shed stands too close to the next track",
+"mods": [
+"British Railway Stations"
+],
+"summary": "With UK Loading Gauge and British track spacing, the shed's wall stood in the middle of the track beside it. Fixed in British Railway Stations 208, 25 December 2026. If a station you've already built is affected, its outer tracks move by 1.6 m the next time you change something in it, so join your own track to them again.",
+"type": "Bug",
+"status": "fixed",
+"theme": "stations",
+"opened": "2026-12-25",
+"closed": "2026-12-25",
 "release": null
 }
 ],
