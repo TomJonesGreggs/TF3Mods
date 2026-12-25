@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T19:50Z",
+"updated": "2026-12-25T20:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4922,6 +4922,20 @@
 "summary": "An apple tree by the line where drivers wait at a red signal, grown from the cores thrown out of the cab.",
 "type": "Feature",
 "status": "planned",
+"theme": "signalling",
+"opened": "2026-12-25",
+"closed": null,
+"release": null
+},
+{
+"id": 654,
+"title": "Better barriers for British Level Crossings",
+"mods": [
+"British Level Crossings"
+],
+"summary": "The barriers, their machines and the posts at our level crossings are being drawn again with rounder, more detailed parts.",
+"type": "Bug",
+"status": "known",
 "theme": "signalling",
 "opened": "2026-12-25",
 "closed": null,
