@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T17:50Z",
+"updated": "2026-12-25T18:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4721,10 +4721,10 @@
 ],
 "summary": "New station car parks built up from pieces, from a small yard to park and ride and multi-storey, based on real British stations.",
 "type": "Feature",
-"status": "planned",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-24",
-"closed": null,
+"closed": "2026-12-25",
 "release": null
 },
 {
