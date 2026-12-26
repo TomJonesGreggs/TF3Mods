@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T01:50Z",
+"updated": "2026-12-26T02:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4951,6 +4951,42 @@
 "type": "Bug",
 "status": "progress",
 "theme": "signalling",
+"opened": "2026-12-26",
+"closed": null,
+"release": null
+},
+{
+"id": 667,
+"title": "Road piece that cannot be connected",
+"mods": [],
+"summary": "A player reports a road that cannot be joined to anything else. New report, not yet looked at.",
+"type": "Bug",
+"status": "known",
+"theme": "economy",
+"opened": "2026-12-26",
+"closed": null,
+"release": null
+},
+{
+"id": 668,
+"title": "Road bridge access to island and side platforms",
+"mods": [],
+"summary": "Request for a way to run a road over a station, with stairs or a station building leading down to island platforms as well as normal ones. New idea, not yet looked at.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-26",
+"closed": null,
+"release": null
+},
+{
+"id": 669,
+"title": "Parts of deleted signals left behind after a crash",
+"mods": [],
+"summary": "A player reports that after a game crash some moving parts of signals stayed on the map and could not be selected or removed. New report, not yet looked at.",
+"type": "Bug",
+"status": "known",
+"theme": "economy",
 "opened": "2026-12-26",
 "closed": null,
 "release": null
