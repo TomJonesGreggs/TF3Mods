@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T14:49Z",
+"updated": "2026-12-26T15:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4954,10 +4954,10 @@
 ],
 "summary": "The barriers, their machines and the posts at our level crossings are being drawn again with rounder, more detailed parts.",
 "type": "Bug",
-"status": "known",
+"status": "fixed",
 "theme": "signalling",
 "opened": "2026-12-25",
-"closed": null,
+"closed": "2026-12-26",
 "release": null
 },
 {
@@ -5027,6 +5027,20 @@
 "theme": "signalling",
 "opened": "2026-12-26",
 "closed": null,
+"release": null
+},
+{
+"id": 673,
+"title": "Modern stations: placeholder cube on the station sign, and Northern branding with another operator set",
+"mods": [
+"Modern British Stations"
+],
+"summary": "Some modern stations show a checkered cube where the station sign attaches, and Northern's name although another operator is chosen in the settings. Being fixed.",
+"type": "Bug",
+"status": "fixed",
+"theme": "stations",
+"opened": "2026-12-26",
+"closed": "2026-12-26",
 "release": null
 }
 ],
