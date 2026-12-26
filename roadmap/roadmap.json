@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T06:50Z",
+"updated": "2026-12-26T07:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4921,7 +4921,26 @@
 ],
 "summary": "An apple tree by the line where drivers wait at a red signal, grown from the cores thrown out of the cab.",
 "type": "Feature",
-"status": "planned",
+"status": "considering",
+"theme": "signalling",
+"opened": "2026-12-25",
+"closed": null,
+"release": null
+},
+{
+"id": 642,
+"title": "Better timber",
+"mods": [
+"British Economy",
+"British Industries",
+"British Railway Stations",
+"British Signal Boxes",
+"British Signals",
+"British Stations Expanded"
+],
+"summary": "Beams, posts, planks and boards get a more natural weathered timber.",
+"type": "Feature",
+"status": "progress",
 "theme": "signalling",
 "opened": "2026-12-25",
 "closed": null,
@@ -4970,11 +4989,14 @@
 {
 "id": 668,
 "title": "Road bridge access to island and side platforms",
-"mods": [],
+"mods": [
+"British Railway Stations",
+"British Stations Expanded"
+],
 "summary": "Request for a way to run a road over a station, with stairs or a station building leading down to island platforms as well as normal ones. New idea, not yet looked at.",
 "type": "Feature",
-"status": "planned",
-"theme": "economy",
+"status": "considering",
+"theme": "stations",
 "opened": "2026-12-26",
 "closed": null,
 "release": null
@@ -4982,11 +5004,13 @@
 {
 "id": 669,
 "title": "Parts of deleted signals left behind after a crash",
-"mods": [],
+"mods": [
+"British Signals"
+],
 "summary": "A player reports that after a game crash some moving parts of signals stayed on the map and could not be selected or removed. New report, not yet looked at.",
 "type": "Bug",
 "status": "known",
-"theme": "economy",
+"theme": "signalling",
 "opened": "2026-12-26",
 "closed": null,
 "release": null
