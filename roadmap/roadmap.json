@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T07:50Z",
+"updated": "2026-12-26T08:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4962,11 +4962,11 @@
 },
 {
 "id": 666,
-"title": "British Signals: signal lights stay dark on the latest version of the game",
+"title": "British Signals: LED, position light and semaphore lamps stayed dark",
 "mods": [
 "British Signals"
 ],
-"summary": "On the newest version of the game our signals work for trains but show no lights. We are looking into it first.",
+"summary": "Fixed in British Signals 21 and Dynamic Train Pathfinding 29. Update both mods. If a signal is still dark a minute after loading, please send us your game log.",
 "type": "Bug",
 "status": "progress",
 "theme": "signalling",
@@ -5008,6 +5008,20 @@
 "British Signals"
 ],
 "summary": "A player reports that after a game crash some moving parts of signals stayed on the map and could not be selected or removed. New report, not yet looked at.",
+"type": "Bug",
+"status": "known",
+"theme": "signalling",
+"opened": "2026-12-26",
+"closed": null,
+"release": null
+},
+{
+"id": 670,
+"title": "Some lineside and level crossing lamps may not light",
+"mods": [
+"British Signals"
+],
+"summary": "After the signal lights fix we are checking whether indicator, level crossing and buffer stop lamps have the same fault.",
 "type": "Bug",
 "status": "known",
 "theme": "signalling",
