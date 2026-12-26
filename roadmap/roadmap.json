@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T00:50Z",
+"updated": "2026-12-26T01:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4938,6 +4938,20 @@
 "status": "known",
 "theme": "signalling",
 "opened": "2026-12-25",
+"closed": null,
+"release": null
+},
+{
+"id": 666,
+"title": "British Signals: signal lights stay dark on the latest version of the game",
+"mods": [
+"British Signals"
+],
+"summary": "On the newest version of the game our signals work for trains but show no lights. We are looking into it first.",
+"type": "Bug",
+"status": "progress",
+"theme": "signalling",
+"opened": "2026-12-26",
 "closed": null,
 "release": null
 }
