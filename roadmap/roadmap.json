@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T01:50Z",
+"updated": "2026-12-27T02:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5041,6 +5041,42 @@
 "theme": "stations",
 "opened": "2026-12-26",
 "closed": "2026-12-26",
+"release": null
+},
+{
+"id": 678,
+"title": "Left-hand traffic level crossing lights do not flash",
+"mods": [],
+"summary": "On existing left-hand traffic level crossings, the warning lights do not flash when a train passes, although the barriers and the alarm sound work. Reported by a player and waiting to be looked at.",
+"type": "Bug",
+"status": "known",
+"theme": "economy",
+"opened": "2026-12-27",
+"closed": null,
+"release": null
+},
+{
+"id": 679,
+"title": "Speed slider instead of separate speed signs",
+"mods": [],
+"summary": "A player has asked for one speed sign with a slider to set the speed, instead of a long list of separate signs for each speed, with older track having a lower top speed than newer track. This is a new idea and has not been looked at yet.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-27",
+"closed": null,
+"release": null
+},
+{
+"id": 680,
+"title": "Russian translation for The Coaching Inn",
+"mods": [],
+"summary": "A player has asked for a Russian translation of The Coaching Inn's text. This is a new request and has not been looked at yet.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-27",
+"closed": null,
 "release": null
 }
 ],
