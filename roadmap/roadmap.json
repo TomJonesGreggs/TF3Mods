@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T17:50Z",
+"updated": "2026-12-27T18:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5124,7 +5124,7 @@
 ],
 "summary": "Head buildings for terminus stations on an embankment or viaduct: they stand at street level, with their doors on the street, and open onto the platforms higher up, at any height we make up to 12 m.",
 "type": "Feature",
-"status": "planned",
+"status": "testing",
 "theme": "stations",
 "opened": "2026-12-27",
 "closed": null,
