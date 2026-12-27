@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T06:49Z",
+"updated": "2026-12-27T07:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5063,11 +5063,13 @@
 {
 "id": 679,
 "title": "Speed slider instead of separate speed signs",
-"mods": [],
+"mods": [
+"British Lineside"
+],
 "summary": "A player has asked for one speed sign with a slider to set the speed, instead of a long list of separate signs for each speed, with older track having a lower top speed than newer track. This is a new idea and has not been looked at yet.",
 "type": "Feature",
-"status": "planned",
-"theme": "economy",
+"status": "considering",
+"theme": "lineside",
 "opened": "2026-12-27",
 "closed": null,
 "release": null
@@ -5075,11 +5077,13 @@
 {
 "id": 680,
 "title": "Russian translation for The Coaching Inn",
-"mods": [],
+"mods": [
+"The Coaching Inn"
+],
 "summary": "A player has asked for a Russian translation of The Coaching Inn's text. This is a new request and has not been looked at yet.",
 "type": "Feature",
-"status": "planned",
-"theme": "economy",
+"status": "considering",
+"theme": "world",
 "opened": "2026-12-27",
 "closed": null,
 "release": null
