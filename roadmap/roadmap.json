@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T10:50Z",
+"updated": "2026-12-27T11:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -3347,13 +3347,11 @@
 {
 "id": 462,
 "title": "British Departmental Stock: tampers, breakdown cranes and engineers' trains",
-"mods": [
-"British Departmental Stock"
-],
+"mods": [],
 "summary": "A new pack of engineers' trains: track tampers, a steam breakdown crane and a modern telescopic crane, ballast hoppers, track carriers, tool and mess vans, a crane support coach, a track recording coach and an inspection saloon.",
 "type": "Feature",
 "status": "fixed",
-"theme": "lineside",
+"theme": "economy",
 "opened": "2026-12-22",
 "closed": "2026-12-23",
 "release": null
@@ -3505,7 +3503,6 @@
 "id": 483,
 "title": "Timber trestle platforms",
 "mods": [
-"British Disused Stations",
 "British Railway Stations"
 ],
 "summary": "Light timber platforms for halts, platform extensions and bays.",
@@ -3520,7 +3517,6 @@
 "id": 484,
 "title": "Small wooden station roof for a one-platform terminus",
 "mods": [
-"British Disused Stations",
 "British Railway Stations"
 ],
 "summary": "A little overall roof in timber for a country terminus with one platform.",
@@ -3535,7 +3531,6 @@
 "id": 485,
 "title": "Island platform offices with doors on both sides",
 "mods": [
-"British Disused Stations",
 "British Railway Stations"
 ],
 "summary": "Station offices made for the middle of an island platform, with doors and room to walk past on both faces.",
@@ -3564,7 +3559,6 @@
 "id": 492,
 "title": "Border cottage station",
 "mods": [
-"British Disused Stations",
 "British Railway Stations"
 ],
 "summary": "A small stone cottage station in the style of the old Border Counties line.",
@@ -3579,7 +3573,6 @@
 "id": 493,
 "title": "Signal boxes on the platform",
 "mods": [
-"British Disused Stations",
 "British Railway Stations"
 ],
 "summary": "Signal boxes that stand on the station platform: a low stone box, a bracketed brick box, and an island box that passengers walk beneath.",
@@ -3594,7 +3587,6 @@
 "id": 494,
 "title": "Camping coaches",
 "mods": [
-"British Disused Stations",
 "British Railway Stations"
 ],
 "summary": "Old coaches parked in a siding as holiday homes, one to four in a row, in green or maroon with cream.",
@@ -3609,7 +3601,6 @@
 "id": 495,
 "title": "Station house on a bank",
 "mods": [
-"British Disused Stations",
 "British Railway Stations"
 ],
 "summary": "A station house two storeys high on the platform side and three on the road side, for lines on an embankment.",
@@ -3624,7 +3615,6 @@
 "id": 496,
 "title": "Village station with a small trainshed",
 "mods": [
-"British Disused Stations",
 "British Railway Stations"
 ],
 "summary": "A country station with its own little trainshed over the platforms.",
@@ -3639,7 +3629,6 @@
 "id": 497,
 "title": "Railway granary",
 "mods": [
-"British Disused Stations",
 "British Railway Stations"
 ],
 "summary": "A tall railway granary in stone or brick, or a small brick warehouse, to stand beside a goods siding.",
@@ -3654,7 +3643,6 @@
 "id": 498,
 "title": "Light railway set",
 "mods": [
-"British Disused Stations",
 "British Railway Stations"
 ],
 "summary": "Everything for a light railway terminus: a small office hut, a timber-fronted platform, a water tank and a round-roofed goods shed.",
@@ -3669,7 +3657,6 @@
 "id": 499,
 "title": "Station with a water tank for a roof",
 "mods": [
-"British Disused Stations",
 "British Railway Stations"
 ],
 "summary": "An unusual country station whose roof is a water tank for the engines.",
@@ -3684,7 +3671,6 @@
 "id": 500,
 "title": "Newcastle and Berwick stone stations",
 "mods": [
-"British Disused Stations",
 "British Railway Stations"
 ],
 "summary": "The handsome stone stations of the Newcastle and Berwick line.",
@@ -3699,7 +3685,6 @@
 "id": 501,
 "title": "Highland spa terminus",
 "mods": [
-"British Disused Stations",
 "British Railway Stations"
 ],
 "summary": "A Highland terminus for a spa town, with its glazed platform canopy.",
@@ -3714,7 +3699,6 @@
 "id": 502,
 "title": "All-timber country station",
 "mods": [
-"British Disused Stations",
 "British Railway Stations"
 ],
 "summary": "A complete country station built in timber.",
@@ -3729,7 +3713,6 @@
 "id": 503,
 "title": "Wagon turntable with a shunting horse",
 "mods": [
-"British Disused Stations",
 "British Railway Stations"
 ],
 "summary": "A small wagon turntable for goods yards, with the horse that moved the wagons.",
@@ -3744,7 +3727,6 @@
 "id": 504,
 "title": "Stations closed to passengers but still open for goods",
 "mods": [
-"British Disused Stations",
 "British Railway Stations"
 ],
 "summary": "A choice that turns a country station into a goods-only one, with the passenger side shut up.",
@@ -3759,7 +3741,6 @@
 "id": 505,
 "title": "Booking hall at the edge of a cutting",
 "mods": [
-"British Disused Stations",
 "British Railway Stations"
 ],
 "summary": "A booking hall at street level above a deep cutting, with the platforms down below.",
@@ -3816,7 +3797,6 @@
 "id": 511,
 "title": "Island platform shelter",
 "mods": [
-"British Disused Stations",
 "British Railway Stations"
 ],
 "summary": "A small open shelter under a wide low roof, for the middle of a double-width platform.",
@@ -3889,13 +3869,11 @@
 {
 "id": 517,
 "title": "Breakdown cranes at work, as scenery",
-"mods": [
-"British Departmental Stock"
-],
+"mods": [],
 "summary": "An idea: still scenes of the breakdown cranes lifting a wagon or a piece of track, to place beside the line.",
 "type": "Feature",
 "status": "planned",
-"theme": "lineside",
+"theme": "economy",
 "opened": "2026-12-22",
 "closed": null,
 "release": null
@@ -3903,13 +3881,11 @@
 {
 "id": 518,
 "title": "British Disused Stations: a new pack",
-"mods": [
-"British Disused Stations"
-],
+"mods": [],
 "summary": "A new pack of country stations and railway buildings from lines that have long since closed, modelled on places in the North East, the Borders and Scotland.",
 "type": "Feature",
 "status": "fixed",
-"theme": "stations",
+"theme": "economy",
 "opened": "2026-12-22",
 "closed": "2026-12-23",
 "release": null
@@ -3933,13 +3909,12 @@
 "id": 520,
 "title": "Engineers' trains with real jobs to do",
 "mods": [
-"British Departmental Stock",
 "British Economy"
 ],
 "summary": "Out since 24 December: track faults on your lines, and a Send button in the Railway Office that sends an engineers' train to mend them.",
 "type": "Feature",
 "status": "fixed",
-"theme": "lineside",
+"theme": "economy",
 "opened": "2026-12-22",
 "closed": "2026-12-24",
 "release": null
@@ -3947,13 +3922,11 @@
 {
 "id": 521,
 "title": "Engineers' trains for every era",
-"mods": [
-"British Departmental Stock"
-],
+"mods": [],
 "summary": "More engineers' vehicles for the early and middle years, so there is always something to inspect, maintain and repair the track with: planned are a Victorian inspection saloon, ballast wagons, a hand crane and a 1960s tamper.",
 "type": "Feature",
 "status": "fixed",
-"theme": "lineside",
+"theme": "economy",
 "opened": "2026-12-22",
 "closed": "2026-12-23",
 "release": null
@@ -3961,13 +3934,11 @@
 {
 "id": 522,
 "title": "Rail Head Treatment Train",
-"mods": [
-"British Departmental Stock"
-],
+"mods": [],
 "summary": "The autumn leaf-fall train for British Departmental Stock: flat wagons with water tanks and rail treatment equipment, sold as a ready-made pair, to run between two locomotives.",
 "type": "Feature",
 "status": "testing",
-"theme": "lineside",
+"theme": "economy",
 "opened": "2026-12-22",
 "closed": null,
 "release": "next"
@@ -4031,13 +4002,11 @@
 {
 "id": 532,
 "title": "Tampers in two liveries, with matching menu pictures",
-"mods": [
-"British Departmental Stock"
-],
+"mods": [],
 "summary": "The switch tampers come in Network Rail yellow and in Colas Rail colours, and their two halves are drawn to the same scale in the menu.",
 "type": "Feature",
 "status": "fixed",
-"theme": "lineside",
+"theme": "economy",
 "opened": "2026-12-22",
 "closed": "2026-12-23",
 "release": null
@@ -4103,13 +4072,11 @@
 {
 "id": 539,
 "title": "Missing pieces in British Disused Stations fixed",
-"mods": [
-"British Disused Stations"
-],
+"mods": [],
 "summary": "The village train shed, the Highland island building and parts of the Berwick rooms did not show in the game.",
 "type": "Bug",
 "status": "fixed",
-"theme": "stations",
+"theme": "economy",
 "opened": "2026-12-22",
 "closed": "2026-12-23",
 "release": null
@@ -4159,13 +4126,11 @@
 {
 "id": 543,
 "title": "Departmental trains as scenery to stand on a track",
-"mods": [
-"British Departmental Stock"
-],
+"mods": [],
 "summary": "Still versions of the cranes, tampers, wagons and coaches of the departmental pack that snap on to a track, to dress a siding or an engineers' yard.",
 "type": "Feature",
 "status": "fixed",
-"theme": "lineside",
+"theme": "economy",
 "opened": "2026-12-22",
 "closed": "2026-12-23",
 "release": null
