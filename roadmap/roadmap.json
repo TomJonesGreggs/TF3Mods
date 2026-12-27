@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T08:50Z",
+"updated": "2026-12-27T09:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5084,6 +5084,34 @@
 "type": "Feature",
 "status": "considering",
 "theme": "world",
+"opened": "2026-12-27",
+"closed": null,
+"release": null
+},
+{
+"id": 682,
+"title": "Goods yard pieces move to an add-on of their own",
+"mods": [
+"British Railway Stations"
+],
+"summary": "The goods yard pieces for country stations (docks, cattle pens, coal drops, small goods sheds, yard buildings, fences and ground) come as an add-on of their own for British Railway Stations.",
+"type": "Feature",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-27",
+"closed": null,
+"release": null
+},
+{
+"id": 683,
+"title": "Station pieces as scenery that snaps to track",
+"mods": [
+"British Railway Stations"
+],
+"summary": "A new add-on with platforms, buildings, canopies, footbridges and other station pieces to place as scenery anywhere: they snap to your track, with offsets, height and turning to set, and need no station.",
+"type": "Feature",
+"status": "testing",
+"theme": "stations",
 "opened": "2026-12-27",
 "closed": null,
 "release": null
