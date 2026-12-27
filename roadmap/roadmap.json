@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T05:50Z",
+"updated": "2026-12-27T06:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5019,7 +5019,10 @@
 "id": 670,
 "title": "Some lineside and level crossing lamps may not light",
 "mods": [
-"British Signals"
+"British Lineside",
+"British Railway Stations",
+"British Signals",
+"Curved Platforms"
 ],
 "summary": "After the signal lights fix we are checking whether indicator, level crossing and buffer stop lamps have the same fault.",
 "type": "Bug",
@@ -5046,11 +5049,13 @@
 {
 "id": 678,
 "title": "Left-hand traffic level crossing lights do not flash",
-"mods": [],
+"mods": [
+"British Level Crossings"
+],
 "summary": "On existing left-hand traffic level crossings, the warning lights do not flash when a train passes, although the barriers and the alarm sound work. Reported by a player and waiting to be looked at.",
 "type": "Bug",
 "status": "known",
-"theme": "economy",
+"theme": "signalling",
 "opened": "2026-12-27",
 "closed": null,
 "release": null
