@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T07:49Z",
+"updated": "2026-12-28T08:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4548,12 +4548,12 @@
 "British Signals",
 "Dynamic Train Pathfinding"
 ],
-"summary": "Trains sometimes lost speed for no reason and only regained it after the next signal. The cause is found: Dynamic Train Pathfinding made them ease off at signals that showed no caution. A cure is built and planned for its next update.",
+"summary": "Trains sometimes lost speed for no reason and only regained it after the next signal. They now ease off only at signals that show a caution. Out in Dynamic Train Pathfinding 30.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "signalling",
 "opened": "2026-12-24",
-"closed": null,
+"closed": "2026-12-28",
 "release": null
 },
 {
@@ -4849,10 +4849,10 @@
 ],
 "summary": "A player reports trains losing speed at random points along a line with British Signals installed, and running at full speed once it was removed. This is a new report and has not been looked at yet.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "signalling",
 "opened": "2026-12-25",
-"closed": null,
+"closed": "2026-12-28",
 "release": null
 },
 {
