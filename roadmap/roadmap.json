@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T14:50Z",
+"updated": "2026-12-28T15:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5187,6 +5187,20 @@
 "theme": "world",
 "opened": "2026-12-28",
 "closed": "2026-12-28",
+"release": null
+},
+{
+"id": 719,
+"title": "British Signals: LED aspects show white",
+"mods": [
+"British Signals"
+],
+"summary": "On some signals the lit LED lamp looks white instead of red, yellow or green. We are working on it.",
+"type": "Bug",
+"status": "progress",
+"theme": "signalling",
+"opened": "2026-12-28",
+"closed": null,
 "release": null
 }
 ],
