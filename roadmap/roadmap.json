@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T08:49Z",
+"updated": "2026-12-28T09:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -3263,11 +3263,11 @@
 "mods": [],
 "summary": "Clicking the Railway Company Head Office showed a \"Could not read audio buffer\" error because its selection sound could not be found; the Motorail terminal and the town stop had the same fault. Fixed and waiting for an in-game check.",
 "type": "Bug",
-"status": "ready",
+"status": "fixed",
 "theme": "economy",
 "opened": "2026-12-20",
-"closed": null,
-"release": "next"
+"closed": "2026-12-28",
+"release": null
 },
 {
 "id": 424,
@@ -4576,12 +4576,12 @@
 "mods": [
 "British Economy"
 ],
-"summary": "The road network couldn't be joined to the truck stop of the Rail Freight Terminal: every road collided. It was a bug. It is cured, and comes with the next update.",
+"summary": "The road network couldn't be joined to the truck stop of the Rail Freight Terminal: every road collided. Cured in British Intermodal 23.",
 "type": "Bug",
-"status": "ready",
+"status": "fixed",
 "theme": "economy",
 "opened": "2026-12-24",
-"closed": null,
+"closed": "2026-12-28",
 "release": null
 },
 {
@@ -4678,10 +4678,10 @@
 ],
 "summary": "Some quay pieces only lined up one way round, so tracks could miss each other when a port was put together. The next update brings pieces that turn to fit, and junctions for either hand.",
 "type": "Bug",
-"status": "ready",
+"status": "fixed",
 "theme": "world",
 "opened": "2026-12-24",
-"closed": null,
+"closed": "2026-12-28",
 "release": null
 },
 {
