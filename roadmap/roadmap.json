@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T13:49Z",
+"updated": "2026-12-28T14:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5173,6 +5173,20 @@
 "theme": "world",
 "opened": "2026-12-28",
 "closed": null,
+"release": null
+},
+{
+"id": 717,
+"title": "The Coaching Inn doesn't clear the ground under it, and towns build over it",
+"mods": [
+"The Coaching Inn"
+],
+"summary": "Placed on a street with buildings on it, the inn left them standing and stood inside them, and towns could later build on top of it. Being fixed.",
+"type": "Bug",
+"status": "fixed",
+"theme": "world",
+"opened": "2026-12-28",
+"closed": "2026-12-28",
 "release": null
 }
 ],
