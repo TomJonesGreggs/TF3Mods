@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T09:50Z",
+"updated": "2026-12-28T10:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5171,6 +5171,22 @@
 "type": "Feature",
 "status": "considering",
 "theme": "world",
+"opened": "2026-12-28",
+"closed": null,
+"release": null
+},
+{
+"id": 712,
+"title": "North Eastern footbridge has ramps where steps belong",
+"mods": [
+"British Economy",
+"British Railway Stations",
+"Curved Platforms"
+],
+"summary": "The short rises at each end of the footbridge's span will become steps.",
+"type": "Bug",
+"status": "testing",
+"theme": "stations",
 "opened": "2026-12-28",
 "closed": null,
 "release": null
