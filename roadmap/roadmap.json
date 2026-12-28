@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T06:50Z",
+"updated": "2026-12-28T07:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5131,13 +5131,32 @@
 "release": null
 },
 {
+"id": 695,
+"title": "Grand Terminus: trains stop short of the buffers",
+"mods": [
+"British Economy",
+"British Railway Stations",
+"Curved Platforms"
+],
+"summary": "At the Grand Terminus, trains don't pull right up to the buffer stops, because the game doesn't treat it as a terminus station. Being looked into.",
+"type": "Bug",
+"status": "testing",
+"theme": "stations",
+"opened": "2026-12-27",
+"closed": null,
+"release": null
+},
+{
 "id": 710,
 "title": "Stations with both ground-level and raised platforms",
-"mods": [],
+"mods": [
+"British Railway Stations",
+"British Stations Expanded"
+],
 "summary": "A player request for stations that mix ground-level and raised platforms, like Portsmouth & Southsea, and perhaps a recreation of that station itself. This is a new request and has not been looked at yet.",
 "type": "Feature",
-"status": "planned",
-"theme": "economy",
+"status": "considering",
+"theme": "stations",
 "opened": "2026-12-28",
 "closed": null,
 "release": null
@@ -5145,11 +5164,13 @@
 {
 "id": 711,
 "title": "Workhouses as small regional production hubs",
-"mods": [],
+"mods": [
+"British Industries"
+],
 "summary": "A player suggestion to add workhouses: small local hubs that produce vegetables, fertiliser or stone, or make textiles and clothes, at a low rate of about 300 a year. They would let isolated areas run their own networks in the early eras before they can be linked to the rest of the map. This is a new request and has not been looked at yet.",
 "type": "Feature",
-"status": "planned",
-"theme": "economy",
+"status": "considering",
+"theme": "world",
 "opened": "2026-12-28",
 "closed": null,
 "release": null
