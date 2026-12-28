@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T01:50Z",
+"updated": "2026-12-28T02:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5128,6 +5128,30 @@
 "theme": "stations",
 "opened": "2026-12-27",
 "closed": "2026-12-27",
+"release": null
+},
+{
+"id": 710,
+"title": "Stations with both ground-level and raised platforms",
+"mods": [],
+"summary": "A player request for stations that mix ground-level and raised platforms, like Portsmouth & Southsea, and perhaps a recreation of that station itself. This is a new request and has not been looked at yet.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-28",
+"closed": null,
+"release": null
+},
+{
+"id": 711,
+"title": "Workhouses as small regional production hubs",
+"mods": [],
+"summary": "A player suggestion to add workhouses: small local hubs that produce vegetables, fertiliser or stone, or make textiles and clothes, at a low rate of about 300 a year. They would let isolated areas run their own networks in the early eras before they can be linked to the rest of the map. This is a new request and has not been looked at yet.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-28",
+"closed": null,
 "release": null
 }
 ],
