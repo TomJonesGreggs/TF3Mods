@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T15:50Z",
+"updated": "2026-12-28T16:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5195,7 +5195,7 @@
 "mods": [
 "British Signals"
 ],
-"summary": "On some signals the lit LED lamp looks white instead of red, yellow or green. We are working on it.",
+"summary": "Fixed in British Signals 22. LED signals and position lights were so bright that they could look white. Please update, and tell us if one still looks white.",
 "type": "Bug",
 "status": "progress",
 "theme": "signalling",
