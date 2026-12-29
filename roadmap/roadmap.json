@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T06:50Z",
+"updated": "2026-12-29T07:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5176,6 +5176,18 @@
 "release": null
 },
 {
+"id": 713,
+"title": "Station pilot sets an arrived train over to another platform",
+"mods": [],
+"summary": "At a terminus, the station pilot can draw an arrived train's coaches out of one platform and set them into another, so the train leaves from there without needing a carriage siding. Built and being tested.",
+"type": "Feature",
+"status": "testing",
+"theme": "economy",
+"opened": "2026-12-28",
+"closed": null,
+"release": null
+},
+{
 "id": 717,
 "title": "The Coaching Inn doesn't clear the ground under it, and towns build over it",
 "mods": [
@@ -5206,11 +5218,13 @@
 {
 "id": 726,
 "title": "Cars wait too long at level crossings after barriers rise",
-"mods": [],
+"mods": [
+"British Level Crossings"
+],
 "summary": "Reported: road vehicles wait a long time after a train has passed and the barriers have gone up, causing traffic jams and in some places stopping traffic altogether. This has been reported and not yet looked into.",
 "type": "Bug",
 "status": "known",
-"theme": "economy",
+"theme": "signalling",
 "opened": "2026-12-29",
 "closed": null,
 "release": null
@@ -5218,11 +5232,13 @@
 {
 "id": 727,
 "title": "Export drop box not taking goods from rail stations",
-"mods": [],
+"mods": [
+"Overseas Trade"
+],
 "summary": "Reported: the export mail or drop box does not take goods from train stations when placed outside a rail station with a warehouse. This has been reported and not yet looked into.",
 "type": "Bug",
 "status": "known",
-"theme": "economy",
+"theme": "world",
 "opened": "2026-12-29",
 "closed": null,
 "release": null
@@ -5230,11 +5246,13 @@
 {
 "id": 728,
 "title": "Cargo station that needs no platforms",
-"mods": [],
+"mods": [
+"British Railway Stations"
+],
 "summary": "Request for a station that works as a cargo station or warehouse without needing platforms, for places such as construction sites and railheads at farm yards. This is a new idea and has not been looked at yet.",
 "type": "Feature",
-"status": "planned",
-"theme": "economy",
+"status": "considering",
+"theme": "stations",
 "opened": "2026-12-29",
 "closed": null,
 "release": null
@@ -5242,11 +5260,13 @@
 {
 "id": 729,
 "title": "Disused and abandoned station assets",
-"mods": [],
+"mods": [
+"British Disused Stations"
+],
 "summary": "Request for disused and abandoned station buildings as placeable assets, working like the recently added station buildings with track snapping. This is a new idea and has not been looked at yet.",
 "type": "Feature",
-"status": "planned",
-"theme": "economy",
+"status": "considering",
+"theme": "stations",
 "opened": "2026-12-29",
 "closed": null,
 "release": null
@@ -5254,11 +5274,13 @@
 {
 "id": 730,
 "title": "Depot for third rail electric trains",
-"mods": [],
+"mods": [
+"British Railway Works and Depots"
+],
 "summary": "Request for a depot built for third rail electric trains, similar to the existing carriage works and based on the well-known Slade Green depot, for games from 1910 to the present day. This is a new idea and has not been looked at yet.",
 "type": "Feature",
-"status": "planned",
-"theme": "economy",
+"status": "considering",
+"theme": "lineside",
 "opened": "2026-12-29",
 "closed": null,
 "release": null
