@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T08:50Z",
+"updated": "2026-12-29T09:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5221,9 +5221,9 @@
 "mods": [
 "British Level Crossings"
 ],
-"summary": "Reported: road vehicles wait a long time after a train has passed and the barriers have gone up, causing traffic jams and in some places stopping traffic altogether. This has been reported and not yet looked into.",
+"summary": "Road vehicles could wait a long time after a train had passed and the barriers had gone up. A likely fix is built and is waiting to be tested in the game.",
 "type": "Bug",
-"status": "known",
+"status": "testing",
 "theme": "signalling",
 "opened": "2026-12-29",
 "closed": null,
@@ -5281,6 +5281,34 @@
 "type": "Feature",
 "status": "considering",
 "theme": "lineside",
+"opened": "2026-12-29",
+"closed": null,
+"release": null
+},
+{
+"id": 733,
+"title": "British Lineside slows large maps even when none of its pieces are placed",
+"mods": [
+"British Lineside"
+],
+"summary": "The mod kept looking over the whole map for speed restrictions and whistle boards. A fix is being made so that it only looks after something has been built.",
+"type": "Bug",
+"status": "testing",
+"theme": "lineside",
+"opened": "2026-12-29",
+"closed": null,
+"release": null
+},
+{
+"id": 734,
+"title": "Stations with tracks at two heights",
+"mods": [
+"British Railway Stations"
+],
+"summary": "A player has asked for stations where one set of tracks runs lower than the other, side by side, with a retaining wall between them and lifts, steps and buildings joining the two levels. It's a new idea and hasn't been started.",
+"type": "Feature",
+"status": "planned",
+"theme": "stations",
 "opened": "2026-12-29",
 "closed": null,
 "release": null
