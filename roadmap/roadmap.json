@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T01:50Z",
+"updated": "2026-12-29T02:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5200,6 +5200,66 @@
 "status": "progress",
 "theme": "signalling",
 "opened": "2026-12-28",
+"closed": null,
+"release": null
+},
+{
+"id": 726,
+"title": "Cars wait too long at level crossings after barriers rise",
+"mods": [],
+"summary": "Reported: road vehicles wait a long time after a train has passed and the barriers have gone up, causing traffic jams and in some places stopping traffic altogether. This has been reported and not yet looked into.",
+"type": "Bug",
+"status": "known",
+"theme": "economy",
+"opened": "2026-12-29",
+"closed": null,
+"release": null
+},
+{
+"id": 727,
+"title": "Export drop box not taking goods from rail stations",
+"mods": [],
+"summary": "Reported: the export mail or drop box does not take goods from train stations when placed outside a rail station with a warehouse. This has been reported and not yet looked into.",
+"type": "Bug",
+"status": "known",
+"theme": "economy",
+"opened": "2026-12-29",
+"closed": null,
+"release": null
+},
+{
+"id": 728,
+"title": "Cargo station that needs no platforms",
+"mods": [],
+"summary": "Request for a station that works as a cargo station or warehouse without needing platforms, for places such as construction sites and railheads at farm yards. This is a new idea and has not been looked at yet.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-29",
+"closed": null,
+"release": null
+},
+{
+"id": 729,
+"title": "Disused and abandoned station assets",
+"mods": [],
+"summary": "Request for disused and abandoned station buildings as placeable assets, working like the recently added station buildings with track snapping. This is a new idea and has not been looked at yet.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-29",
+"closed": null,
+"release": null
+},
+{
+"id": 730,
+"title": "Depot for third rail electric trains",
+"mods": [],
+"summary": "Request for a depot built for third rail electric trains, similar to the existing carriage works and based on the well-known Slade Green depot, for games from 1910 to the present day. This is a new idea and has not been looked at yet.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-29",
 "closed": null,
 "release": null
 }
