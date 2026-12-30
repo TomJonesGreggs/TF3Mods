@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T05:50Z",
+"updated": "2026-12-30T06:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5314,13 +5314,29 @@
 "release": null
 },
 {
+"id": 752,
+"title": "Yard Crane on a goods platform shows a chequered cube",
+"mods": [
+"British Railway Stations"
+],
+"summary": "In the goods yard pack, the Yard Crane module for goods platforms shows a placeholder cube in place of the crane. Being fixed.",
+"type": "Bug",
+"status": "progress",
+"theme": "stations",
+"opened": "2026-12-29",
+"closed": null,
+"release": null
+},
+{
 "id": 762,
 "title": "Coal heap as a storage warehouse",
-"mods": [],
+"mods": [
+"British Railway Stations"
+],
 "summary": "Request for a coal storage warehouse shown as a coal heap that rises as trains deliver coal and shrinks as it is taken away, to suit goods yards of the steam era. This is a new idea and has not been looked at yet.",
 "type": "Feature",
 "status": "planned",
-"theme": "economy",
+"theme": "stations",
 "opened": "2026-12-30",
 "closed": null,
 "release": null
@@ -5328,10 +5344,12 @@
 {
 "id": 763,
 "title": "Route numbers as part of headcodes",
-"mods": [],
+"mods": [
+"British Economy"
+],
 "summary": "Request for a headcode setting that adds a two-digit route number before the headcode in line names, either counting up from 01 to 99 or picked at random without repeating a number already in use. This is a new idea and has not been looked at yet.",
 "type": "Feature",
-"status": "planned",
+"status": "considering",
 "theme": "economy",
 "opened": "2026-12-30",
 "closed": null,
@@ -5340,11 +5358,14 @@
 {
 "id": 764,
 "title": "Store Compound doesn't store goods",
-"mods": [],
+"mods": [
+"British Economy",
+"British Railway Works and Depots"
+],
 "summary": "Reported: the Store Compound is meant to store goods such as fuel, coal, planks, stone and steel for maintenance, but a goods station built next to it says there is no industry or warehouse to deliver to. This has been reported and not yet looked into.",
 "type": "Bug",
 "status": "known",
-"theme": "economy",
+"theme": "lineside",
 "opened": "2026-12-30",
 "closed": null,
 "release": null
@@ -5352,7 +5373,9 @@
 {
 "id": 765,
 "title": "Can't connect a line to a station after joining it to the road",
-"mods": [],
+"mods": [
+"British Economy"
+],
 "summary": "Reported: a station can now be joined to the road, but a line can't be connected to it, and it's unclear whether trucks will drive into the station. This has been reported and not yet looked into.",
 "type": "Bug",
 "status": "known",
@@ -5364,11 +5387,14 @@
 {
 "id": 766,
 "title": "Steel palisade fences and other lineside items",
-"mods": [],
+"mods": [
+"British Lineside",
+"Yard shunting"
+],
 "summary": "Request for steel palisade fences and other lineside items that can be drawn along the line. This is a new idea and has not been looked at yet.",
 "type": "Feature",
 "status": "planned",
-"theme": "economy",
+"theme": "shunting",
 "opened": "2026-12-30",
 "closed": null,
 "release": null
