@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T01:50Z",
+"updated": "2026-12-30T02:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5310,6 +5310,66 @@
 "status": "planned",
 "theme": "stations",
 "opened": "2026-12-29",
+"closed": null,
+"release": null
+},
+{
+"id": 762,
+"title": "Coal heap as a storage warehouse",
+"mods": [],
+"summary": "Request for a coal storage warehouse shown as a coal heap that rises as trains deliver coal and shrinks as it is taken away, to suit goods yards of the steam era. This is a new idea and has not been looked at yet.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-30",
+"closed": null,
+"release": null
+},
+{
+"id": 763,
+"title": "Route numbers as part of headcodes",
+"mods": [],
+"summary": "Request for a headcode setting that adds a two-digit route number before the headcode in line names, either counting up from 01 to 99 or picked at random without repeating a number already in use. This is a new idea and has not been looked at yet.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-30",
+"closed": null,
+"release": null
+},
+{
+"id": 764,
+"title": "Store Compound doesn't store goods",
+"mods": [],
+"summary": "Reported: the Store Compound is meant to store goods such as fuel, coal, planks, stone and steel for maintenance, but a goods station built next to it says there is no industry or warehouse to deliver to. This has been reported and not yet looked into.",
+"type": "Bug",
+"status": "known",
+"theme": "economy",
+"opened": "2026-12-30",
+"closed": null,
+"release": null
+},
+{
+"id": 765,
+"title": "Can't connect a line to a station after joining it to the road",
+"mods": [],
+"summary": "Reported: a station can now be joined to the road, but a line can't be connected to it, and it's unclear whether trucks will drive into the station. This has been reported and not yet looked into.",
+"type": "Bug",
+"status": "known",
+"theme": "economy",
+"opened": "2026-12-30",
+"closed": null,
+"release": null
+},
+{
+"id": 766,
+"title": "Steel palisade fences and other lineside items",
+"mods": [],
+"summary": "Request for steel palisade fences and other lineside items that can be drawn along the line. This is a new idea and has not been looked at yet.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2026-12-30",
 "closed": null,
 "release": null
 }
