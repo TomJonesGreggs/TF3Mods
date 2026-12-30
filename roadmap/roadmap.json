@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T21:50Z",
+"updated": "2026-12-30T22:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -3117,7 +3117,7 @@
 "mods": [
 "British Industries"
 ],
-"summary": "Reported by a player: the game crashes as soon as you hover over a slot on the universal cargo station to place one of the mod's road cargo bays. Logged as a top-priority bug; not fixed yet.",
+"summary": "Reported by a player: the game crashed when you held one of the mod's lorry loading bays over a slot of the universal cargo station. The cause is found and fixed. The bays are hidden in the current version until lorries have been seen loading at them; they come back in a later update.",
 "type": "Bug",
 "status": "testing",
 "theme": "world",
@@ -4521,7 +4521,7 @@
 ],
 "summary": "The port's built-in warehouse can't be served from nearby stations or truck stops, and it couldn't be switched off. A setting that stops ports from holding goods is built and planned for the next update.",
 "type": "Bug",
-"status": "known",
+"status": "progress",
 "theme": "world",
 "opened": "2026-12-24",
 "closed": null,
@@ -4921,7 +4921,7 @@
 ],
 "summary": "An apple tree by the line where drivers wait at a red signal, grown from the cores thrown out of the cab.",
 "type": "Feature",
-"status": "considering",
+"status": "progress",
 "theme": "signalling",
 "opened": "2026-12-25",
 "closed": null,
@@ -5349,7 +5349,7 @@
 ],
 "summary": "Request for a headcode setting that adds a two-digit route number before the headcode in line names, either counting up from 01 to 99 or picked at random without repeating a number already in use. This is a new idea and has not been looked at yet.",
 "type": "Feature",
-"status": "considering",
+"status": "progress",
 "theme": "economy",
 "opened": "2026-12-30",
 "closed": null,
@@ -5362,9 +5362,9 @@
 "British Economy",
 "British Railway Works and Depots"
 ],
-"summary": "Reported: the Store Compound is meant to store goods such as fuel, coal, planks, stone and steel for maintenance, but a goods station built next to it says there is no industry or warehouse to deliver to. This has been reported and not yet looked into.",
+"summary": "Reported: the Store Compound didn't take in goods, so a goods station beside it found nothing to deliver to. A fix is built and waiting for a test in the game: each compound will take in the goods it stores (coal, fuel, stone, steel or planks) by rail or road, and British Rail Economy and Realism will count them as railway supplies.",
 "type": "Bug",
-"status": "known",
+"status": "progress",
 "theme": "lineside",
 "opened": "2026-12-30",
 "closed": null,
@@ -5393,7 +5393,7 @@
 ],
 "summary": "Request for steel palisade fences and other lineside items that can be drawn along the line. This is a new idea and has not been looked at yet.",
 "type": "Feature",
-"status": "planned",
+"status": "progress",
 "theme": "shunting",
 "opened": "2026-12-30",
 "closed": null,
