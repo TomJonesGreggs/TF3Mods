@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T11:50Z",
+"updated": "2026-12-30T12:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5405,12 +5405,12 @@
 "mods": [
 "British Railway Stations"
 ],
-"summary": "Found and fixed for the next update: on a curved station with Track spacing set to British, the arched and pitched trainshed roofs stayed too wide and left a step where the curve meets the straight. A station you have already built takes the new roof when you change something in it.",
+"summary": "Fixed in British Railway Stations 215, British Curved Platforms 156 and British Rail Economy and Realism 259: on a curved station with Track spacing set to British, the arched and pitched trainshed roofs stayed too wide and left a step where the curve meets the straight. A station you have already built takes the new roof when you change something in it.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-30",
-"closed": null,
+"closed": "2026-12-30",
 "release": null
 }
 ],
