@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T10:50Z",
+"updated": "2026-12-30T11:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5401,13 +5401,13 @@
 },
 {
 "id": 773,
-"title": "Station roofs don't fit with British track spacing",
+"title": "Trainshed roofs don't fit on curved stations with British track spacing",
 "mods": [
 "British Railway Stations"
 ],
-"summary": "Reported: with Track spacing set to British (UK Loading Gauge), some station roofs come out wrong. Being looked into.",
+"summary": "Found and fixed for the next update: on a curved station with Track spacing set to British, the arched and pitched trainshed roofs stayed too wide and left a step where the curve meets the straight. A station you have already built takes the new roof when you change something in it.",
 "type": "Bug",
-"status": "progress",
+"status": "testing",
 "theme": "stations",
 "opened": "2026-12-30",
 "closed": null,
