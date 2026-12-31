@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T07:50Z",
+"updated": "2026-12-31T08:49Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -2185,7 +2185,7 @@
 ],
 "summary": "The game's first depot, stations, industries and horse carts can be built from 1850 with British Rail Economy and Realism. The start year needs a map made for it; a small mod of its own and maps to build on are being made.",
 "type": "Feature",
-"status": "progress",
+"status": "testing",
 "theme": "economy",
 "opened": "2026-12-18",
 "closed": null,
@@ -4921,7 +4921,7 @@
 ],
 "summary": "An apple tree by the line where drivers wait at a red signal, grown from the cores thrown out of the cab.",
 "type": "Feature",
-"status": "progress",
+"status": "testing",
 "theme": "signalling",
 "opened": "2026-12-25",
 "closed": null,
@@ -5364,7 +5364,7 @@
 ],
 "summary": "Reported: the Store Compound didn't take in goods, so a goods station beside it found nothing to deliver to. A fix is built and waiting for a test in the game: each compound will take in the goods it stores (coal, fuel, stone, steel or planks) by rail or road, and British Rail Economy and Realism will count them as railway supplies.",
 "type": "Bug",
-"status": "progress",
+"status": "testing",
 "theme": "lineside",
 "opened": "2026-12-30",
 "closed": null,
@@ -5393,7 +5393,7 @@
 ],
 "summary": "Request for steel palisade fences and other lineside items that can be drawn along the line. This is a new idea and has not been looked at yet.",
 "type": "Feature",
-"status": "progress",
+"status": "testing",
 "theme": "shunting",
 "opened": "2026-12-30",
 "closed": null,
