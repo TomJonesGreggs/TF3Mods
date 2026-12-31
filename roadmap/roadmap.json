@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T06:50Z",
+"updated": "2026-12-31T07:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5414,13 +5414,27 @@
 "release": null
 },
 {
+"id": 795,
+"title": "Bus forecourt for stations",
+"mods": [],
+"summary": "A station piece that adds working bus stops beside the booking office or platform, with a footpath so passengers can change between bus and train.",
+"type": "Feature",
+"status": "progress",
+"theme": "economy",
+"opened": "2026-12-30",
+"closed": null,
+"release": null
+},
+{
 "id": 806,
 "title": "Show goods stored inside the warehouse buildings",
-"mods": [],
+"mods": [
+"British Railway Stations"
+],
 "summary": "Player request: goods at the old goods warehouse buildings are stacked in lanes outside rather than inside. The idea is to store them inside, as the standard goods warehouse does, so they can be seen through windows and open doors. Not yet scheduled.",
 "type": "Feature",
 "status": "planned",
-"theme": "economy",
+"theme": "stations",
 "opened": "2026-12-31",
 "closed": null,
 "release": null
@@ -5428,11 +5442,13 @@
 {
 "id": 807,
 "title": "Track speed limit slider",
-"mods": [],
+"mods": [
+"British Lineside"
+],
 "summary": "Player request for a slider to set the speed of a stretch of track, as an alternative to placing speed limit signs. An idea, not yet scheduled.",
 "type": "Feature",
 "status": "planned",
-"theme": "economy",
+"theme": "lineside",
 "opened": "2026-12-31",
 "closed": null,
 "release": null
@@ -5440,11 +5456,13 @@
 {
 "id": 808,
 "title": "Choose the track type at industry stations",
-"mods": [],
+"mods": [
+"British Industries"
+],
 "summary": "Player request for an option to change the track type at primary and secondary industry stations, including tracks from other active mods. An idea, not yet scheduled.",
 "type": "Feature",
 "status": "planned",
-"theme": "economy",
+"theme": "world",
 "opened": "2026-12-31",
 "closed": null,
 "release": null
