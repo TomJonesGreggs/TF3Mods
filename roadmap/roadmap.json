@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T21:49Z",
+"updated": "2026-12-31T22:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5504,6 +5504,63 @@
 "theme": "stations",
 "opened": "2026-12-31",
 "closed": "2026-12-31",
+"release": null
+},
+{
+"id": 890,
+"title": "Dynamic Train Pathfinding: \"route disconnected\" sound and brief warning marks on lines",
+"mods": [
+"Dynamic Train Pathfinding"
+],
+"summary": "A player hears the route-disconnected sound again and again, and sees lines flash a warning mark in the line list for a moment, since adding the mod. We're looking into how the re-routing changes lines.",
+"type": "Bug",
+"status": "known",
+"theme": "signalling",
+"opened": "2026-12-31",
+"closed": null,
+"release": null
+},
+{
+"id": 892,
+"title": "Buffer stops reset to the game's own when the station building is changed",
+"mods": [
+"British Lineside",
+"British Railway Stations"
+],
+"summary": "A player changed the main entrance of a terminus and the track-end buffer stops went back to the game's own. We're checking whether British Lineside 36 (31 Dec) already cures it.",
+"type": "Bug",
+"status": "known",
+"theme": "stations",
+"opened": "2026-12-31",
+"closed": null,
+"release": null
+},
+{
+"id": 893,
+"title": "Tunnel portal module for the British stations can't be placed yet",
+"mods": [
+"British Railway Stations"
+],
+"summary": "The station's tunnel portal piece shows a collision and won't place at the end of a cutting station. It's being made to work before the underground stations pack.",
+"type": "Bug",
+"status": "known",
+"theme": "stations",
+"opened": "2026-12-31",
+"closed": null,
+"release": null
+},
+{
+"id": 896,
+"title": "Still can't connect a road to the intermodal terminal",
+"mods": [
+"British Economy"
+],
+"summary": "A player reports that the terminal's road now works but joining a road to it still doesn't, after the fix in British Intermodal 23. Being looked at again.",
+"type": "Bug",
+"status": "known",
+"theme": "economy",
+"opened": "2026-12-31",
+"closed": null,
 "release": null
 }
 ],
