@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T14:50Z",
+"updated": "2026-12-31T15:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5487,6 +5487,21 @@
 "type": "Bug",
 "status": "known",
 "theme": "economy",
+"opened": "2026-12-31",
+"closed": null,
+"release": null
+},
+{
+"id": 834,
+"title": "The game's buffer stops still appear at station track ends",
+"mods": [
+"British Lineside",
+"British Railway Stations"
+],
+"summary": "The fix (no buffer stops by the game; place your own from British Lineside) is made but not uploaded yet. It comes with the next British Lineside update.",
+"type": "Bug",
+"status": "known",
+"theme": "stations",
 "opened": "2026-12-31",
 "closed": null,
 "release": null
