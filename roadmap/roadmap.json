@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T17:50Z",
+"updated": "2026-12-31T18:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -1258,13 +1258,13 @@
 "mods": [
 "British Lineside"
 ],
-"summary": "Whistle boards don't make trains sound their horn. A fix is being tested.",
+"summary": "Since British Lineside 36 (31 Dec) whistle boards are scenery: trains no longer sound their horns at them. Watching every train for the boards cost frame time on big maps, so the feature was taken out; the boards stay for the look.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-08",
-"closed": null,
-"release": "next"
+"closed": "2026-12-31",
+"release": null
 },
 {
 "id": 115,
@@ -1801,13 +1801,13 @@
 "mods": [
 "British Lineside"
 ],
-"summary": "The board placed by a laid speed restriction could land in the middle of the other track at a junction. It now stands clear of every track. Fix in testing.",
+"summary": "No longer applies since British Lineside 36 (31 Dec): speed restrictions are scenery and no boards are put down automatically any more, so none can land in another track.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-17",
-"closed": null,
-"release": "next"
+"closed": "2026-12-31",
+"release": null
 },
 {
 "id": 166,
@@ -5293,10 +5293,10 @@
 ],
 "summary": "The mod kept looking over the whole map for speed restrictions and whistle boards. A fix is being made so that it only looks after something has been built.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "lineside",
 "opened": "2026-12-29",
-"closed": null,
+"closed": "2026-12-31",
 "release": null
 },
 {
@@ -5393,10 +5393,10 @@
 ],
 "summary": "Request for steel palisade fences and other lineside items that can be drawn along the line. This is a new idea and has not been looked at yet.",
 "type": "Feature",
-"status": "testing",
+"status": "fixed",
 "theme": "shunting",
 "opened": "2026-12-30",
-"closed": null,
+"closed": "2026-12-31",
 "release": null
 },
 {
@@ -5498,12 +5498,12 @@
 "British Lineside",
 "British Railway Stations"
 ],
-"summary": "The fix (no buffer stops by the game; place your own from British Lineside) is made but not uploaded yet. It comes with the next British Lineside update.",
+"summary": "Fixed in British Lineside 36 (31 Dec): the game no longer puts a buffer stop at every track end; place your own from British Lineside's Buffer Stops tab, or choose \"The game's own\" in the mod's settings to have them back.",
 "type": "Bug",
-"status": "testing",
+"status": "fixed",
 "theme": "stations",
 "opened": "2026-12-31",
-"closed": null,
+"closed": "2026-12-31",
 "release": null
 }
 ],
