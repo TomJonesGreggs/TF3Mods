@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T10:50Z",
+"updated": "2027-01-01T11:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -1789,10 +1789,10 @@
 ],
 "summary": "A request to let British Economy buildings count for a station from up to 900 m away, so depots can be larger and better spaced from stations. Under consideration.",
 "type": "Feature",
-"status": "considering",
+"status": "notplanned",
 "theme": "economy",
 "opened": "2026-12-17",
-"closed": null,
+"closed": "2027-01-01",
 "release": null
 },
 {
@@ -2044,7 +2044,7 @@
 ],
 "summary": "Mail cargo loads that suit the era, such as Yorks, BRUTEs, parcels and newspapers, so you won't see Yorks in 1910.",
 "type": "Feature",
-"status": "considering",
+"status": "planned",
 "theme": "economy",
 "opened": "2026-12-18",
 "closed": null,
@@ -2114,7 +2114,7 @@
 ],
 "summary": "Signal box stairs, on both the new designs and the existing box, get a half landing so the steps no longer stick out towards the tracks.",
 "type": "Feature",
-"status": "considering",
+"status": "planned",
 "theme": "signalling",
 "opened": "2026-12-18",
 "closed": null,
@@ -2128,10 +2128,10 @@
 ],
 "summary": "Standalone signal boxes whose maintenance function can be switched on or off, with it off by default.",
 "type": "Feature",
-"status": "considering",
+"status": "notplanned",
 "theme": "signalling",
 "opened": "2026-12-18",
-"closed": null,
+"closed": "2027-01-01",
 "release": null
 },
 {
@@ -2343,7 +2343,7 @@
 ],
 "summary": "A live map of your network outside the game, in a line-map style with trains shown by headcode, alongside the signal box panel (#316). It needs the Lua Bridge mod from GitHub.",
 "type": "Feature",
-"status": "considering",
+"status": "planned",
 "theme": "signalling",
 "opened": "2026-12-18",
 "closed": null,
@@ -2357,10 +2357,10 @@
 ],
 "summary": "Newcastle Central as its own curved station in a few eras. Parked until the station kit is finished.",
 "type": "Feature",
-"status": "considering",
+"status": "notplanned",
 "theme": "stations",
 "opened": "2026-12-18",
-"closed": null,
+"closed": "2027-01-01",
 "release": null
 },
 {
@@ -4834,10 +4834,10 @@
 ],
 "summary": "Idea from a player: a ground-level entrance to island platforms, by a footbridge over the outer tracks down to the roadside, by subway steps, or both. This is an idea and has not been looked at yet.",
 "type": "Feature",
-"status": "considering",
+"status": "notplanned",
 "theme": "stations",
 "opened": "2026-12-25",
-"closed": null,
+"closed": "2027-01-01",
 "release": null
 },
 {
@@ -4879,10 +4879,10 @@
 ],
 "summary": "A player reports that the British Ports have no option to choose whether a warehouse is built. This is a new report and has not been looked at yet.",
 "type": "Feature",
-"status": "considering",
+"status": "notplanned",
 "theme": "world",
 "opened": "2026-12-25",
-"closed": null,
+"closed": "2027-01-01",
 "release": null
 },
 {
@@ -4995,7 +4995,7 @@
 ],
 "summary": "Request for a way to run a road over a station, with stairs or a station building leading down to island platforms as well as normal ones. New idea, not yet looked at.",
 "type": "Feature",
-"status": "considering",
+"status": "planned",
 "theme": "stations",
 "opened": "2026-12-26",
 "closed": null,
@@ -5068,7 +5068,7 @@
 ],
 "summary": "A player has asked for one speed sign with a slider to set the speed, instead of a long list of separate signs for each speed, with older track having a lower top speed than newer track. This is a new idea and has not been looked at yet.",
 "type": "Feature",
-"status": "considering",
+"status": "planned",
 "theme": "lineside",
 "opened": "2026-12-27",
 "closed": null,
@@ -5155,7 +5155,7 @@
 ],
 "summary": "A player request for stations that mix ground-level and raised platforms, like Portsmouth & Southsea, and perhaps a recreation of that station itself. This is a new request and has not been looked at yet.",
 "type": "Feature",
-"status": "considering",
+"status": "planned",
 "theme": "stations",
 "opened": "2026-12-28",
 "closed": null,
@@ -5251,7 +5251,7 @@
 ],
 "summary": "Request for a station that works as a cargo station or warehouse without needing platforms, for places such as construction sites and railheads at farm yards. This is a new idea and has not been looked at yet.",
 "type": "Feature",
-"status": "considering",
+"status": "planned",
 "theme": "stations",
 "opened": "2026-12-29",
 "closed": null,
@@ -5265,7 +5265,7 @@
 ],
 "summary": "Request for disused and abandoned station buildings as placeable assets, working like the recently added station buildings with track snapping. This is a new idea and has not been looked at yet.",
 "type": "Feature",
-"status": "considering",
+"status": "planned",
 "theme": "stations",
 "opened": "2026-12-29",
 "closed": null,
@@ -5547,7 +5547,7 @@
 ],
 "summary": "The station's tunnel portal piece shows a collision and won't place at the end of a cutting station. It's being made to work before the underground stations pack.",
 "type": "Bug",
-"status": "testing",
+"status": "progress",
 "theme": "stations",
 "opened": "2026-12-31",
 "closed": null,
@@ -5578,6 +5578,91 @@
 "status": "testing",
 "theme": "lineside",
 "opened": "2026-12-31",
+"closed": null,
+"release": null
+},
+{
+"id": 908,
+"title": "Goods train skips its last stop with Dynamic Train Pathfinding on",
+"mods": [
+"Dynamic Train Pathfinding"
+],
+"summary": "A goods line with three stops misses its final drop-off stop when the mod is on. We've asked for the save to look into it.",
+"type": "Bug",
+"status": "known",
+"theme": "signalling",
+"opened": "2027-01-01",
+"closed": null,
+"release": null
+},
+{
+"id": 909,
+"title": "Slow freight sent into passing loops, then no overtake happens",
+"mods": [
+"Dynamic Train Pathfinding"
+],
+"summary": "Freight trains are diverted into long passing loops, then the overtake is refused with an \"insufficient time\" message. We're looking at how the time for a pass is worked out.",
+"type": "Bug",
+"status": "known",
+"theme": "signalling",
+"opened": "2027-01-01",
+"closed": null,
+"release": null
+},
+{
+"id": 910,
+"title": "Towns announce levelling up many times over with Town Growth Control",
+"mods": [
+"Town Growth Control"
+],
+"summary": "With growth limited, a town can announce the same level up many times. We're looking at stopping the repeats.",
+"type": "Bug",
+"status": "known",
+"theme": "world",
+"opened": "2027-01-01",
+"closed": null,
+"release": null
+},
+{
+"id": 911,
+"title": "Preferred slow and fast lines for different train types",
+"mods": [
+"Dynamic Train Pathfinding"
+],
+"summary": "An idea being scoped: tell the routing which tracks certain trains should prefer, such as freight on the slow lines.",
+"type": "Feature",
+"status": "planned",
+"theme": "signalling",
+"opened": "2027-01-01",
+"closed": null,
+"release": null
+},
+{
+"id": 912,
+"title": "Grand Terminus (Classical) building ignores the walls choice",
+"mods": [
+"British Railway Stations",
+"British Stations Expanded Again"
+],
+"summary": "Choosing red brick, ashlar or another wall finish on the placeable Classical Grand Terminus building doesn't change its look. Being looked into.",
+"type": "Bug",
+"status": "known",
+"theme": "stations",
+"opened": "2027-01-01",
+"closed": null,
+"release": null
+},
+{
+"id": 913,
+"title": "Weaving shed annex drawn at the wrong size, odd bar on its roof",
+"mods": [
+"British Economy"
+],
+"summary": "One building at the weaving shed is much larger than it should be and has a stray bar on its roof ridge. Being looked into.",
+"type": "Bug",
+"status": "known",
+"theme": "economy",
+"opened": "2027-01-01",
 "closed": null,
 "release": null
 }
