@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T06:50Z",
+"updated": "2027-01-01T07:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5470,11 +5470,13 @@
 {
 "id": 809,
 "title": "Guide to building British Economy stations",
-"mods": [],
+"mods": [
+"British Railway Stations"
+],
 "summary": "Player request for a guide showing how to set up different station types and layouts, and which modules to use. An idea, not yet scheduled.",
 "type": "Feature",
 "status": "planned",
-"theme": "economy",
+"theme": "stations",
 "opened": "2026-12-31",
 "closed": null,
 "release": null
@@ -5482,11 +5484,13 @@
 {
 "id": 810,
 "title": "Buffers turn sideways near the end of open track",
-"mods": [],
+"mods": [
+"British Lineside"
+],
 "summary": "Reported by a player: when placing buffers at the end of a plain track, they turn sideways in roughly the last 10 metres. Buffers on the end of station tracks place correctly. Not yet looked into.",
 "type": "Bug",
 "status": "known",
-"theme": "economy",
+"theme": "lineside",
 "opened": "2026-12-31",
 "closed": null,
 "release": null
@@ -5514,7 +5518,7 @@
 ],
 "summary": "A player hears the route-disconnected sound again and again, and sees lines flash a warning mark in the line list for a moment, since adding the mod. We're looking into how the re-routing changes lines.",
 "type": "Bug",
-"status": "known",
+"status": "testing",
 "theme": "signalling",
 "opened": "2026-12-31",
 "closed": null,
