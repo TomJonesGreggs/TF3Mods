@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T11:50Z",
+"updated": "2027-01-01T12:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5662,6 +5662,21 @@
 "type": "Bug",
 "status": "known",
 "theme": "economy",
+"opened": "2027-01-01",
+"closed": null,
+"release": null
+},
+{
+"id": 918,
+"title": "Town houses growing inside the Grand Terminus entrance",
+"mods": [
+"British Stations Expanded",
+"British Stations Expanded Again"
+],
+"summary": "A town can build a house inside the open entrance arch of the Grand Terminus building. Being fixed, and every building is getting a check for this before release.",
+"type": "Bug",
+"status": "progress",
+"theme": "stations",
 "opened": "2027-01-01",
 "closed": null,
 "release": null
