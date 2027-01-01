@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T08:50Z",
+"updated": "2027-01-01T09:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5547,7 +5547,7 @@
 ],
 "summary": "The station's tunnel portal piece shows a collision and won't place at the end of a cutting station. It's being made to work before the underground stations pack.",
 "type": "Bug",
-"status": "progress",
+"status": "testing",
 "theme": "stations",
 "opened": "2026-12-31",
 "closed": null,
