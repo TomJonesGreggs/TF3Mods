@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T21:50Z",
+"updated": "2027-01-01T22:51Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5677,6 +5677,42 @@
 "type": "Bug",
 "status": "progress",
 "theme": "stations",
+"opened": "2027-01-01",
+"closed": null,
+"release": null
+},
+{
+"id": 956,
+"title": "Ready-made terminus: one-track station gap too narrow",
+"mods": [],
+"summary": "The game's one-track stations don't fit the one-track gap beside the loop. For now choose Two tracks or a Siding stop.",
+"type": "Bug",
+"status": "known",
+"theme": "economy",
+"opened": "2027-01-01",
+"closed": null,
+"release": null
+},
+{
+"id": 957,
+"title": "Siding stop from laid track can choose a loop or run up to points",
+"mods": [],
+"summary": "When turning laid track into a Siding stop, check the stretch it picks; it can choose a loop beside your line.",
+"type": "Bug",
+"status": "known",
+"theme": "economy",
+"opened": "2027-01-01",
+"closed": null,
+"release": null
+},
+{
+"id": 958,
+"title": "Train can stay stuck after loading a save made during a run-round",
+"mods": [],
+"summary": "If a train sits \"On its way\" and never moves after loading, press Stop shunting on this line, then Start shunting again.",
+"type": "Bug",
+"status": "known",
+"theme": "economy",
 "opened": "2027-01-01",
 "closed": null,
 "release": null
