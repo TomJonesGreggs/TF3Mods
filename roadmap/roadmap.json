@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T01:51Z",
+"updated": "2027-01-02T02:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5714,6 +5714,18 @@
 "status": "known",
 "theme": "economy",
 "opened": "2027-01-01",
+"closed": null,
+"release": null
+},
+{
+"id": 993,
+"title": "Station buildings placed straight beside the track",
+"mods": [],
+"summary": "A player has asked for Vanilla Modular Curved Stations to let station buildings sit directly next to the tracks, without needing platforms, as another community mod does. This is a new request and has not been looked at yet.",
+"type": "Feature",
+"status": "planned",
+"theme": "economy",
+"opened": "2027-01-02",
 "closed": null,
 "release": null
 }
