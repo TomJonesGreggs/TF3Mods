@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T06:50Z",
+"updated": "2027-01-02T07:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -4977,7 +4977,9 @@
 {
 "id": 667,
 "title": "Road piece that cannot be connected",
-"mods": [],
+"mods": [
+"British Economy"
+],
 "summary": "A player reports a road that cannot be joined to anything else. New report, not yet looked at.",
 "type": "Bug",
 "status": "known",
@@ -5261,7 +5263,8 @@
 "id": 729,
 "title": "Disused and abandoned station assets",
 "mods": [
-"British Disused Stations"
+"British Disused Stations",
+"British Railway Stations"
 ],
 "summary": "Request for disused and abandoned station buildings as placeable assets, working like the recently added station buildings with track snapping. This is a new idea and has not been looked at yet.",
 "type": "Feature",
@@ -5656,12 +5659,13 @@
 "id": 913,
 "title": "Weaving shed annex drawn at the wrong size, odd bar on its roof",
 "mods": [
-"British Economy"
+"British Economy",
+"British Industries"
 ],
 "summary": "One building at the weaving shed is much larger than it should be and has a stray bar on its roof ridge. Being looked into.",
 "type": "Bug",
 "status": "known",
-"theme": "economy",
+"theme": "world",
 "opened": "2027-01-01",
 "closed": null,
 "release": null
