@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T13:51Z",
+"updated": "2027-01-02T14:50Z",
 "form": "https://docs.google.com/forms/d/e/1FAIpQLSf8QRHvyIeMZTCIPSXHACfJUshxSggTmdbM927fBeFly_-zcw/viewform",
 "items": [
 {
@@ -5729,6 +5729,20 @@
 "type": "Feature",
 "status": "planned",
 "theme": "economy",
+"opened": "2027-01-02",
+"closed": null,
+"release": null
+},
+{
+"id": 1000,
+"title": "Single line working: trains take turns on single-track sections",
+"mods": [
+"Dynamic Train Pathfinding"
+],
+"summary": "Being planned for Dynamic Train Pathfinding: single-track sections between passing places are found automatically, and trains take turns to use them in one direction at a time, so trains no longer meet head-on and jam. It will work with overtaking, reserve trains and British Signals.",
+"type": "Feature",
+"status": "planned",
+"theme": "signalling",
 "opened": "2027-01-02",
 "closed": null,
 "release": null
